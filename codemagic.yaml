@@ -49,6 +49,7 @@ workflows:
           test -n "$app"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = com.colorlune.app
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$app/Info.plist")" = Colorlune
+          test "$(/usr/libexec/PlistBuddy -c 'Print :UIApplicationSceneManifest:UISceneConfigurations:UIWindowSceneSessionRoleApplication:0:UISceneStoryboardFile' "$app/Info.plist")" = Main
           test -f "$app/PrivacyInfo.xcprivacy"
           test -f "$app/public/index.html"
           test -f "$app/public/world-packs/cozy-village/cv-cottage.json"
