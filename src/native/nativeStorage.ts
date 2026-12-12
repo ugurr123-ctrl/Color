@@ -1,4 +1,5 @@
 import { Preferences } from '@capacitor/preferences';
+import { chooseProgressSnapshot } from './storageRecovery';
 import { isCapacitorPluginAvailable, isNativeApp } from './capacitorRuntime';
 
 /**
@@ -90,23 +91,19 @@ export async function hydrateStorageFromNativePreferences(): Promise<{
         const localVal = localStorage.getItem(key);
         const { value: nativeVal } = await Preferences.get({ key });
 
-        if (!localVal && nativeVal) {
+        if (key === 'colorlune.state.v4') {
+          const source = chooseProgressSnapshot(localVal, nativeVal);
+          if (source === 'native' && nativeVal !== null) {
+            localStorage.setItem(key, nativeVal);
+            restoredKeys.push(key);
+          } else if (source === 'web' && localVal !== null && localVal !== nativeVal) {
+            await Preferences.set({ key, value: localVal });
+          }
+        } else if (!localVal && nativeVal) {
           localStorage.setItem(key, nativeVal);
           restoredKeys.push(key);
         } else if (localVal && !nativeVal) {
           await Preferences.set({ key, value: localVal });
-        } else if (localVal && nativeVal && key === 'colorlune.state.v4') {
-          // Keep whichever snapshot has the newer updatedAt timestamp
-          try {
-            const localObj = JSON.parse(localVal) as { updatedAt?: number };
-            const nativeObj = JSON.parse(nativeVal) as { updatedAt?: number };
-            if ((nativeObj.updatedAt ?? 0) > (localObj.updatedAt ?? 0)) {
-              localStorage.setItem(key, nativeVal);
-              restoredKeys.push(key);
-            }
-          } catch {
-            // Keep existing localStorage on parse error
-          }
         }
       } catch {
         // Ignore individual key hydration errors

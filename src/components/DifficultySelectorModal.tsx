@@ -127,7 +127,7 @@ export const DifficultySelectorModal: React.FC<DifficultySelectorModalProps> = (
             {t('factory.ctrl.complexity')}
           </p>
 
-          <div className="space-y-2.5" role="list" aria-label={t('factory.ctrl.complexity')}>
+          <div className="space-y-2.5" role="group" aria-label={t('factory.ctrl.complexity')}>
             {variants.map((variant) => {
               const accent = DIFFICULTY_ACCENTS[variant.difficulty];
               const prog = progressByArtwork[variant.id];
@@ -152,7 +152,6 @@ export const DifficultySelectorModal: React.FC<DifficultySelectorModalProps> = (
                 <button
                   key={variant.id}
                   type="button"
-                  role="listitem"
                   onClick={() => onSelectVariant(variant)}
                   className="group w-full rounded-[22px] p-4 border text-start transition-all duration-150 hover:shadow-cozy-sm active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8C65B5]"
                   style={{

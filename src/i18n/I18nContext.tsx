@@ -1,3 +1,4 @@
+import { interpolateTranslation } from './interpolateTranslation';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { Artwork, LanguageCode, LanguagePreference } from '../types';
 import { ar } from './locales/ar';
@@ -220,13 +221,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const t = useCallback(
     (key: string, params?: Record<string, string | number>): string => {
       const dict = DICTIONARIES[language] || DICTIONARIES.en;
-      let text = dict[key] ?? DICTIONARIES.en[key] ?? key;
-      if (params) {
-        for (const [paramKey, val] of Object.entries(params)) {
-          text = text.replace(new RegExp(`{{\\s*${paramKey}\\s*}}`, 'g'), String(val));
-        }
-      }
-      return text;
+      return interpolateTranslation(dict[key] ?? DICTIONARIES.en[key] ?? key, params);
     },
     [language]
   );
