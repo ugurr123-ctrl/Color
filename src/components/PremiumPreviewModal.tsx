@@ -61,7 +61,15 @@ export const PremiumPreviewModal: React.FC<PremiumPreviewModalProps> = ({
     }
     let cancelled = false;
     void fetchLocalizedSubscriptionProducts().then((result) => {
-      if (!cancelled) setCatalogResult(result);
+      if (!cancelled) {
+        setCatalogResult(result);
+        const firstLive = result.products.find((plan) => plan.isLiveStorePrice);
+        if (firstLive) {
+          setSelectedPlan((current) =>
+            result.products.some((plan) => plan.productId === current && plan.isLiveStorePrice) ? current : firstLive.productId
+          );
+        }
+      }
     });
 
     const handleKey = (e: KeyboardEvent) => {
@@ -106,7 +114,10 @@ export const PremiumPreviewModal: React.FC<PremiumPreviewModalProps> = ({
     },
   ];
 
+  const selectedPlanIsAvailable = products.some((plan) => plan.productId === selectedPlan && plan.isLiveStorePrice);
+
   const handlePurchase = async () => {
+    if (!selectedPlanIsAvailable) return;
     setBusyAction('purchase');
     setStatusMessage(null);
     const res = await purchaseColorlunePlus(selectedPlan);
@@ -273,6 +284,7 @@ export const PremiumPreviewModal: React.FC<PremiumPreviewModalProps> = ({
                     type="button"
                     role="radio"
                     aria-checked={isSelected}
+                    disabled={!plan.isLiveStorePrice}
                     onClick={() => setSelectedPlan(plan.productId)}
                     className={`relative text-start rounded-2xl p-4 border-2 transition-all ${
                       isSelected
@@ -280,7 +292,7 @@ export const PremiumPreviewModal: React.FC<PremiumPreviewModalProps> = ({
                         : 'bg-[#FFFDF9]/80 border-[#EAE2D6] hover:border-[#C7BCD9]'
                     }`}
                   >
-                    {isYearly && plan.savingsPercent && (
+                    {plan.isLiveStorePrice && isYearly && plan.savingsPercent && (
                       <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-[#FBE8C2] text-[#9A6612] font-bold text-[10px] mb-2">
                         {t('plus.savePercent', { percent: plan.savingsPercent })}
                       </span>
@@ -295,17 +307,15 @@ export const PremiumPreviewModal: React.FC<PremiumPreviewModalProps> = ({
                     </div>
                     <div className="mt-1.5 flex items-baseline gap-1">
                       <span className="font-display font-bold text-xl text-[#363B38] tabular-nums">
-                        {plan.displayPrice}
+                        {plan.isLiveStorePrice ? plan.displayPrice : '—'}
                       </span>
-                      <span className="text-[11px] text-[#6C736F]">
+                      {plan.isLiveStorePrice && <span className="text-[11px] text-[#6C736F]">
                         /{isYearly ? t('plus.perYear') : t('plus.perMonth')}
-                      </span>
+                      </span>}
                     </div>
                     <div className="mt-1 text-[11px] text-[#7D8581] min-h-[16px]">
-                      {isYearly && plan.monthlyEquivalentDisplay
-                        ? t('plus.monthlyEquivalent', {
-                            price: plan.monthlyEquivalentDisplay,
-                          })
+                      {!plan.isLiveStorePrice ? '' : isYearly
+                        ? plan.monthlyEquivalentDisplay ? t('plus.monthlyEquivalent', { price: plan.monthlyEquivalentDisplay }) : ''
                         : t('plus.billedMonthly')}
                     </div>
                   </button>
@@ -368,7 +378,7 @@ export const PremiumPreviewModal: React.FC<PremiumPreviewModalProps> = ({
             <button
               type="button"
               onClick={handlePurchase}
-              disabled={busyAction !== null}
+              disabled={busyAction !== null || !selectedPlanIsAvailable}
               className="w-full min-h-[48px] rounded-2xl bg-[#8C65B5] hover:bg-[#744E9D] disabled:opacity-60 text-white font-semibold text-sm shadow-cozy-sm transition-all active:scale-[0.99]"
             >
               {busyAction === 'purchase'

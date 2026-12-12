@@ -1,3 +1,4 @@
+import type { PluginListenerHandle } from '@capacitor/core';
 import {
   getNativePlatform,
   isCapacitorPluginAvailable,
@@ -43,7 +44,7 @@ export interface NativeBillingPluginContract {
       displayPrice: string;
       currencyCode: string;
       priceAmountMicros?: number;
-    }[]
+    }[] | { products: { productId: SubscriptionProductId; displayPrice: string; currencyCode: string; priceAmountMicros?: number }[] }
   >;
   purchase: (productId: SubscriptionProductId) => Promise<{
     status: 'purchased' | 'cancelled' | 'pending' | 'error';
@@ -56,6 +57,7 @@ export interface NativeBillingPluginContract {
     message?: string;
   }>;
   getCurrentEntitlement?: () => Promise<ColorluneEntitlement | null>;
+  addListener?: (event: 'entitlementChanged', listener: (entitlement: ColorluneEntitlement) => void) => Promise<PluginListenerHandle>;
   openSubscriptionManagement?: () => Promise<{ opened: boolean }>;
 }
 
@@ -170,7 +172,8 @@ export async function fetchLocalizedSubscriptionProducts(): Promise<BillingProdu
 
   try {
     const ids = COLORLUNE_PLUS_PRODUCTS.map((p) => p.productId);
-    const nativeProducts = await plugin.getProducts(ids);
+    const response = await plugin.getProducts(ids);
+    const nativeProducts = Array.isArray(response) ? response : response.products;
     const byId = new Map(nativeProducts.map((p) => [p.productId, p]));
 
     const products: StoreLocalizedProduct[] = COLORLUNE_PLUS_PRODUCTS.map((plan) => {
@@ -196,10 +199,15 @@ export async function fetchLocalizedSubscriptionProducts(): Promise<BillingProdu
             currency: live.currencyCode,
           }).format(perMonth);
         } catch {
-          monthlyEquivalentDisplay = plan.fallbackMonthlyEquivalent;
+          monthlyEquivalentDisplay = undefined;
         }
       }
 
+      const monthly = byId.get('com.colorlune.plus.monthly');
+      const savingsPercent = plan.period === 'yearly' && live.priceAmountMicros &&
+        monthly?.priceAmountMicros && monthly.currencyCode === live.currencyCode
+          ? Math.max(0, Math.round((1 - live.priceAmountMicros / (12 * monthly.priceAmountMicros)) * 100))
+          : undefined;
       return {
         productId: plan.productId,
         period: plan.period,
@@ -207,14 +215,14 @@ export async function fetchLocalizedSubscriptionProducts(): Promise<BillingProdu
         currencyCode: live.currencyCode,
         priceAmountMicros: live.priceAmountMicros,
         monthlyEquivalentDisplay,
-        savingsPercent: plan.savingsPercent,
+        savingsPercent,
         isLiveStorePrice: true,
       };
     });
 
     return {
-      source: plugin.platform === 'ios' ? 'storekit' : 'google-play',
-      nativeAvailable: true,
+      source: getBillingPlatform() === 'ios' ? 'storekit' : 'google-play',
+      nativeAvailable: products.some((product) => product.isLiveStorePrice),
       isDevelopmentBuild: isDev,
       products,
     };
@@ -254,7 +262,7 @@ export async function purchaseColorlunePlus(
         status: 'purchased',
         entitlement: {
           ...result.entitlement,
-          platform: plugin.platform,
+          platform: getBillingPlatform() === 'android' ? 'android' : 'ios',
           lastVerifiedAt: Date.now(),
           isSandbox: Boolean(plugin.isSandboxEnvironment || isDevBuild()),
         },
@@ -304,7 +312,7 @@ export async function restoreColorlunePlusPurchases(): Promise<BillingRestoreRes
         status: 'restored',
         entitlement: {
           ...result.entitlement,
-          platform: plugin.platform,
+          platform: getBillingPlatform() === 'android' ? 'android' : 'ios',
           lastVerifiedAt: Date.now(),
           isSandbox: Boolean(plugin.isSandboxEnvironment || isDevBuild()),
         },
@@ -335,13 +343,18 @@ export async function refreshNativeEntitlement(): Promise<ColorluneEntitlement |
     if (!entitlement) return null;
     return {
       ...entitlement,
-      platform: plugin.platform,
+      platform: getBillingPlatform() === 'android' ? 'android' : 'ios',
       lastVerifiedAt: Date.now(),
       isSandbox: Boolean(plugin.isSandboxEnvironment || isDevBuild()),
     };
   } catch {
     return null;
   }
+}
+
+export function listenForNativeEntitlement(listener: (entitlement: ColorluneEntitlement) => void) {
+  const plugin = getNativeBillingPlugin();
+  return plugin?.addListener?.('entitlementChanged', listener);
 }
 
 export async function openNativeSubscriptionManagement(): Promise<SubscriptionManagementResult> {

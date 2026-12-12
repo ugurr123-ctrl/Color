@@ -863,5 +863,5 @@ export function unregisterCustomArtwork(artworkId: string): void {
   }
 }
 
-// Initialize configurable 70% Free / 30% Colorlune Plus catalog assignment
+// Initialize configurable ~85% Free / 15% Colorlune Plus catalog assignment
 registerPremiumCatalogSnapshot(getPrimaryCatalog());

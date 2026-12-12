@@ -1,4 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { AdFreePassCard } from './components/AdFreePassCard';
+import { useAdFreePass } from './monetization/useAdFreePass';
 import { AchievementCelebrationBanner } from './components/AchievementCelebrationBanner';
 import { ColorluneWelcome, markColorluneWelcomeSeen, needsColorluneWelcome } from './components/ColorluneWelcome';
 import { DifficultySelectorModal } from './components/DifficultySelectorModal';
@@ -26,7 +28,7 @@ import { I18nProvider, useTranslation } from './i18n/I18nContext';
 import { registerNativeLifecycleHandlers } from './native/nativeLifecycle';
 import { syncNativeDailyReminderNotification } from './native/nativeNotifications';
 import { flushCriticalStorageToNative } from './native/nativeStorage';
-import { refreshNativeEntitlement } from './monetization/nativeBillingBridge';
+import { listenForNativeEntitlement, refreshNativeEntitlement } from './monetization/nativeBillingBridge';
 import { isArtworkPremium } from './monetization/subscriptionConfig';
 import { CategoriesScreen } from './screens/CategoriesScreen';
 import { CelebrationScreen, CelebrationWorldReward } from './screens/CelebrationScreen';
@@ -76,12 +78,19 @@ function ColorluneAppShell() {
   const [celebratingArtwork, setCelebratingArtwork] = useState<Artwork | null>(null);
   const [premiumOpen, setPremiumOpen] = useState(false);
   const [lockedPaywallArtwork, setLockedPaywallArtwork] = useState<Artwork | null>(null);
+  const closePremium = useCallback(() => {
+    setPremiumOpen(false);
+    setLockedPaywallArtwork(null);
+  }, []);
   const [legalDocument, setLegalDocument] = useState<LegalDocumentType | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [relaxationPanelOpen, setRelaxationPanelOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const isOnline = useOnlineStatus();
+  const adPass = useAdFreePass(store.isPremium, isOnline);
+  const {recordColoringCompletion, afterGalleryReturn} = adPass;
+  const galleryAdCandidate = useRef<string | null>(null);
   const pwa = usePwaLifecycle(Boolean(activeStudioArtwork));
 
   const toastTimerRef = useRef<number | null>(null);
@@ -102,8 +111,13 @@ function ColorluneAppShell() {
         store.applyVerifiedEntitlement(entitlement);
       }
     });
+    const listener = listenForNativeEntitlement((entitlement) => {
+      if (!cancelled) store.applyVerifiedEntitlement({ ...entitlement, lastVerifiedAt: Date.now() });
+    });
+    void listener?.catch(() => undefined);
     return () => {
       cancelled = true;
+      void listener?.then((handle) => handle.remove()).catch(() => undefined);
     };
     // Run once on initial mount
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -210,6 +224,7 @@ function ColorluneAppShell() {
           return true;
         }
         if (snap.celebratingArtwork) {
+          galleryAdCandidate.current = null;
           setCelebratingArtwork(null);
           return true;
         }
@@ -347,6 +362,7 @@ function ColorluneAppShell() {
           return;
         }
       }
+      galleryAdCandidate.current = null;
       setCelebratingArtwork(artwork);
     },
     [notify, t]
@@ -403,14 +419,16 @@ function ColorluneAppShell() {
   );
 
   const handleStudioComplete = useCallback(
-    (artwork: Artwork, unlockedWorldItem: boolean) => {
+    (artwork: Artwork, unlockedWorldItem: boolean, justCompleted?: boolean) => {
+      galleryAdCandidate.current = justCompleted && !artwork.isWorldObject && recordColoringCompletion()
+        ? artwork.id : null;
       setActiveStudioArtwork(null);
       setCelebratingArtwork(artwork);
       if (unlockedWorldItem) {
         notify(t('celebration.worldUnlockToast'));
       }
     },
-    [notify, t]
+    [notify, recordColoringCompletion, t]
   );
 
   const handleJumpToMode = useCallback((mode: ColoringMode) => {
@@ -426,6 +444,7 @@ function ColorluneAppShell() {
 
   const handleOpenWorldFromCelebration = useCallback(
     (worldId: WorldId) => {
+      galleryAdCandidate.current = null;
       setCelebratingArtwork(null);
       store.setActiveWorldId(worldId);
       setWorldSubViewHint('stage');
@@ -436,8 +455,11 @@ function ColorluneAppShell() {
   );
 
   const handleCloseCelebration = useCallback(() => {
+    const eligible = Boolean(celebratingArtwork && galleryAdCandidate.current === celebratingArtwork.id);
+    galleryAdCandidate.current = null;
     setCelebratingArtwork(null);
-  }, []);
+    if (eligible) void afterGalleryReturn(true);
+  }, [afterGalleryReturn, celebratingArtwork]);
 
   const celebrationWorldReward: CelebrationWorldReward | null = useMemo(() => {
     if (!celebratingArtwork) return null;
@@ -483,6 +505,12 @@ function ColorluneAppShell() {
           onDismissUpdate={pwa.dismissUpdate}
           inActiveSession={Boolean(activeStudioArtwork)}
         />
+
+        {activeTab === 'discover' && !store.isPremium && adPass.providerAvailable && !welcomeOpen &&
+          !activeStudioArtwork && !celebratingArtwork && !difficultyTarget && !settingsOpen &&
+          !premiumOpen && !legalDocument && !relaxationPanelOpen && (
+            <AdFreePassCard {...adPass} online={isOnline} onWatch={() => void adPass.watch()} />
+          )}
 
         {activeTab === 'discover' && (
           <DiscoverScreen
@@ -693,10 +721,7 @@ function ColorluneAppShell() {
 
       <PremiumPreviewModal
         open={premiumOpen && !activeStudioArtwork}
-        onClose={() => {
-          setPremiumOpen(false);
-          setLockedPaywallArtwork(null);
-        }}
+        onClose={closePremium}
         isPremium={store.isPremium}
         entitlement={store.monetizationState.entitlement}
         lockedArtwork={lockedPaywallArtwork}

@@ -148,7 +148,7 @@ interface ColoringStudioScreenProps {
   onConsumeHint: () => void;
   onRecordActiveSeconds?: (seconds: number) => void;
   onBack: () => void;
-  onComplete: (artwork: Artwork, unlockedWorldItem: boolean) => void;
+  onComplete: (artwork: Artwork, unlockedWorldItem: boolean, justCompleted?: boolean) => void;
   onNotify: (msg: string) => void;
 }
 
@@ -498,7 +498,7 @@ export const ColoringStudioScreen: React.FC<ColoringStudioScreenProps> = ({
         const completeId = window.setTimeout(
           () => {
             completionTimersRef.current.delete(completeId);
-            onComplete(artwork, unlockedWorldItem);
+            onComplete(artwork, unlockedWorldItem, true);
           },
           artwork.mode === 'living' ? 920 : 560
         );
@@ -593,7 +593,7 @@ export const ColoringStudioScreen: React.FC<ColoringStudioScreenProps> = ({
         }
         const completeId = window.setTimeout(() => {
           completionTimersRef.current.delete(completeId);
-          onComplete(artwork, unlockedWorldItem);
+          onComplete(artwork, unlockedWorldItem, true);
         }, 620);
         completionTimersRef.current.add(completeId);
       }

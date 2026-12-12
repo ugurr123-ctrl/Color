@@ -41,7 +41,7 @@ export const DAILY_FREE_HINTS_COUNT = 5;
 export const REWARDED_AD_HINTS_BONUS = 3;
 
 export interface MonetizationCatalogConfig {
-  /** Target fraction of initial catalog artworks marked as Colorlune Plus (default: 0.30 => 70% free / 30% premium) */
+  /** Target fraction of initial catalog artworks marked as Colorlune Plus (default: 0.15 => ~85% free / 15% premium) */
   targetPremiumRatio: number;
   /** Relaxation sounds included for free */
   freeRelaxationSounds: AmbientSoundId[];
@@ -54,7 +54,7 @@ export interface MonetizationCatalogConfig {
 }
 
 export const MONETIZATION_CATALOG_CONFIG: MonetizationCatalogConfig = {
-  targetPremiumRatio: 0.3,
+  targetPremiumRatio: 0.15,
   freeRelaxationSounds: ['rain', 'fireplace', 'forest', 'ocean', 'wind'],
   premiumRelaxationSounds: ['birds', 'cafe', 'piano'],
   freeArtisticTextures: ['smooth'],
@@ -72,7 +72,7 @@ const ALWAYS_FREE_BASE_IDS = new Set<string>([
 ]);
 
 /**
- * Deterministic, configurable 70% free / 30% premium catalog allocator.
+ * Deterministic, configurable free/premium catalog allocator.
  *
  * Guarantees:
  * - Free users always have rich access to ALL four coloring modes (Classic, Pixel, Art, Living).
@@ -87,7 +87,7 @@ export function computePremiumBaseArtworkIds(
   const premiumSet = new Set<string>();
   if (ratio <= 0) return premiumSet;
 
-  // Group unique base artworks per mode so each mode preserves a balanced ~70/30 split
+  // Group unique base artworks per mode so each mode preserves a balanced split
   const byMode = new Map<ColoringMode, string[]>();
   const seenBaseGlobal = new Set<string>();
 
@@ -118,11 +118,16 @@ export function computePremiumBaseArtworkIds(
     const targetCount = Math.min(eligible.length, Math.round(baseIds.length * ratio));
     if (targetCount <= 0) continue;
 
-    // Evenly space premium selections across collections so every collection has free & premium entries
-    const step = eligible.length / targetCount;
+    // Below the former 30% tier, remove locks without creating locks on previously free art.
+    const formerCount = Math.min(eligible.length, Math.round(baseIds.length * 0.3));
+    const candidates = targetCount < formerCount
+      ? Array.from({ length: formerCount }, (_, i) =>
+          eligible[Math.min(eligible.length - 1, Math.floor((i + 0.65) * eligible.length / formerCount))])
+      : eligible;
+    const step = candidates.length / targetCount;
     for (let i = 0; i < targetCount; i++) {
-      const idx = Math.min(eligible.length - 1, Math.floor((i + 0.65) * step));
-      premiumSet.add(eligible[idx]);
+      const idx = Math.min(candidates.length - 1, Math.floor((i + 0.65) * step));
+      premiumSet.add(candidates[idx]);
     }
   }
 
@@ -133,8 +138,8 @@ let cachedPremiumIds: Set<string> | null = null;
 let cachedRatio = MONETIZATION_CATALOG_CONFIG.targetPremiumRatio;
 
 /**
- * Checks whether an artwork requires Colorlune Plus (or optional rewarded bonus unlock).
- * Uses a lazily initialized deterministic 70/30 catalog assignment.
+ * Checks whether an artwork requires Colorlune Plus.
+ * Uses a lazily initialized deterministic catalog assignment.
  */
 export function isArtworkPremium(
   artwork: Artwork,
