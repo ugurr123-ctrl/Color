@@ -1,0 +1,63 @@
+workflows:
+  colorlune-ios-internal:
+    name: Colorlune iOS Internal TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    integrations:
+      app_store_connect: party-box
+    environment:
+      node: 24
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.colorlune.app
+    scripts:
+      - name: Install, verify, and synchronize Colorlune
+        script: |
+          set -euo pipefail
+          npx --yes bun@1.4.5 install --ignore-scripts --frozen-lockfile
+          npm run lint
+          node --import tsx --test tests/*.test.mjs
+          npm run build
+          ./node_modules/.bin/cap sync ios
+          test -f ios/App/App.xcworkspace/contents.xcworkspacedata
+      - name: Configure build number and internal signing
+        script: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+          project = Path('ios/App/App.xcodeproj/project.pbxproj')
+          number = os.environ['PROJECT_BUILD_NUMBER']
+          assert number.isdecimal() and int(number) > 0
+          result, count = re.subn(r'CURRENT_PROJECT_VERSION = [^;]+;', f'CURRENT_PROJECT_VERSION = {number};', project.read_text())
+          assert count == 2
+          project.write_text(result)
+          PY
+          xcode-project use-profiles --project ios/App/App.xcodeproj --custom-export-options='{"testFlightInternalTestingOnly":true}'
+      - name: Archive and verify the signed internal build
+        script: |
+          set -euo pipefail
+          xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App
+          ipa="$(find build/ios/ipa -maxdepth 1 -type f -name '*.ipa' -print -quit)"
+          test -n "$ipa"
+          dir="$(mktemp -d)"
+          trap 'rm -rf "$dir"' EXIT
+          unzip -q "$ipa" -d "$dir"
+          app="$(find "$dir/Payload" -maxdepth 1 -type d -name '*.app' -print -quit)"
+          test -n "$app"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = com.colorlune.app
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$app/Info.plist")" = Colorlune
+          test -f "$app/PrivacyInfo.xcprivacy"
+          test -f "$app/public/index.html"
+          test -f "$app/public/world-packs/cozy-village/cv-cottage.json"
+          codesign --verify --deep --strict "$app"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false
