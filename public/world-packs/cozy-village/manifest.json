@@ -1,0 +1,362 @@
+{
+  "cv-cottage": {
+    "objectId": "cv-cottage",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cottage.png",
+    "difficulties": {
+      "calm": {
+        "regions": 55,
+        "colors": 7,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 85,
+        "colors": 14,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 116,
+        "colors": 22,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "cv-cafe": {
+    "objectId": "cv-cafe",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cafe.png",
+    "difficulties": {
+      "calm": {
+        "regions": 65,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 93,
+        "colors": 16,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 106,
+        "colors": 23,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "cv-cherry-tree": {
+    "objectId": "cv-cherry-tree",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cherry-tree.png",
+    "difficulties": {
+      "calm": {
+        "regions": 46,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 97,
+        "colors": 14,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 161,
+        "colors": 21,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "cv-fountain": {
+    "objectId": "cv-fountain",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-fountain.png",
+    "difficulties": {
+      "calm": {
+        "regions": 91,
+        "colors": 10,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 162,
+        "colors": 15,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 201,
+        "colors": 23,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "cv-bridge": {
+    "objectId": "cv-bridge",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-bridge.png",
+    "difficulties": {
+      "calm": {
+        "regions": 41,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 88,
+        "colors": 16,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 126,
+        "colors": 22,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "cv-flower-garden": {
+    "objectId": "cv-flower-garden",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-flower-garden.png",
+    "difficulties": {
+      "calm": {
+        "regions": 79,
+        "colors": 10,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 139,
+        "colors": 16,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 217,
+        "colors": 22,
+        "estimatedMinutes": 8,
+        "score": 100
+      }
+    }
+  },
+  "cv-vegetable-garden": {
+    "objectId": "cv-vegetable-garden",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-vegetable-garden.png",
+    "difficulties": {
+      "calm": {
+        "regions": 62,
+        "colors": 9,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 77,
+        "colors": 14,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 125,
+        "colors": 19,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "cv-butterfly-garden": {
+    "objectId": "cv-butterfly-garden",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-butterfly-garden.png",
+    "difficulties": {
+      "calm": {
+        "regions": 70,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 123,
+        "colors": 16,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 194,
+        "colors": 22,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "cv-pond": {
+    "objectId": "cv-pond",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-pond.png",
+    "difficulties": {
+      "calm": {
+        "regions": 30,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 48,
+        "colors": 15,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 76,
+        "colors": 19,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "cv-pathway": {
+    "objectId": "cv-pathway",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-pathway.png",
+    "difficulties": {
+      "calm": {
+        "regions": 71,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 111,
+        "colors": 16,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 160,
+        "colors": 21,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "cv-cat": {
+    "objectId": "cv-cat",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cat.png",
+    "difficulties": {
+      "calm": {
+        "regions": 28,
+        "colors": 8,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 62,
+        "colors": 12,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 85,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "cv-bench": {
+    "objectId": "cv-bench",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-bench.png",
+    "difficulties": {
+      "calm": {
+        "regions": 49,
+        "colors": 8,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 75,
+        "colors": 12,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 127,
+        "colors": 18,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "cv-lantern": {
+    "objectId": "cv-lantern",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-lantern.png",
+    "difficulties": {
+      "calm": {
+        "regions": 43,
+        "colors": 10,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 73,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 94,
+        "colors": 20,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "cv-flower-pots": {
+    "objectId": "cv-flower-pots",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-flower-pots.png",
+    "difficulties": {
+      "calm": {
+        "regions": 92,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 134,
+        "colors": 16,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 205,
+        "colors": 23,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "cv-fence": {
+    "objectId": "cv-fence",
+    "thumbUrl": "/world-packs/cozy-village/thumbs/cv-fence.png",
+    "difficulties": {
+      "calm": {
+        "regions": 86,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 163,
+        "colors": 16,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 214,
+        "colors": 23,
+        "estimatedMinutes": 8,
+        "score": 100
+      }
+    }
+  }
+}

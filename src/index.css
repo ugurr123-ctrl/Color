@@ -1,0 +1,1066 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FAF6EF;
+  --color-cream-elevated: #FFFDF9;
+  --color-cream-soft: #F3ECE1;
+  --color-sage: #B5C9B2;
+  --color-sage-soft: #E5EFE3;
+  --color-peach: #F2C1AF;
+  --color-peach-soft: #FBE9E2;
+  --color-lavender: #C7BCD9;
+  --color-lavender-soft: #EFEAF7;
+  --color-plum: #8C65B5;
+  --color-plum-dark: #744E9D;
+  --color-ink: #363B38;
+  --color-ink-muted: #6C736F;
+  --color-ink-subtle: #969D99;
+
+  --font-display: "Outfit", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF6EF;
+  color: #363B38;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+  overscroll-behavior-x: none;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+html[dir="rtl"] body,
+html[dir="rtl"] .font-display {
+  font-family: "Noto Sans Arabic", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .rtl-flip {
+  transform: scaleX(-1);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.pt-safe {
+  padding-top: var(--safe-top);
+}
+
+.pb-safe {
+  padding-bottom: var(--safe-bottom);
+}
+
+.pl-safe {
+  padding-left: var(--safe-left);
+}
+
+.pr-safe {
+  padding-right: var(--safe-right);
+}
+
+.px-safe {
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
+}
+
+.shadow-cozy {
+  box-shadow: 0 10px 30px -12px rgba(54, 59, 56, 0.1), 0 2px 8px -2px rgba(140, 101, 181, 0.06);
+}
+
+.shadow-cozy-sm {
+  box-shadow: 0 4px 16px -6px rgba(54, 59, 56, 0.08), 0 1px 4px -1px rgba(140, 101, 181, 0.05);
+}
+
+.shadow-cozy-lg {
+  box-shadow: 0 18px 42px -14px rgba(54, 59, 56, 0.14), 0 6px 16px -6px rgba(140, 101, 181, 0.1);
+}
+
+/* Hide scrollbars cleanly for horizontal carousels & color swatches */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Gentle Living Art & Cozy Studio Animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(-7px) translateX(3px);
+    opacity: 1;
+  }
+}
+
+@keyframes twinkleSoft {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.88);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes steamRise {
+  0% {
+    transform: translateY(4px) scaleX(0.95);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(-16px) scaleX(1.08);
+    opacity: 0;
+  }
+}
+
+@keyframes hintPulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes popFill {
+  0% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Art Color 4 Distinct Style Spread Animations (strictly clipped inside each region) */
+@keyframes watercolorBloom {
+  0% {
+    transform: scale(0.08);
+    opacity: 0.92;
+  }
+  60% {
+    transform: scale(0.95);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes pastelDustSweep {
+  0% {
+    transform: translate(-18%, 14%) scale(0.35);
+    opacity: 0.9;
+  }
+  55% {
+    transform: translate(4%, -4%) scale(1.05);
+    opacity: 0.68;
+  }
+  100% {
+    transform: translate(12%, -10%) scale(1.35);
+    opacity: 0;
+  }
+}
+
+@keyframes pencilHatchWipe {
+  0% {
+    transform: translateX(-110%) skewX(-18deg);
+    opacity: 0.9;
+  }
+  70% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(115%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes oilImpastoSpread {
+  0% {
+    transform: scale(0.18, 0.45) rotate(-14deg);
+    opacity: 0.96;
+  }
+  55% {
+    transform: scale(1.08, 0.96) rotate(4deg);
+    opacity: 0.78;
+  }
+  100% {
+    transform: scale(1.42, 1.32) rotate(0deg);
+    opacity: 0;
+  }
+}
+
+/* Living Art Layered Scene Keyframes (GPU-composited transform & opacity only) */
+@keyframes livingAwaken {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes livingRainFall {
+  0% {
+    transform: translate3d(0px, -28px, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.78;
+  }
+  85% {
+    opacity: 0.68;
+  }
+  100% {
+    transform: translate3d(-24px, 210px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes livingRainSplash {
+  0%, 72% {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  84% {
+    transform: scale(1);
+    opacity: 0.65;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes livingSnowFall {
+  0% {
+    transform: translate3d(0px, -18px, 0);
+    opacity: 0;
+  }
+  14% {
+    opacity: 0.9;
+  }
+  50% {
+    transform: translate3d(14px, 95px, 0);
+    opacity: 0.85;
+  }
+  88% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate3d(-10px, 200px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes livingCloudDrift {
+  0% {
+    transform: translate3d(-44px, 0px, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(260px, 0px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes livingCandleFlicker {
+  0%, 100% {
+    transform: scale(1, 1) rotate(-1.5deg);
+    opacity: 0.94;
+  }
+  28% {
+    transform: scale(0.93, 1.09) rotate(2.2deg);
+    opacity: 1;
+  }
+  56% {
+    transform: scale(1.05, 0.94) rotate(-2.4deg);
+    opacity: 0.88;
+  }
+  80% {
+    transform: scale(0.97, 1.06) rotate(1.4deg);
+    opacity: 0.98;
+  }
+}
+
+@keyframes livingHaloPulse {
+  0%, 100% {
+    transform: scale(0.94);
+    opacity: 0.34;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.56;
+  }
+}
+
+@keyframes livingStarGlow {
+  0%, 100% {
+    transform: scale(0.74) rotate(0deg);
+    opacity: 0.36;
+  }
+  50% {
+    transform: scale(1.16) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@keyframes livingButterflyWing {
+  0%, 100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.24);
+  }
+}
+
+@keyframes livingButterflyPathA {
+  0% {
+    transform: translate3d(0px, 0px, 0) rotate(-6deg);
+  }
+  25% {
+    transform: translate3d(34px, -22px, 0) rotate(8deg);
+  }
+  50% {
+    transform: translate3d(62px, 4px, 0) rotate(-4deg);
+  }
+  75% {
+    transform: translate3d(26px, 20px, 0) rotate(-10deg);
+  }
+  100% {
+    transform: translate3d(0px, 0px, 0) rotate(-6deg);
+  }
+}
+
+@keyframes livingButterflyPathB {
+  0% {
+    transform: translate3d(0px, 0px, 0) rotate(8deg);
+  }
+  30% {
+    transform: translate3d(-38px, -24px, 0) rotate(-8deg);
+  }
+  65% {
+    transform: translate3d(-66px, 12px, 0) rotate(6deg);
+  }
+  100% {
+    transform: translate3d(0px, 0px, 0) rotate(8deg);
+  }
+}
+
+@keyframes livingButterflyPathC {
+  0% {
+    transform: translate3d(0px, 0px, 0) rotate(-4deg);
+  }
+  33% {
+    transform: translate3d(22px, -32px, 0) rotate(10deg);
+  }
+  66% {
+    transform: translate3d(-24px, -16px, 0) rotate(-8deg);
+  }
+  100% {
+    transform: translate3d(0px, 0px, 0) rotate(-4deg);
+  }
+}
+
+@keyframes livingLeafSway {
+  0%, 100% {
+    transform: rotate(-2.2deg);
+  }
+  50% {
+    transform: rotate(2.6deg);
+  }
+}
+
+@keyframes livingLeafDrift {
+  0% {
+    transform: translate3d(-14px, -16px, 0) rotate(-18deg);
+    opacity: 0;
+  }
+  16% {
+    opacity: 0.88;
+  }
+  55% {
+    transform: translate3d(30px, 76px, 0) rotate(26deg);
+    opacity: 0.85;
+  }
+  88% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(-12px, 168px, 0) rotate(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes livingAnimalBreathe {
+  0%, 100% {
+    transform: translateY(0px) scaleY(1) scaleX(1);
+  }
+  48% {
+    transform: translateY(-2.4px) scaleY(1.032) scaleX(1.012);
+  }
+  62% {
+    transform: translateY(-2.1px) scaleY(1.028) scaleX(1.01);
+  }
+}
+
+@keyframes livingFireFlameOuter {
+  0%, 100% {
+    transform: scale(1, 0.96) skewX(-2deg);
+    opacity: 0.92;
+  }
+  33% {
+    transform: scale(0.95, 1.09) skewX(3deg);
+    opacity: 1;
+  }
+  66% {
+    transform: scale(1.05, 0.93) skewX(-3deg);
+    opacity: 0.88;
+  }
+}
+
+@keyframes livingFireFlameInner {
+  0%, 100% {
+    transform: scale(0.96, 1.05) skewX(2.5deg);
+    opacity: 0.95;
+  }
+  45% {
+    transform: scale(1.06, 0.92) skewX(-2.5deg);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(0.94, 1.08) skewX(1.5deg);
+    opacity: 0.92;
+  }
+}
+
+@keyframes livingEmberRise {
+  0% {
+    transform: translate3d(0px, 0px, 0) scale(0.9);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  80% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(10px, -68px, 0) scale(0.35);
+    opacity: 0;
+  }
+}
+
+@keyframes livingSleepMote {
+  0% {
+    transform: translate3d(0px, 4px, 0) scale(0.7);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.72;
+  }
+  80% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate3d(14px, -28px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.2s ease-in-out infinite;
+}
+
+.animate-twinkle-soft {
+  animation: twinkleSoft 3.1s ease-in-out infinite;
+}
+
+.animate-steam-rise {
+  animation: steamRise 3.4s ease-in-out infinite;
+}
+
+.animate-hint-pulse {
+  animation: hintPulse 1.1s ease-in-out infinite;
+}
+
+.animate-pop-fill {
+  animation: popFill 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-watercolor-bloom {
+  animation: watercolorBloom var(--art-anim-dur, 620ms) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pastel-sweep {
+  animation: pastelDustSweep var(--art-anim-dur, 560ms) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-pencil-wipe {
+  animation: pencilHatchWipe var(--art-anim-dur, 480ms) cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+}
+
+.animate-oil-spread {
+  animation: oilImpastoSpread var(--art-anim-dur, 600ms) cubic-bezier(0.18, 0.9, 0.28, 1) forwards;
+}
+
+/* Living Art Utility Classes */
+.living-awaken {
+  animation: livingAwaken 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.living-rain-drop {
+  animation: livingRainFall 1.35s linear infinite;
+}
+
+.living-rain-splash {
+  animation: livingRainSplash 1.35s ease-out infinite;
+}
+
+.living-snowflake {
+  animation: livingSnowFall 5.2s ease-in-out infinite;
+}
+
+.living-cloud {
+  animation: livingCloudDrift 19s linear infinite;
+}
+
+.living-candle-flame {
+  animation: livingCandleFlicker 1.9s ease-in-out infinite;
+}
+
+.living-halo-pulse {
+  animation: livingHaloPulse 2.8s ease-in-out infinite;
+}
+
+.living-star-glow {
+  animation: livingStarGlow 3.2s ease-in-out infinite;
+}
+
+.living-butterfly-wing {
+  animation: livingButterflyWing 0.42s ease-in-out infinite;
+}
+
+.living-butterfly-path-a {
+  animation: livingButterflyPathA 9.5s ease-in-out infinite;
+}
+
+.living-butterfly-path-b {
+  animation: livingButterflyPathB 11s ease-in-out infinite;
+}
+
+.living-butterfly-path-c {
+  animation: livingButterflyPathC 8.4s ease-in-out infinite;
+}
+
+.living-leaf-sway {
+  animation: livingLeafSway 4.4s ease-in-out infinite;
+}
+
+.living-leaf-drift {
+  animation: livingLeafDrift 6.8s ease-in-out infinite;
+}
+
+.living-animal-breathe {
+  animation: livingAnimalBreathe 4.2s ease-in-out infinite;
+}
+
+.living-fire-outer {
+  animation: livingFireFlameOuter 1.35s ease-in-out infinite;
+}
+
+.living-fire-inner {
+  animation: livingFireFlameInner 1.05s ease-in-out infinite;
+}
+
+.living-ember {
+  animation: livingEmberRise 2.6s ease-out infinite;
+}
+
+.living-sleep-mote {
+  animation: livingSleepMote 4.2s ease-in-out infinite;
+}
+
+/* Extended Living Art Keyframes (GPU-composited transform & opacity only) */
+@keyframes livingFireflyDrift {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0) scale(0.75);
+    opacity: 0.22;
+  }
+  30% {
+    transform: translate3d(12px, -16px, 0) scale(1.22);
+    opacity: 0.96;
+  }
+  65% {
+    transform: translate3d(-10px, -8px, 0) scale(0.9);
+    opacity: 0.58;
+  }
+}
+
+@keyframes livingWaterfallStream {
+  0% {
+    transform: translate3d(0px, -16px, 0);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.68;
+  }
+  82% {
+    opacity: 0.54;
+  }
+  100% {
+    transform: translate3d(0px, 215px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes livingWaterGlide {
+  0% {
+    transform: translate3d(-14px, 0px, 0) scaleX(0.82);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.62;
+  }
+  75% {
+    opacity: 0.52;
+  }
+  100% {
+    transform: translate3d(26px, 0px, 0) scaleX(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes livingWaterShimmer {
+  0%, 100% {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateX(1.6px);
+  }
+}
+
+@keyframes livingFishSwimRight {
+  0% {
+    transform: translate3d(-24px, 0px, 0) rotate(-3deg);
+  }
+  25% {
+    transform: translate3d(14px, -9px, 0) rotate(4deg);
+  }
+  50% {
+    transform: translate3d(44px, 2px, 0) rotate(-2deg);
+  }
+  75% {
+    transform: translate3d(12px, 10px, 0) rotate(-5deg);
+  }
+  100% {
+    transform: translate3d(-24px, 0px, 0) rotate(-3deg);
+  }
+}
+
+@keyframes livingFishSwimLeft {
+  0% {
+    transform: translate3d(24px, 0px, 0) rotate(3deg);
+  }
+  25% {
+    transform: translate3d(-14px, -10px, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(-44px, 3px, 0) rotate(2deg);
+  }
+  75% {
+    transform: translate3d(-12px, 9px, 0) rotate(5deg);
+  }
+  100% {
+    transform: translate3d(24px, 0px, 0) rotate(3deg);
+  }
+}
+
+@keyframes livingFishTail {
+  0%, 100% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes livingOceanWave {
+  0%, 100% {
+    transform: translate3d(-14px, 0px, 0);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translate3d(16px, -3.5px, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes livingPetalDrift {
+  0% {
+    transform: translate3d(-10px, -14px, 0) rotate(-20deg);
+    opacity: 0;
+  }
+  16% {
+    opacity: 0.92;
+  }
+  52% {
+    transform: translate3d(28px, 84px, 0) rotate(110deg);
+    opacity: 0.88;
+  }
+  86% {
+    opacity: 0.64;
+  }
+  100% {
+    transform: translate3d(-16px, 185px, 0) rotate(240deg);
+    opacity: 0;
+  }
+}
+
+@keyframes livingChimneySmoke {
+  0% {
+    transform: translate3d(0px, 2px, 0) scale(0.6);
+    opacity: 0;
+  }
+  22% {
+    opacity: 0.56;
+  }
+  78% {
+    opacity: 0.24;
+  }
+  100% {
+    transform: translate3d(22px, -68px, 0) scale(1.85);
+    opacity: 0;
+  }
+}
+
+@keyframes livingAuroraWave {
+  0%, 100% {
+    transform: translate3d(-10px, 0px, 0) scaleY(0.95) skewX(-2deg);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(14px, -6px, 0) scaleY(1.07) skewX(3deg);
+    opacity: 1;
+  }
+}
+
+@keyframes livingCoffeeSteam {
+  0% {
+    transform: translate3d(0px, 6px, 0) scaleX(0.92);
+    opacity: 0;
+  }
+  28% {
+    opacity: 0.62;
+  }
+  75% {
+    opacity: 0.34;
+  }
+  100% {
+    transform: translate3d(5px, -22px, 0) scaleX(1.12);
+    opacity: 0;
+  }
+}
+
+.living-firefly {
+  animation: livingFireflyDrift 4.6s ease-in-out infinite;
+}
+
+.living-waterfall-stream {
+  animation: livingWaterfallStream 1.8s linear infinite;
+}
+
+.living-water-glide {
+  animation: livingWaterGlide 4.2s ease-in-out infinite;
+}
+
+.living-water-shimmer {
+  animation: livingWaterShimmer 3.6s ease-in-out infinite;
+}
+
+.living-fish-swim-right {
+  animation: livingFishSwimRight 10s ease-in-out infinite;
+}
+
+.living-fish-swim-left {
+  animation: livingFishSwimLeft 10s ease-in-out infinite;
+}
+
+.living-fish-tail {
+  animation: livingFishTail 0.72s ease-in-out infinite;
+}
+
+.living-ocean-wave {
+  animation: livingOceanWave 5.4s ease-in-out infinite;
+}
+
+.living-petal-drift {
+  animation: livingPetalDrift 6.8s ease-in-out infinite;
+}
+
+.living-chimney-smoke {
+  animation: livingChimneySmoke 4.8s ease-out infinite;
+}
+
+.living-aurora-wave {
+  animation: livingAuroraWave 9.2s ease-in-out infinite;
+}
+
+.living-coffee-steam {
+  animation: livingCoffeeSteam 3.4s ease-in-out infinite;
+}
+
+/* Instant zero-jank pause for all Living Art & My World animation layers */
+.living-paused,
+.living-paused * {
+  animation-play-state: paused !important;
+}
+
+/* My World Isometric Ambient & Smooth Object Unlock Animations */
+@keyframes worldObjectUnlock {
+  0% {
+    transform: translateY(-22px) scale(0.55);
+    opacity: 0;
+  }
+  58% {
+    transform: translateY(3px) scale(1.09);
+    opacity: 1;
+  }
+  78% {
+    transform: translateY(-2px) scale(0.98);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0px) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes worldUnlockRing {
+  0% {
+    transform: scale(0.35);
+    opacity: 0.92;
+  }
+  100% {
+    transform: scale(1.95);
+    opacity: 0;
+  }
+}
+
+@keyframes worldUnlockSpark {
+  0% {
+    transform: translate3d(0px, 6px, 0) scale(0.3);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--spark-x, 12px), var(--spark-y, -38px), 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes worldBoatBob {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.4deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(1.6deg);
+  }
+}
+
+@keyframes worldWaterRipple {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes worldChimneySmoke {
+  0% {
+    transform: translate3d(0px, 4px, 0) scale(0.65);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(-14px, -38px, 0) scale(1.38);
+    opacity: 0;
+  }
+}
+
+@keyframes worldPetalDrift {
+  0% {
+    transform: translate3d(0px, -14px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.9;
+  }
+  65% {
+    transform: translate3d(-28px, 78px, 0) rotate(140deg);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(-52px, 160px, 0) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+@keyframes worldFireflyFloat {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0) scale(0.8);
+    opacity: 0.35;
+  }
+  35% {
+    transform: translate3d(10px, -14px, 0) scale(1.25);
+    opacity: 1;
+  }
+  70% {
+    transform: translate3d(-8px, -6px, 0) scale(0.95);
+    opacity: 0.7;
+  }
+}
+
+.world-unlock-pop {
+  animation: worldObjectUnlock 780ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.world-unlock-ring {
+  animation: worldUnlockRing 1100ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.world-unlock-spark {
+  animation: worldUnlockSpark 1050ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.world-boat-bob {
+  animation: worldBoatBob 3.8s ease-in-out infinite;
+}
+
+.world-water-ripple {
+  animation: worldWaterRipple 2.4s ease-out infinite;
+}
+
+.world-chimney-smoke {
+  animation: worldChimneySmoke 4.2s ease-out infinite;
+}
+
+.world-petal-drift {
+  animation: worldPetalDrift 7.2s ease-in-out infinite;
+}
+
+.world-firefly-float {
+  animation: worldFireflyFloat 4.6s ease-in-out infinite;
+}
+
+@keyframes worldColorBloom {
+  0% {
+    transform: scale(0.08);
+    opacity: 0.25;
+  }
+  70% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.world-color-bloom {
+  animation: worldColorBloom 920ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-twinkle-soft,
+  .animate-steam-rise,
+  .animate-hint-pulse,
+  .animate-pop-fill,
+  .animate-watercolor-bloom,
+  .animate-pastel-sweep,
+  .animate-pencil-wipe,
+  .animate-oil-spread,
+  .living-awaken,
+  .living-rain-drop,
+  .living-rain-splash,
+  .living-snowflake,
+  .living-cloud,
+  .living-candle-flame,
+  .living-halo-pulse,
+  .living-star-glow,
+  .living-butterfly-wing,
+  .living-butterfly-path-a,
+  .living-butterfly-path-b,
+  .living-butterfly-path-c,
+  .living-leaf-sway,
+  .living-leaf-drift,
+  .living-animal-breathe,
+  .living-fire-outer,
+  .living-fire-inner,
+  .living-ember,
+  .living-sleep-mote,
+  .living-firefly,
+  .living-waterfall-stream,
+  .living-water-glide,
+  .living-water-shimmer,
+  .living-fish-swim-right,
+  .living-fish-swim-left,
+  .living-fish-tail,
+  .living-ocean-wave,
+  .living-petal-drift,
+  .living-chimney-smoke,
+  .living-aurora-wave,
+  .living-coffee-steam,
+  .world-unlock-pop,
+  .world-unlock-ring,
+  .world-unlock-spark,
+  .world-boat-bob,
+  .world-water-ripple,
+  .world-chimney-smoke,
+  .world-petal-drift,
+  .world-firefly-float,
+  .world-color-bloom {
+    animation: none !important;
+  }
+}

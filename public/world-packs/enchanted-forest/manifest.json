@@ -1,0 +1,362 @@
+{
+  "ef-mushroom-house": {
+    "objectId": "ef-mushroom-house",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-mushroom-house.png",
+    "difficulties": {
+      "calm": {
+        "regions": 43,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 74,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 90,
+        "colors": 22,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "ef-fairy-cottage": {
+    "objectId": "ef-fairy-cottage",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-fairy-cottage.png",
+    "difficulties": {
+      "calm": {
+        "regions": 77,
+        "colors": 10,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 151,
+        "colors": 16,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 188,
+        "colors": 23,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "ef-magical-tree": {
+    "objectId": "ef-magical-tree",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-magical-tree.png",
+    "difficulties": {
+      "calm": {
+        "regions": 40,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 79,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 124,
+        "colors": 21,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ef-crystal-cave": {
+    "objectId": "ef-crystal-cave",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-crystal-cave.png",
+    "difficulties": {
+      "calm": {
+        "regions": 65,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 105,
+        "colors": 15,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 154,
+        "colors": 22,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "ef-wooden-bridge": {
+    "objectId": "ef-wooden-bridge",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-wooden-bridge.png",
+    "difficulties": {
+      "calm": {
+        "regions": 93,
+        "colors": 9,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 127,
+        "colors": 12,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 173,
+        "colors": 19,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "ef-waterfall": {
+    "objectId": "ef-waterfall",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-waterfall.png",
+    "difficulties": {
+      "calm": {
+        "regions": 76,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 118,
+        "colors": 13,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 141,
+        "colors": 21,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "ef-glowing-mushrooms": {
+    "objectId": "ef-glowing-mushrooms",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-glowing-mushrooms.png",
+    "difficulties": {
+      "calm": {
+        "regions": 49,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 71,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 102,
+        "colors": 22,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ef-fairy-lanterns": {
+    "objectId": "ef-fairy-lanterns",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-fairy-lanterns.png",
+    "difficulties": {
+      "calm": {
+        "regions": 59,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 96,
+        "colors": 14,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 108,
+        "colors": 19,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ef-forest-rabbit": {
+    "objectId": "ef-forest-rabbit",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-forest-rabbit.png",
+    "difficulties": {
+      "calm": {
+        "regions": 33,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 55,
+        "colors": 13,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 60,
+        "colors": 17,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "ef-deer": {
+    "objectId": "ef-deer",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-deer.png",
+    "difficulties": {
+      "calm": {
+        "regions": 32,
+        "colors": 7,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 70,
+        "colors": 12,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 104,
+        "colors": 18,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ef-owl": {
+    "objectId": "ef-owl",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-owl.png",
+    "difficulties": {
+      "calm": {
+        "regions": 49,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 86,
+        "colors": 15,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 113,
+        "colors": 21,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ef-magical-flowers": {
+    "objectId": "ef-magical-flowers",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-magical-flowers.png",
+    "difficulties": {
+      "calm": {
+        "regions": 101,
+        "colors": 11,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "medium": {
+        "regions": 137,
+        "colors": 16,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 165,
+        "colors": 22,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "ef-forest-pond": {
+    "objectId": "ef-forest-pond",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-forest-pond.png",
+    "difficulties": {
+      "calm": {
+        "regions": 23,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 38,
+        "colors": 15,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 61,
+        "colors": 17,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "ef-butterfly-garden": {
+    "objectId": "ef-butterfly-garden",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-butterfly-garden.png",
+    "difficulties": {
+      "calm": {
+        "regions": 47,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 78,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 117,
+        "colors": 23,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ef-treasure-chest": {
+    "objectId": "ef-treasure-chest",
+    "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-treasure-chest.png",
+    "difficulties": {
+      "calm": {
+        "regions": 67,
+        "colors": 10,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 104,
+        "colors": 14,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 140,
+        "colors": 20,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  }
+}

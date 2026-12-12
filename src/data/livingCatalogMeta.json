@@ -1,0 +1,422 @@
+{
+  "living-cozy-rainy-window": {
+    "collection": "cozy-life",
+    "ambientSound": "rain",
+    "difficulties": {
+      "calm": {
+        "regions": 78,
+        "colors": 11,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 132,
+        "colors": 16,
+        "estimatedMinutes": 19
+      },
+      "detailed": {
+        "regions": 189,
+        "colors": 22,
+        "estimatedMinutes": 26
+      }
+    }
+  },
+  "living-cozy-fireplace-snow": {
+    "collection": "cozy-life",
+    "ambientSound": "fireplace",
+    "difficulties": {
+      "calm": {
+        "regions": 88,
+        "colors": 11,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 183,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 323,
+        "colors": 22,
+        "estimatedMinutes": 41
+      }
+    }
+  },
+  "living-cozy-candlelit-reading": {
+    "collection": "cozy-life",
+    "ambientSound": "rain",
+    "difficulties": {
+      "calm": {
+        "regions": 128,
+        "colors": 11,
+        "estimatedMinutes": 17
+      },
+      "medium": {
+        "regions": 239,
+        "colors": 16,
+        "estimatedMinutes": 30
+      },
+      "detailed": {
+        "regions": 307,
+        "colors": 21,
+        "estimatedMinutes": 39
+      }
+    }
+  },
+  "living-cozy-coffee-shop": {
+    "collection": "cozy-life",
+    "ambientSound": "cafe",
+    "difficulties": {
+      "calm": {
+        "regions": 105,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 213,
+        "colors": 16,
+        "estimatedMinutes": 27
+      },
+      "detailed": {
+        "regions": 315,
+        "colors": 22,
+        "estimatedMinutes": 40
+      }
+    }
+  },
+  "living-cozy-moonlit-bedroom": {
+    "collection": "cozy-life",
+    "ambientSound": "wind",
+    "difficulties": {
+      "calm": {
+        "regions": 98,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 168,
+        "colors": 16,
+        "estimatedMinutes": 22
+      },
+      "detailed": {
+        "regions": 285,
+        "colors": 22,
+        "estimatedMinutes": 37
+      }
+    }
+  },
+  "living-magic-enchanted-forest": {
+    "collection": "magical-worlds",
+    "ambientSound": "forest",
+    "difficulties": {
+      "calm": {
+        "regions": 91,
+        "colors": 10,
+        "estimatedMinutes": 13
+      },
+      "medium": {
+        "regions": 179,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 287,
+        "colors": 21,
+        "estimatedMinutes": 37
+      }
+    }
+  },
+  "living-magic-mushroom-village": {
+    "collection": "magical-worlds",
+    "ambientSound": "forest",
+    "difficulties": {
+      "calm": {
+        "regions": 132,
+        "colors": 11,
+        "estimatedMinutes": 17
+      },
+      "medium": {
+        "regions": 203,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 357,
+        "colors": 22,
+        "estimatedMinutes": 45
+      }
+    }
+  },
+  "living-magic-floating-island": {
+    "collection": "magical-worlds",
+    "ambientSound": "water",
+    "difficulties": {
+      "calm": {
+        "regions": 107,
+        "colors": 11,
+        "estimatedMinutes": 15
+      },
+      "medium": {
+        "regions": 174,
+        "colors": 16,
+        "estimatedMinutes": 23
+      },
+      "detailed": {
+        "regions": 272,
+        "colors": 22,
+        "estimatedMinutes": 35
+      }
+    }
+  },
+  "living-magic-crystal-waterfall": {
+    "collection": "magical-worlds",
+    "ambientSound": "water",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 11,
+        "estimatedMinutes": 17
+      },
+      "medium": {
+        "regions": 238,
+        "colors": 16,
+        "estimatedMinutes": 30
+      },
+      "detailed": {
+        "regions": 373,
+        "colors": 22,
+        "estimatedMinutes": 47
+      }
+    }
+  },
+  "living-magic-fairy-garden": {
+    "collection": "magical-worlds",
+    "ambientSound": "forest",
+    "difficulties": {
+      "calm": {
+        "regions": 100,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 185,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 350,
+        "colors": 22,
+        "estimatedMinutes": 44
+      }
+    }
+  },
+  "living-nature-koi-garden": {
+    "collection": "living-nature",
+    "ambientSound": "water",
+    "difficulties": {
+      "calm": {
+        "regions": 96,
+        "colors": 11,
+        "estimatedMinutes": 13
+      },
+      "medium": {
+        "regions": 186,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 317,
+        "colors": 22,
+        "estimatedMinutes": 40
+      }
+    }
+  },
+  "living-nature-butterfly-garden": {
+    "collection": "living-nature",
+    "ambientSound": "wind",
+    "difficulties": {
+      "calm": {
+        "regions": 83,
+        "colors": 11,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 134,
+        "colors": 16,
+        "estimatedMinutes": 19
+      },
+      "detailed": {
+        "regions": 254,
+        "colors": 22,
+        "estimatedMinutes": 33
+      }
+    }
+  },
+  "living-nature-coral-reef": {
+    "collection": "living-nature",
+    "ambientSound": "ocean",
+    "difficulties": {
+      "calm": {
+        "regions": 81,
+        "colors": 11,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 151,
+        "colors": 16,
+        "estimatedMinutes": 21
+      },
+      "detailed": {
+        "regions": 233,
+        "colors": 22,
+        "estimatedMinutes": 31
+      }
+    }
+  },
+  "living-nature-mountain-lake": {
+    "collection": "living-nature",
+    "ambientSound": "wind",
+    "difficulties": {
+      "calm": {
+        "regions": 70,
+        "colors": 11,
+        "estimatedMinutes": 10
+      },
+      "medium": {
+        "regions": 127,
+        "colors": 16,
+        "estimatedMinutes": 18
+      },
+      "detailed": {
+        "regions": 215,
+        "colors": 22,
+        "estimatedMinutes": 29
+      }
+    }
+  },
+  "living-nature-ocean-sunset": {
+    "collection": "living-nature",
+    "ambientSound": "ocean",
+    "difficulties": {
+      "calm": {
+        "regions": 65,
+        "colors": 11,
+        "estimatedMinutes": 10
+      },
+      "medium": {
+        "regions": 133,
+        "colors": 16,
+        "estimatedMinutes": 19
+      },
+      "detailed": {
+        "regions": 160,
+        "colors": 21,
+        "estimatedMinutes": 23
+      }
+    }
+  },
+  "living-season-christmas-village": {
+    "collection": "seasonal",
+    "ambientSound": "wind",
+    "difficulties": {
+      "calm": {
+        "regions": 61,
+        "colors": 11,
+        "estimatedMinutes": 9
+      },
+      "medium": {
+        "regions": 126,
+        "colors": 16,
+        "estimatedMinutes": 18
+      },
+      "detailed": {
+        "regions": 192,
+        "colors": 22,
+        "estimatedMinutes": 27
+      }
+    }
+  },
+  "living-season-autumn-park": {
+    "collection": "seasonal",
+    "ambientSound": "wind",
+    "difficulties": {
+      "calm": {
+        "regions": 95,
+        "colors": 11,
+        "estimatedMinutes": 13
+      },
+      "medium": {
+        "regions": 192,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 340,
+        "colors": 22,
+        "estimatedMinutes": 43
+      }
+    }
+  },
+  "living-season-sakura-street": {
+    "collection": "seasonal",
+    "ambientSound": "wind",
+    "difficulties": {
+      "calm": {
+        "regions": 117,
+        "colors": 11,
+        "estimatedMinutes": 16
+      },
+      "medium": {
+        "regions": 240,
+        "colors": 16,
+        "estimatedMinutes": 30
+      },
+      "detailed": {
+        "regions": 376,
+        "colors": 22,
+        "estimatedMinutes": 47
+      }
+    }
+  },
+  "living-season-summer-beach": {
+    "collection": "seasonal",
+    "ambientSound": "ocean",
+    "difficulties": {
+      "calm": {
+        "regions": 90,
+        "colors": 11,
+        "estimatedMinutes": 13
+      },
+      "medium": {
+        "regions": 164,
+        "colors": 16,
+        "estimatedMinutes": 22
+      },
+      "detailed": {
+        "regions": 252,
+        "colors": 22,
+        "estimatedMinutes": 33
+      }
+    }
+  },
+  "living-season-northern-lights": {
+    "collection": "seasonal",
+    "ambientSound": "fireplace",
+    "difficulties": {
+      "calm": {
+        "regions": 79,
+        "colors": 11,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 159,
+        "colors": 16,
+        "estimatedMinutes": 21
+      },
+      "detailed": {
+        "regions": 220,
+        "colors": 22,
+        "estimatedMinutes": 30
+      }
+    }
+  }
+}

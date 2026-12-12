@@ -1,0 +1,8 @@
+{
+  "name": "Colorlune",
+  "description": "Color your calm. A cozy, mobile-first coloring sanctuary featuring Classic Color, Pixel Color, Art Color, and Living Art.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

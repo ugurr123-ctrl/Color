@@ -1,0 +1,362 @@
+{
+  "zg-tea-house": {
+    "objectId": "zg-tea-house",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-tea-house.png",
+    "difficulties": {
+      "calm": {
+        "regions": 90,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 165,
+        "colors": 16,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 204,
+        "colors": 22,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "zg-koi-pond": {
+    "objectId": "zg-koi-pond",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-koi-pond.png",
+    "difficulties": {
+      "calm": {
+        "regions": 35,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 46,
+        "colors": 13,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 52,
+        "colors": 19,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "zg-stone-lantern": {
+    "objectId": "zg-stone-lantern",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-stone-lantern.png",
+    "difficulties": {
+      "calm": {
+        "regions": 30,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 52,
+        "colors": 15,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 69,
+        "colors": 21,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "zg-bamboo-grove": {
+    "objectId": "zg-bamboo-grove",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-bamboo-grove.png",
+    "difficulties": {
+      "calm": {
+        "regions": 83,
+        "colors": 8,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 130,
+        "colors": 12,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 173,
+        "colors": 17,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "zg-wooden-bridge": {
+    "objectId": "zg-wooden-bridge",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-wooden-bridge.png",
+    "difficulties": {
+      "calm": {
+        "regions": 82,
+        "colors": 10,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 149,
+        "colors": 14,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 172,
+        "colors": 20,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "zg-bonsai-tree": {
+    "objectId": "zg-bonsai-tree",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-bonsai-tree.png",
+    "difficulties": {
+      "calm": {
+        "regions": 50,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 85,
+        "colors": 15,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 109,
+        "colors": 19,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "zg-sand-garden": {
+    "objectId": "zg-sand-garden",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-sand-garden.png",
+    "difficulties": {
+      "calm": {
+        "regions": 28,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 51,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 81,
+        "colors": 17,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "zg-waterfall": {
+    "objectId": "zg-waterfall",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-waterfall.png",
+    "difficulties": {
+      "calm": {
+        "regions": 48,
+        "colors": 9,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 87,
+        "colors": 15,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 128,
+        "colors": 20,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "zg-lotus-flowers": {
+    "objectId": "zg-lotus-flowers",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-lotus-flowers.png",
+    "difficulties": {
+      "calm": {
+        "regions": 64,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 112,
+        "colors": 15,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 131,
+        "colors": 19,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "zg-stepping-stones": {
+    "objectId": "zg-stepping-stones",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-stepping-stones.png",
+    "difficulties": {
+      "calm": {
+        "regions": 39,
+        "colors": 8,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 87,
+        "colors": 14,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 104,
+        "colors": 20,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "zg-cherry-blossom": {
+    "objectId": "zg-cherry-blossom",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-cherry-blossom.png",
+    "difficulties": {
+      "calm": {
+        "regions": 40,
+        "colors": 8,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 106,
+        "colors": 14,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 144,
+        "colors": 20,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "zg-bamboo-fountain": {
+    "objectId": "zg-bamboo-fountain",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-bamboo-fountain.png",
+    "difficulties": {
+      "calm": {
+        "regions": 49,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 95,
+        "colors": 16,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 106,
+        "colors": 22,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "zg-wind-chimes": {
+    "objectId": "zg-wind-chimes",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-wind-chimes.png",
+    "difficulties": {
+      "calm": {
+        "regions": 23,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 28,
+        "colors": 15,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 51,
+        "colors": 19,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "zg-stone-gate": {
+    "objectId": "zg-stone-gate",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-stone-gate.png",
+    "difficulties": {
+      "calm": {
+        "regions": 79,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 130,
+        "colors": 15,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 139,
+        "colors": 21,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "zg-moss-garden": {
+    "objectId": "zg-moss-garden",
+    "thumbUrl": "/world-packs/zen-garden/thumbs/zg-moss-garden.png",
+    "difficulties": {
+      "calm": {
+        "regions": 43,
+        "colors": 10,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 101,
+        "colors": 15,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 130,
+        "colors": 21,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "dc-bakery": {
+    "objectId": "dc-bakery",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-bakery.png",
+    "difficulties": {
+      "calm": {
+        "regions": 73,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 109,
+        "colors": 16,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 131,
+        "colors": 23,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "dc-bookshop": {
+    "objectId": "dc-bookshop",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-bookshop.png",
+    "difficulties": {
+      "calm": {
+        "regions": 87,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 154,
+        "colors": 16,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 193,
+        "colors": 21,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "dc-coffee-shop": {
+    "objectId": "dc-coffee-shop",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-coffee-shop.png",
+    "difficulties": {
+      "calm": {
+        "regions": 52,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 101,
+        "colors": 16,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 108,
+        "colors": 21,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "dc-clock-tower": {
+    "objectId": "dc-clock-tower",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-clock-tower.png",
+    "difficulties": {
+      "calm": {
+        "regions": 51,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 60,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 87,
+        "colors": 21,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "dc-flower-shop": {
+    "objectId": "dc-flower-shop",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-flower-shop.png",
+    "difficulties": {
+      "calm": {
+        "regions": 84,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 139,
+        "colors": 16,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 175,
+        "colors": 23,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "dc-miniature-tram": {
+    "objectId": "dc-miniature-tram",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-miniature-tram.png",
+    "difficulties": {
+      "calm": {
+        "regions": 84,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 122,
+        "colors": 16,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 150,
+        "colors": 22,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "dc-fountain-plaza": {
+    "objectId": "dc-fountain-plaza",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-fountain-plaza.png",
+    "difficulties": {
+      "calm": {
+        "regions": 30,
+        "colors": 6,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 56,
+        "colors": 13,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 88,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "dc-street-lamps": {
+    "objectId": "dc-street-lamps",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-street-lamps.png",
+    "difficulties": {
+      "calm": {
+        "regions": 68,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 115,
+        "colors": 16,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 157,
+        "colors": 23,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "dc-park-trees": {
+    "objectId": "dc-park-trees",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-park-trees.png",
+    "difficulties": {
+      "calm": {
+        "regions": 43,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 80,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 144,
+        "colors": 22,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "dc-cafe-tables": {
+    "objectId": "dc-cafe-tables",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-cafe-tables.png",
+    "difficulties": {
+      "calm": {
+        "regions": 34,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 74,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 89,
+        "colors": 21,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "dc-art-gallery": {
+    "objectId": "dc-art-gallery",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-art-gallery.png",
+    "difficulties": {
+      "calm": {
+        "regions": 75,
+        "colors": 10,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 116,
+        "colors": 15,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 155,
+        "colors": 21,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "dc-bicycle": {
+    "objectId": "dc-bicycle",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-bicycle.png",
+    "difficulties": {
+      "calm": {
+        "regions": 72,
+        "colors": 11,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 139,
+        "colors": 16,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 183,
+        "colors": 23,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "dc-street-musician": {
+    "objectId": "dc-street-musician",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-street-musician.png",
+    "difficulties": {
+      "calm": {
+        "regions": 57,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 98,
+        "colors": 16,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 144,
+        "colors": 21,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "dc-bridge": {
+    "objectId": "dc-bridge",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-bridge.png",
+    "difficulties": {
+      "calm": {
+        "regions": 39,
+        "colors": 10,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 71,
+        "colors": 14,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 86,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "dc-rooftop-garden": {
+    "objectId": "dc-rooftop-garden",
+    "thumbUrl": "/world-packs/dream-city/thumbs/dc-rooftop-garden.png",
+    "difficulties": {
+      "calm": {
+        "regions": 130,
+        "colors": 11,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "medium": {
+        "regions": 214,
+        "colors": 16,
+        "estimatedMinutes": 9,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 256,
+        "colors": 22,
+        "estimatedMinutes": 9,
+        "score": 100
+      }
+    }
+  }
+}

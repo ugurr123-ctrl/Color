@@ -1,0 +1,362 @@
+{
+  "op-coral-reef": {
+    "objectId": "op-coral-reef",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-coral-reef.png",
+    "difficulties": {
+      "calm": {
+        "regions": 59,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 117,
+        "colors": 15,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 115,
+        "colors": 21,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "op-sea-turtle": {
+    "objectId": "op-sea-turtle",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-sea-turtle.png",
+    "difficulties": {
+      "calm": {
+        "regions": 27,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 57,
+        "colors": 12,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 77,
+        "colors": 17,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "op-tropical-fish": {
+    "objectId": "op-tropical-fish",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-tropical-fish.png",
+    "difficulties": {
+      "calm": {
+        "regions": 50,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 71,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 86,
+        "colors": 19,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "op-lighthouse": {
+    "objectId": "op-lighthouse",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-lighthouse.png",
+    "difficulties": {
+      "calm": {
+        "regions": 39,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 60,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 62,
+        "colors": 20,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "op-seashell-house": {
+    "objectId": "op-seashell-house",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-seashell-house.png",
+    "difficulties": {
+      "calm": {
+        "regions": 62,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 130,
+        "colors": 16,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 120,
+        "colors": 19,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "op-submarine": {
+    "objectId": "op-submarine",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-submarine.png",
+    "difficulties": {
+      "calm": {
+        "regions": 40,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 52,
+        "colors": 16,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 71,
+        "colors": 21,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "op-jellyfish": {
+    "objectId": "op-jellyfish",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-jellyfish.png",
+    "difficulties": {
+      "calm": {
+        "regions": 60,
+        "colors": 8,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 106,
+        "colors": 12,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 138,
+        "colors": 17,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "op-treasure-chest": {
+    "objectId": "op-treasure-chest",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-treasure-chest.png",
+    "difficulties": {
+      "calm": {
+        "regions": 118,
+        "colors": 10,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "medium": {
+        "regions": 169,
+        "colors": 16,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 199,
+        "colors": 23,
+        "estimatedMinutes": 7,
+        "score": 100
+      }
+    }
+  },
+  "op-kelp-forest": {
+    "objectId": "op-kelp-forest",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-kelp-forest.png",
+    "difficulties": {
+      "calm": {
+        "regions": 48,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 74,
+        "colors": 16,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 160,
+        "colors": 21,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "op-pearl-oyster": {
+    "objectId": "op-pearl-oyster",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-pearl-oyster.png",
+    "difficulties": {
+      "calm": {
+        "regions": 44,
+        "colors": 10,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 68,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 82,
+        "colors": 18,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "op-starfish": {
+    "objectId": "op-starfish",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-starfish.png",
+    "difficulties": {
+      "calm": {
+        "regions": 38,
+        "colors": 7,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 48,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 68,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "op-seahorse": {
+    "objectId": "op-seahorse",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-seahorse.png",
+    "difficulties": {
+      "calm": {
+        "regions": 20,
+        "colors": 7,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 54,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 76,
+        "colors": 13,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "op-dolphin": {
+    "objectId": "op-dolphin",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-dolphin.png",
+    "difficulties": {
+      "calm": {
+        "regions": 13,
+        "colors": 4,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 32,
+        "colors": 8,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 50,
+        "colors": 10,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "op-anchor": {
+    "objectId": "op-anchor",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-anchor.png",
+    "difficulties": {
+      "calm": {
+        "regions": 60,
+        "colors": 7,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 116,
+        "colors": 12,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 137,
+        "colors": 18,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "op-glowing-corals": {
+    "objectId": "op-glowing-corals",
+    "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-glowing-corals.png",
+    "difficulties": {
+      "calm": {
+        "regions": 119,
+        "colors": 11,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "medium": {
+        "regions": 166,
+        "colors": 14,
+        "estimatedMinutes": 7,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 238,
+        "colors": 19,
+        "estimatedMinutes": 9,
+        "score": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "art-wc-cottage-garden": {
+    "artStyle": "watercolor",
+    "difficulties": {
+      "calm": {
+        "regions": 128,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 227,
+        "colors": 16,
+        "estimatedMinutes": 27
+      },
+      "detailed": {
+        "regions": 374,
+        "colors": 22,
+        "estimatedMinutes": 49
+      }
+    }
+  },
+  "art-wc-cherry-blossom": {
+    "artStyle": "watercolor",
+    "difficulties": {
+      "calm": {
+        "regions": 96,
+        "colors": 11,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 200,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 318,
+        "colors": 22,
+        "estimatedMinutes": 41
+      }
+    }
+  },
+  "art-wc-wildflower-bouquet": {
+    "artStyle": "watercolor",
+    "difficulties": {
+      "calm": {
+        "regions": 86,
+        "colors": 11,
+        "estimatedMinutes": 9
+      },
+      "medium": {
+        "regions": 180,
+        "colors": 16,
+        "estimatedMinutes": 22
+      },
+      "detailed": {
+        "regions": 289,
+        "colors": 22,
+        "estimatedMinutes": 38
+      }
+    }
+  },
+  "art-wc-mediterranean-seaside": {
+    "artStyle": "watercolor",
+    "difficulties": {
+      "calm": {
+        "regions": 114,
+        "colors": 11,
+        "estimatedMinutes": 13
+      },
+      "medium": {
+        "regions": 199,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 337,
+        "colors": 22,
+        "estimatedMinutes": 44
+      }
+    }
+  },
+  "art-wc-birds-botanical": {
+    "artStyle": "watercolor",
+    "difficulties": {
+      "calm": {
+        "regions": 105,
+        "colors": 11,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 196,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 319,
+        "colors": 22,
+        "estimatedMinutes": 41
+      }
+    }
+  },
+  "art-ps-lavender-sunset": {
+    "artStyle": "pastel",
+    "difficulties": {
+      "calm": {
+        "regions": 132,
+        "colors": 11,
+        "estimatedMinutes": 15
+      },
+      "medium": {
+        "regions": 236,
+        "colors": 16,
+        "estimatedMinutes": 28
+      },
+      "detailed": {
+        "regions": 383,
+        "colors": 22,
+        "estimatedMinutes": 50
+      }
+    }
+  },
+  "art-ps-sleeping-kitten": {
+    "artStyle": "pastel",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 238,
+        "colors": 16,
+        "estimatedMinutes": 29
+      },
+      "detailed": {
+        "regions": 389,
+        "colors": 22,
+        "estimatedMinutes": 51
+      }
+    }
+  },
+  "art-ps-dreamy-mountain": {
+    "artStyle": "pastel",
+    "difficulties": {
+      "calm": {
+        "regions": 77,
+        "colors": 11,
+        "estimatedMinutes": 8
+      },
+      "medium": {
+        "regions": 132,
+        "colors": 16,
+        "estimatedMinutes": 16
+      },
+      "detailed": {
+        "regions": 200,
+        "colors": 22,
+        "estimatedMinutes": 26
+      }
+    }
+  },
+  "art-ps-moonlit-forest": {
+    "artStyle": "pastel",
+    "difficulties": {
+      "calm": {
+        "regions": 77,
+        "colors": 11,
+        "estimatedMinutes": 8
+      },
+      "medium": {
+        "regions": 175,
+        "colors": 16,
+        "estimatedMinutes": 21
+      },
+      "detailed": {
+        "regions": 308,
+        "colors": 22,
+        "estimatedMinutes": 40
+      }
+    }
+  },
+  "art-ps-cozy-bedroom": {
+    "artStyle": "pastel",
+    "difficulties": {
+      "calm": {
+        "regions": 125,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 240,
+        "colors": 16,
+        "estimatedMinutes": 29
+      },
+      "detailed": {
+        "regions": 388,
+        "colors": 22,
+        "estimatedMinutes": 50
+      }
+    }
+  },
+  "art-pn-butterfly-garden": {
+    "artStyle": "pencil",
+    "difficulties": {
+      "calm": {
+        "regions": 83,
+        "colors": 11,
+        "estimatedMinutes": 9
+      },
+      "medium": {
+        "regions": 190,
+        "colors": 16,
+        "estimatedMinutes": 23
+      },
+      "detailed": {
+        "regions": 388,
+        "colors": 22,
+        "estimatedMinutes": 50
+      }
+    }
+  },
+  "art-pn-tropical-bird": {
+    "artStyle": "pencil",
+    "difficulties": {
+      "calm": {
+        "regions": 92,
+        "colors": 11,
+        "estimatedMinutes": 10
+      },
+      "medium": {
+        "regions": 238,
+        "colors": 16,
+        "estimatedMinutes": 29
+      },
+      "detailed": {
+        "regions": 383,
+        "colors": 22,
+        "estimatedMinutes": 50
+      }
+    }
+  },
+  "art-pn-vintage-bicycle": {
+    "artStyle": "pencil",
+    "difficulties": {
+      "calm": {
+        "regions": 94,
+        "colors": 11,
+        "estimatedMinutes": 10
+      },
+      "medium": {
+        "regions": 191,
+        "colors": 16,
+        "estimatedMinutes": 23
+      },
+      "detailed": {
+        "regions": 310,
+        "colors": 22,
+        "estimatedMinutes": 40
+      }
+    }
+  },
+  "art-pn-botanical-illustration": {
+    "artStyle": "pencil",
+    "difficulties": {
+      "calm": {
+        "regions": 99,
+        "colors": 11,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 239,
+        "colors": 16,
+        "estimatedMinutes": 29
+      },
+      "detailed": {
+        "regions": 373,
+        "colors": 20,
+        "estimatedMinutes": 48
+      }
+    }
+  },
+  "art-pn-woodland-animals": {
+    "artStyle": "pencil",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 232,
+        "colors": 16,
+        "estimatedMinutes": 28
+      },
+      "detailed": {
+        "regions": 387,
+        "colors": 22,
+        "estimatedMinutes": 50
+      }
+    }
+  },
+  "art-ol-italian-village": {
+    "artStyle": "oil",
+    "difficulties": {
+      "calm": {
+        "regions": 132,
+        "colors": 11,
+        "estimatedMinutes": 15
+      },
+      "medium": {
+        "regions": 230,
+        "colors": 16,
+        "estimatedMinutes": 28
+      },
+      "detailed": {
+        "regions": 381,
+        "colors": 22,
+        "estimatedMinutes": 50
+      }
+    }
+  },
+  "art-ol-sunflower-field": {
+    "artStyle": "oil",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 227,
+        "colors": 16,
+        "estimatedMinutes": 27
+      },
+      "detailed": {
+        "regions": 369,
+        "colors": 22,
+        "estimatedMinutes": 48
+      }
+    }
+  },
+  "art-ol-paris-street": {
+    "artStyle": "oil",
+    "difficulties": {
+      "calm": {
+        "regions": 126,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 229,
+        "colors": 16,
+        "estimatedMinutes": 27
+      },
+      "detailed": {
+        "regions": 379,
+        "colors": 22,
+        "estimatedMinutes": 49
+      }
+    }
+  },
+  "art-ol-autumn-landscape": {
+    "artStyle": "oil",
+    "difficulties": {
+      "calm": {
+        "regions": 128,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 231,
+        "colors": 16,
+        "estimatedMinutes": 28
+      },
+      "detailed": {
+        "regions": 371,
+        "colors": 22,
+        "estimatedMinutes": 48
+      }
+    }
+  },
+  "art-ol-countryside-cottage": {
+    "artStyle": "oil",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 11,
+        "estimatedMinutes": 14
+      },
+      "medium": {
+        "regions": 235,
+        "colors": 16,
+        "estimatedMinutes": 28
+      },
+      "detailed": {
+        "regions": 379,
+        "colors": 22,
+        "estimatedMinutes": 49
+      }
+    }
+  }
+}

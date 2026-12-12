@@ -1,0 +1,4379 @@
+[
+  {
+    "id": "cozy-village",
+    "nameKey": "world.cozy-village.name",
+    "subtitleKey": "world.cozy-village.subtitle",
+    "assetStatus": "ready",
+    "packageVersion": 1,
+    "unlockRule": {
+      "type": "free"
+    },
+    "ambientSoundTheme": "cozy-village",
+    "completionBadgeKey": "world.badge.cozy-village",
+    "theme": {
+      "skyTop": "#F6F0E4",
+      "skyBottom": "#F8F3E8",
+      "islandTop": "#B8CE9F",
+      "islandTopAccent": "#A5BF89",
+      "islandLeft": "#B9957E",
+      "islandRight": "#9A7763",
+      "rimColor": "#8FAF74",
+      "pathColor": "#E9D9C2",
+      "waterColor": "#72C8CE",
+      "waterDeep": "#4EA1AD",
+      "accentColor": "#8C65B5",
+      "accentSoft": "#EFEAF7",
+      "isNight": false,
+      "baseStyle": "village-brick"
+    },
+    "ambientEffects": [
+      {
+        "id": "cv-clouds",
+        "type": "clouds",
+        "color": "#FFFFFF",
+        "count": 3
+      },
+      {
+        "id": "cv-butterflies",
+        "type": "butterflies",
+        "color": "#F2C1AF",
+        "count": 3
+      },
+      {
+        "id": "cv-petals",
+        "type": "sakura-petals",
+        "color": "#F7B6C8",
+        "count": 6
+      }
+    ],
+    "nightLights": [
+      {
+        "x": 456,
+        "y": 318,
+        "r": 32,
+        "color": "#FFE08A"
+      },
+      {
+        "x": 546,
+        "y": 302,
+        "r": 30,
+        "color": "#FFE08A"
+      },
+      {
+        "x": 798,
+        "y": 336,
+        "r": 32,
+        "color": "#FFD882"
+      },
+      {
+        "x": 502,
+        "y": 548,
+        "r": 52,
+        "color": "#FFE38C",
+        "flicker": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "cv-cottage",
+        "worldId": "cozy-village",
+        "assetKey": "cv-cottage",
+        "nameKey": "world.obj.cv-cottage.name",
+        "descriptionKey": "world.obj.cv-cottage.desc",
+        "artworkId": "world:cozy-village:cv-cottage",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cottage.png",
+        "zIndex": 10,
+        "x": 494,
+        "y": 268,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 182,
+          "ry": 172
+        },
+        "thumbRadius": 175,
+        "hotspot": {
+          "x": 494,
+          "y": 268
+        },
+        "accentColor": "#8C65B5",
+        "ambientAnimation": "smoke",
+        "nightLights": [
+          {
+            "x": 456,
+            "y": 318,
+            "r": 38,
+            "color": "#FFE08A"
+          },
+          {
+            "x": 546,
+            "y": 302,
+            "r": 34,
+            "color": "#FFE08A"
+          }
+        ],
+        "difficultyMeta": {
+          "calm": {
+            "regions": 55,
+            "colors": 7,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 85,
+            "colors": 14,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 116,
+            "colors": 22,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "cv-cherry-tree",
+        "worldId": "cozy-village",
+        "assetKey": "cv-cherry-tree",
+        "nameKey": "world.obj.cv-cherry-tree.name",
+        "descriptionKey": "world.obj.cv-cherry-tree.desc",
+        "artworkId": "world:cozy-village:cv-cherry-tree",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cherry-tree.png",
+        "zIndex": 15,
+        "x": 192,
+        "y": 318,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 152,
+          "ry": 172
+        },
+        "thumbRadius": 165,
+        "hotspot": {
+          "x": 192,
+          "y": 318
+        },
+        "accentColor": "#E598A8",
+        "ambientAnimation": "sway",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 46,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 97,
+            "colors": 14,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 161,
+            "colors": 21,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "cv-cafe",
+        "worldId": "cozy-village",
+        "assetKey": "cv-cafe",
+        "nameKey": "world.obj.cv-cafe.name",
+        "descriptionKey": "world.obj.cv-cafe.desc",
+        "artworkId": "world:cozy-village:cv-cafe",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cafe.png",
+        "zIndex": 20,
+        "x": 786,
+        "y": 310,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 146,
+          "ry": 152
+        },
+        "thumbRadius": 150,
+        "hotspot": {
+          "x": 786,
+          "y": 310
+        },
+        "accentColor": "#D98A74",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 798,
+            "y": 336,
+            "r": 36,
+            "color": "#FFD882"
+          }
+        ],
+        "difficultyMeta": {
+          "calm": {
+            "regions": 65,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 93,
+            "colors": 16,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 106,
+            "colors": 23,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "cv-fence",
+        "worldId": "cozy-village",
+        "assetKey": "cv-fence",
+        "nameKey": "world.obj.cv-fence.name",
+        "descriptionKey": "world.obj.cv-fence.desc",
+        "artworkId": "world:cozy-village:cv-fence",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-fence.png",
+        "zIndex": 25,
+        "x": 402,
+        "y": 428,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 116,
+          "ry": 78
+        },
+        "extraZones": [
+          {
+            "x": 684,
+            "y": 392,
+            "rx": 92,
+            "ry": 72
+          }
+        ],
+        "thumbRadius": 120,
+        "hotspot": {
+          "x": 402,
+          "y": 428
+        },
+        "accentColor": "#C49A84",
+        "ambientAnimation": "none",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 86,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 163,
+            "colors": 16,
+            "estimatedMinutes": 7
+          },
+          "detailed": {
+            "regions": 214,
+            "colors": 23,
+            "estimatedMinutes": 8
+          }
+        }
+      },
+      {
+        "id": "cv-flower-pots",
+        "worldId": "cozy-village",
+        "assetKey": "cv-flower-pots",
+        "nameKey": "world.obj.cv-flower-pots.name",
+        "descriptionKey": "world.obj.cv-flower-pots.desc",
+        "artworkId": "world:cozy-village:cv-flower-pots",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-flower-pots.png",
+        "zIndex": 30,
+        "x": 516,
+        "y": 430,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 84,
+          "ry": 74
+        },
+        "extraZones": [
+          {
+            "x": 642,
+            "y": 384,
+            "rx": 78,
+            "ry": 68
+          }
+        ],
+        "thumbRadius": 110,
+        "hotspot": {
+          "x": 516,
+          "y": 430
+        },
+        "accentColor": "#D88296",
+        "ambientAnimation": "sway",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 92,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 134,
+            "colors": 16,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 205,
+            "colors": 23,
+            "estimatedMinutes": 8
+          }
+        }
+      },
+      {
+        "id": "cv-fountain",
+        "worldId": "cozy-village",
+        "assetKey": "cv-fountain",
+        "nameKey": "world.obj.cv-fountain.name",
+        "descriptionKey": "world.obj.cv-fountain.desc",
+        "artworkId": "world:cozy-village:cv-fountain",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-fountain.png",
+        "zIndex": 35,
+        "x": 356,
+        "y": 496,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 106,
+          "ry": 112
+        },
+        "thumbRadius": 115,
+        "hotspot": {
+          "x": 356,
+          "y": 496
+        },
+        "accentColor": "#5DA8B8",
+        "ambientAnimation": "ripple",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 91,
+            "colors": 10,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 162,
+            "colors": 15,
+            "estimatedMinutes": 7
+          },
+          "detailed": {
+            "regions": 201,
+            "colors": 23,
+            "estimatedMinutes": 8
+          }
+        }
+      },
+      {
+        "id": "cv-pathway",
+        "worldId": "cozy-village",
+        "assetKey": "cv-pathway",
+        "nameKey": "world.obj.cv-pathway.name",
+        "descriptionKey": "world.obj.cv-pathway.desc",
+        "artworkId": "world:cozy-village:cv-pathway",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-pathway.png",
+        "zIndex": 40,
+        "x": 584,
+        "y": 506,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 132,
+          "ry": 112
+        },
+        "extraZones": [
+          {
+            "x": 438,
+            "y": 640,
+            "rx": 122,
+            "ry": 96
+          }
+        ],
+        "thumbRadius": 130,
+        "hotspot": {
+          "x": 584,
+          "y": 506
+        },
+        "accentColor": "#B5A592",
+        "ambientAnimation": "none",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 71,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 111,
+            "colors": 16,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 160,
+            "colors": 21,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "cv-butterfly-garden",
+        "worldId": "cozy-village",
+        "assetKey": "cv-butterfly-garden",
+        "nameKey": "world.obj.cv-butterfly-garden.name",
+        "descriptionKey": "world.obj.cv-butterfly-garden.desc",
+        "artworkId": "world:cozy-village:cv-butterfly-garden",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-butterfly-garden.png",
+        "zIndex": 45,
+        "x": 862,
+        "y": 472,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 114,
+          "ry": 106
+        },
+        "thumbRadius": 115,
+        "hotspot": {
+          "x": 862,
+          "y": 472
+        },
+        "accentColor": "#B286C7",
+        "ambientAnimation": "float",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 70,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 123,
+            "colors": 16,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 194,
+            "colors": 22,
+            "estimatedMinutes": 7
+          }
+        }
+      },
+      {
+        "id": "cv-vegetable-garden",
+        "worldId": "cozy-village",
+        "assetKey": "cv-vegetable-garden",
+        "nameKey": "world.obj.cv-vegetable-garden.name",
+        "descriptionKey": "world.obj.cv-vegetable-garden.desc",
+        "artworkId": "world:cozy-village:cv-vegetable-garden",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-vegetable-garden.png",
+        "zIndex": 50,
+        "x": 768,
+        "y": 568,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 126,
+          "ry": 106
+        },
+        "thumbRadius": 125,
+        "hotspot": {
+          "x": 768,
+          "y": 568
+        },
+        "accentColor": "#E28B56",
+        "ambientAnimation": "sway",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 62,
+            "colors": 9,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 77,
+            "colors": 14,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 125,
+            "colors": 19,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "cv-bridge",
+        "worldId": "cozy-village",
+        "assetKey": "cv-bridge",
+        "nameKey": "world.obj.cv-bridge.name",
+        "descriptionKey": "world.obj.cv-bridge.desc",
+        "artworkId": "world:cozy-village:cv-bridge",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-bridge.png",
+        "zIndex": 55,
+        "x": 276,
+        "y": 598,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 116,
+          "ry": 88
+        },
+        "thumbRadius": 120,
+        "hotspot": {
+          "x": 276,
+          "y": 598
+        },
+        "accentColor": "#B47E58",
+        "ambientAnimation": "none",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 41,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 88,
+            "colors": 16,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 126,
+            "colors": 22,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "cv-pond",
+        "worldId": "cozy-village",
+        "assetKey": "cv-pond",
+        "nameKey": "world.obj.cv-pond.name",
+        "descriptionKey": "world.obj.cv-pond.desc",
+        "artworkId": "world:cozy-village:cv-pond",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-pond.png",
+        "zIndex": 60,
+        "x": 268,
+        "y": 664,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 156,
+          "ry": 122
+        },
+        "thumbRadius": 145,
+        "hotspot": {
+          "x": 268,
+          "y": 664
+        },
+        "accentColor": "#53B8C4",
+        "ambientAnimation": "ripple",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 30,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 48,
+            "colors": 15,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 76,
+            "colors": 19,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "cv-lantern",
+        "worldId": "cozy-village",
+        "assetKey": "cv-lantern",
+        "nameKey": "world.obj.cv-lantern.name",
+        "descriptionKey": "world.obj.cv-lantern.desc",
+        "artworkId": "world:cozy-village:cv-lantern",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-lantern.png",
+        "zIndex": 65,
+        "x": 502,
+        "y": 596,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 78,
+          "ry": 112
+        },
+        "thumbRadius": 110,
+        "hotspot": {
+          "x": 502,
+          "y": 596
+        },
+        "accentColor": "#E5AE54",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 502,
+            "y": 548,
+            "r": 58,
+            "color": "#FFE48E",
+            "flicker": true
+          }
+        ],
+        "difficultyMeta": {
+          "calm": {
+            "regions": 43,
+            "colors": 10,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 73,
+            "colors": 15,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 94,
+            "colors": 20,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "cv-cat",
+        "worldId": "cozy-village",
+        "assetKey": "cv-cat",
+        "nameKey": "world.obj.cv-cat.name",
+        "descriptionKey": "world.obj.cv-cat.desc",
+        "artworkId": "world:cozy-village:cv-cat",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-cat.png",
+        "zIndex": 70,
+        "x": 622,
+        "y": 616,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 96,
+          "ry": 86
+        },
+        "thumbRadius": 96,
+        "hotspot": {
+          "x": 622,
+          "y": 616
+        },
+        "accentColor": "#E59866",
+        "ambientAnimation": "breathe",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 28,
+            "colors": 8,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 62,
+            "colors": 12,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 85,
+            "colors": 15,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "cv-bench",
+        "worldId": "cozy-village",
+        "assetKey": "cv-bench",
+        "nameKey": "world.obj.cv-bench.name",
+        "descriptionKey": "world.obj.cv-bench.desc",
+        "artworkId": "world:cozy-village:cv-bench",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-bench.png",
+        "zIndex": 75,
+        "x": 718,
+        "y": 702,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 118,
+          "ry": 98
+        },
+        "thumbRadius": 115,
+        "hotspot": {
+          "x": 718,
+          "y": 702
+        },
+        "accentColor": "#D68C72",
+        "ambientAnimation": "none",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 49,
+            "colors": 8,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 75,
+            "colors": 12,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 127,
+            "colors": 18,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "cv-flower-garden",
+        "worldId": "cozy-village",
+        "assetKey": "cv-flower-garden",
+        "nameKey": "world.obj.cv-flower-garden.name",
+        "descriptionKey": "world.obj.cv-flower-garden.desc",
+        "artworkId": "world:cozy-village:cv-flower-garden",
+        "thumbUrl": "/world-packs/cozy-village/thumbs/cv-flower-garden.png",
+        "zIndex": 80,
+        "x": 512,
+        "y": 768,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 170,
+          "ry": 114
+        },
+        "thumbRadius": 135,
+        "hotspot": {
+          "x": 512,
+          "y": 768
+        },
+        "accentColor": "#D88296",
+        "ambientAnimation": "sway",
+        "difficultyMeta": {
+          "calm": {
+            "regions": 79,
+            "colors": 10,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 139,
+            "colors": 16,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 217,
+            "colors": 22,
+            "estimatedMinutes": 8
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "enchanted-forest",
+    "nameKey": "world.enchanted-forest.name",
+    "subtitleKey": "world.enchanted-forest.subtitle",
+    "assetStatus": "ready",
+    "packageVersion": 1,
+    "unlockRule": {
+      "type": "world-percent",
+      "worldId": "cozy-village",
+      "minPercent": 50
+    },
+    "ambientSoundTheme": "enchanted-forest",
+    "completionBadgeKey": "world.badge.enchanted-forest",
+    "theme": {
+      "skyTop": "#1B3340",
+      "skyBottom": "#1E3B49",
+      "islandTop": "#4E7A56",
+      "islandTopAccent": "#3D6546",
+      "islandLeft": "#3E3430",
+      "islandRight": "#2C2422",
+      "rimColor": "#6FA574",
+      "pathColor": "#8C8D7E",
+      "waterColor": "#53D8C8",
+      "waterDeep": "#268C8A",
+      "accentColor": "#58D1C4",
+      "accentSoft": "#E3F4F0",
+      "isNight": true,
+      "baseStyle": "forest-moss"
+    },
+    "ambientEffects": [
+      {
+        "id": "ef-stars",
+        "type": "stars",
+        "color": "#F9E7B2",
+        "count": 9
+      },
+      {
+        "id": "ef-fireflies",
+        "type": "fireflies",
+        "color": "#FFE48A",
+        "count": 10
+      }
+    ],
+    "nightLights": [
+      {
+        "x": 518,
+        "y": 248,
+        "r": 52,
+        "color": "#FFE28A"
+      },
+      {
+        "x": 622,
+        "y": 608,
+        "r": 46,
+        "color": "#7AF0DF",
+        "flicker": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "ef-mushroom-house",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-mushroom-house",
+        "nameKey": "world.obj.ef-mushroom-house.name",
+        "descriptionKey": "world.obj.ef-mushroom-house.desc",
+        "artworkId": "world:enchanted-forest:ef-mushroom-house",
+        "zIndex": 15,
+        "x": 518,
+        "y": 248,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 145,
+          "ry": 140
+        },
+        "hotspot": {
+          "x": 518,
+          "y": 248
+        },
+        "accentColor": "#D16B54",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 518,
+            "y": 268,
+            "r": 44,
+            "color": "#FFE28A"
+          }
+        ],
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-mushroom-house.png",
+        "thumbRadius": 145,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 43,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 74,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 90,
+            "colors": 22,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "ef-fairy-cottage",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-fairy-cottage",
+        "nameKey": "world.obj.ef-fairy-cottage.name",
+        "descriptionKey": "world.obj.ef-fairy-cottage.desc",
+        "artworkId": "world:enchanted-forest:ef-fairy-cottage",
+        "zIndex": 30,
+        "x": 772,
+        "y": 392,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 135,
+          "ry": 130
+        },
+        "hotspot": {
+          "x": 772,
+          "y": 392
+        },
+        "accentColor": "#9C7DC7",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 772,
+            "y": 408,
+            "r": 38,
+            "color": "#FFE08A"
+          }
+        ],
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-fairy-cottage.png",
+        "thumbRadius": 135,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 77,
+            "colors": 10,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 151,
+            "colors": 16,
+            "estimatedMinutes": 7
+          },
+          "detailed": {
+            "regions": 188,
+            "colors": 23,
+            "estimatedMinutes": 7
+          }
+        }
+      },
+      {
+        "id": "ef-magical-tree",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-magical-tree",
+        "nameKey": "world.obj.ef-magical-tree.name",
+        "descriptionKey": "world.obj.ef-magical-tree.desc",
+        "artworkId": "world:enchanted-forest:ef-magical-tree",
+        "zIndex": 20,
+        "x": 222,
+        "y": 268,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 145,
+          "ry": 150
+        },
+        "hotspot": {
+          "x": 222,
+          "y": 268
+        },
+        "accentColor": "#E598A8",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-magical-tree.png",
+        "thumbRadius": 145,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 40,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 79,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 124,
+            "colors": 21,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ef-crystal-cave",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-crystal-cave",
+        "nameKey": "world.obj.ef-crystal-cave.name",
+        "descriptionKey": "world.obj.ef-crystal-cave.desc",
+        "artworkId": "world:enchanted-forest:ef-crystal-cave",
+        "zIndex": 25,
+        "x": 385,
+        "y": 320,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 100
+        },
+        "hotspot": {
+          "x": 385,
+          "y": 320
+        },
+        "accentColor": "#72D6E2",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 385,
+            "y": 324,
+            "r": 36,
+            "color": "#B89CF5",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-crystal-cave.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 65,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 105,
+            "colors": 15,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 154,
+            "colors": 22,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "ef-wooden-bridge",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-wooden-bridge",
+        "nameKey": "world.obj.ef-wooden-bridge.name",
+        "descriptionKey": "world.obj.ef-wooden-bridge.desc",
+        "artworkId": "world:enchanted-forest:ef-wooden-bridge",
+        "zIndex": 40,
+        "x": 530,
+        "y": 476,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 530,
+          "y": 476
+        },
+        "accentColor": "#C48F64",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-wooden-bridge.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 93,
+            "colors": 9,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 127,
+            "colors": 12,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 173,
+            "colors": 19,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "ef-waterfall",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-waterfall",
+        "nameKey": "world.obj.ef-waterfall.name",
+        "descriptionKey": "world.obj.ef-waterfall.desc",
+        "artworkId": "world:enchanted-forest:ef-waterfall",
+        "zIndex": 80,
+        "x": 352,
+        "y": 686,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 155
+        },
+        "hotspot": {
+          "x": 352,
+          "y": 686
+        },
+        "accentColor": "#53D8C8",
+        "ambientAnimation": "ripple",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-waterfall.png",
+        "thumbRadius": 130,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 76,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 118,
+            "colors": 13,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 141,
+            "colors": 21,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "ef-glowing-mushrooms",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-glowing-mushrooms",
+        "nameKey": "world.obj.ef-glowing-mushrooms.name",
+        "descriptionKey": "world.obj.ef-glowing-mushrooms.desc",
+        "artworkId": "world:enchanted-forest:ef-glowing-mushrooms",
+        "zIndex": 65,
+        "x": 455,
+        "y": 585,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 95,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 455,
+          "y": 585
+        },
+        "accentColor": "#63E2C6",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 455,
+            "y": 585,
+            "r": 38,
+            "color": "#7AF0DF",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-glowing-mushrooms.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 49,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 71,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 102,
+            "colors": 22,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ef-fairy-lanterns",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-fairy-lanterns",
+        "nameKey": "world.obj.ef-fairy-lanterns.name",
+        "descriptionKey": "world.obj.ef-fairy-lanterns.desc",
+        "artworkId": "world:enchanted-forest:ef-fairy-lanterns",
+        "zIndex": 70,
+        "x": 622,
+        "y": 608,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 100
+        },
+        "hotspot": {
+          "x": 622,
+          "y": 608
+        },
+        "accentColor": "#F2C96B",
+        "ambientAnimation": "float",
+        "nightLights": [
+          {
+            "x": 622,
+            "y": 584,
+            "r": 52,
+            "color": "#FFE48E",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-fairy-lanterns.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 59,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 96,
+            "colors": 14,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 108,
+            "colors": 19,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ef-forest-rabbit",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-forest-rabbit",
+        "nameKey": "world.obj.ef-forest-rabbit.name",
+        "descriptionKey": "world.obj.ef-forest-rabbit.desc",
+        "artworkId": "world:enchanted-forest:ef-forest-rabbit",
+        "zIndex": 55,
+        "x": 675,
+        "y": 510,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 80
+        },
+        "hotspot": {
+          "x": 675,
+          "y": 510
+        },
+        "accentColor": "#E8D4C0",
+        "ambientAnimation": "breathe",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-forest-rabbit.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 33,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 55,
+            "colors": 13,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 60,
+            "colors": 17,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "ef-deer",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-deer",
+        "nameKey": "world.obj.ef-deer.name",
+        "descriptionKey": "world.obj.ef-deer.desc",
+        "artworkId": "world:enchanted-forest:ef-deer",
+        "zIndex": 35,
+        "x": 205,
+        "y": 420,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 95,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 205,
+          "y": 420
+        },
+        "accentColor": "#C99E76",
+        "ambientAnimation": "breathe",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-deer.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 32,
+            "colors": 7,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 70,
+            "colors": 12,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 104,
+            "colors": 18,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ef-owl",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-owl",
+        "nameKey": "world.obj.ef-owl.name",
+        "descriptionKey": "world.obj.ef-owl.desc",
+        "artworkId": "world:enchanted-forest:ef-owl",
+        "zIndex": 10,
+        "x": 288,
+        "y": 212,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 80,
+          "ry": 80
+        },
+        "hotspot": {
+          "x": 288,
+          "y": 212
+        },
+        "accentColor": "#B58E72",
+        "ambientAnimation": "breathe",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-owl.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 49,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 86,
+            "colors": 15,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 113,
+            "colors": 21,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ef-magical-flowers",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-magical-flowers",
+        "nameKey": "world.obj.ef-magical-flowers.name",
+        "descriptionKey": "world.obj.ef-magical-flowers.desc",
+        "artworkId": "world:enchanted-forest:ef-magical-flowers",
+        "zIndex": 60,
+        "x": 745,
+        "y": 575,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 105,
+          "ry": 90
+        },
+        "hotspot": {
+          "x": 745,
+          "y": 575
+        },
+        "accentColor": "#C598E6",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-magical-flowers.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 101,
+            "colors": 11,
+            "estimatedMinutes": 6
+          },
+          "medium": {
+            "regions": 137,
+            "colors": 16,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 165,
+            "colors": 22,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "ef-forest-pond",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-forest-pond",
+        "nameKey": "world.obj.ef-forest-pond.name",
+        "descriptionKey": "world.obj.ef-forest-pond.desc",
+        "artworkId": "world:enchanted-forest:ef-forest-pond",
+        "zIndex": 45,
+        "x": 284,
+        "y": 484,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 140,
+          "ry": 115
+        },
+        "hotspot": {
+          "x": 284,
+          "y": 484
+        },
+        "accentColor": "#53D8C8",
+        "ambientAnimation": "ripple",
+        "nightLights": [
+          {
+            "x": 284,
+            "y": 484,
+            "r": 42,
+            "color": "#72E8E2"
+          }
+        ],
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-forest-pond.png",
+        "thumbRadius": 135,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 23,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 38,
+            "colors": 15,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 61,
+            "colors": 17,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "ef-butterfly-garden",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-butterfly-garden",
+        "nameKey": "world.obj.ef-butterfly-garden.name",
+        "descriptionKey": "world.obj.ef-butterfly-garden.desc",
+        "artworkId": "world:enchanted-forest:ef-butterfly-garden",
+        "zIndex": 75,
+        "x": 515,
+        "y": 678,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 90
+        },
+        "hotspot": {
+          "x": 515,
+          "y": 678
+        },
+        "accentColor": "#9ED4E6",
+        "ambientAnimation": "float",
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-butterfly-garden.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 47,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 78,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 117,
+            "colors": 23,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ef-treasure-chest",
+        "worldId": "enchanted-forest",
+        "assetKey": "ef-treasure-chest",
+        "nameKey": "world.obj.ef-treasure-chest.name",
+        "descriptionKey": "world.obj.ef-treasure-chest.desc",
+        "artworkId": "world:enchanted-forest:ef-treasure-chest",
+        "zIndex": 50,
+        "x": 820,
+        "y": 488,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 92,
+          "ry": 86
+        },
+        "hotspot": {
+          "x": 820,
+          "y": 488
+        },
+        "accentColor": "#E5B454",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 820,
+            "y": 486,
+            "r": 30,
+            "color": "#FFE494",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/enchanted-forest/thumbs/ef-treasure-chest.png",
+        "thumbRadius": 100,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 67,
+            "colors": 10,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 104,
+            "colors": 14,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 140,
+            "colors": 20,
+            "estimatedMinutes": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dream-city",
+    "nameKey": "world.dream-city.name",
+    "subtitleKey": "world.dream-city.subtitle",
+    "assetStatus": "ready",
+    "packageVersion": 1,
+    "unlockRule": {
+      "type": "completed-worlds",
+      "count": 1
+    },
+    "ambientSoundTheme": "dream-city",
+    "completionBadgeKey": "world.badge.dream-city",
+    "theme": {
+      "skyTop": "#FCE2D3",
+      "skyBottom": "#FAD8CE",
+      "islandTop": "#E8DFD1",
+      "islandTopAccent": "#DDD2C1",
+      "islandLeft": "#D5A787",
+      "islandRight": "#BA8B6E",
+      "rimColor": "#A5C48B",
+      "pathColor": "#F3ECE1",
+      "waterColor": "#63BAC4",
+      "waterDeep": "#40909D",
+      "accentColor": "#D47A96",
+      "accentSoft": "#FCECF1",
+      "isNight": false,
+      "baseStyle": "city-canal"
+    },
+    "ambientEffects": [
+      {
+        "id": "dc-clouds",
+        "type": "clouds",
+        "color": "#FFF7F4",
+        "count": 3
+      },
+      {
+        "id": "dc-petals",
+        "type": "sakura-petals",
+        "color": "#F7A8BE",
+        "count": 8
+      }
+    ],
+    "nightLights": [
+      {
+        "x": 644,
+        "y": 252,
+        "r": 42,
+        "color": "#FFE28A"
+      },
+      {
+        "x": 748,
+        "y": 494,
+        "r": 46,
+        "color": "#FFD47E"
+      },
+      {
+        "x": 576,
+        "y": 620,
+        "r": 44,
+        "color": "#FFE28A",
+        "flicker": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "dc-bakery",
+        "worldId": "dream-city",
+        "assetKey": "dc-bakery",
+        "nameKey": "world.obj.dc-bakery.name",
+        "descriptionKey": "world.obj.dc-bakery.desc",
+        "artworkId": "world:dream-city:dc-bakery",
+        "zIndex": 40,
+        "x": 424,
+        "y": 442,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 110
+        },
+        "hotspot": {
+          "x": 424,
+          "y": 442
+        },
+        "accentColor": "#D98A74",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 424,
+            "y": 452,
+            "r": 36,
+            "color": "#FFE08A"
+          }
+        ],
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-bakery.png",
+        "thumbRadius": 125,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 73,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 109,
+            "colors": 16,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 131,
+            "colors": 23,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "dc-bookshop",
+        "worldId": "dream-city",
+        "assetKey": "dc-bookshop",
+        "nameKey": "world.obj.dc-bookshop.name",
+        "descriptionKey": "world.obj.dc-bookshop.desc",
+        "artworkId": "world:dream-city:dc-bookshop",
+        "zIndex": 30,
+        "x": 540,
+        "y": 388,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 110
+        },
+        "hotspot": {
+          "x": 540,
+          "y": 388
+        },
+        "accentColor": "#6B8AA8",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 540,
+            "y": 398,
+            "r": 34,
+            "color": "#FFE08A"
+          }
+        ],
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-bookshop.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 87,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 154,
+            "colors": 16,
+            "estimatedMinutes": 7
+          },
+          "detailed": {
+            "regions": 193,
+            "colors": 21,
+            "estimatedMinutes": 7
+          }
+        }
+      },
+      {
+        "id": "dc-coffee-shop",
+        "worldId": "dream-city",
+        "assetKey": "dc-coffee-shop",
+        "nameKey": "world.obj.dc-coffee-shop.name",
+        "descriptionKey": "world.obj.dc-coffee-shop.desc",
+        "artworkId": "world:dream-city:dc-coffee-shop",
+        "zIndex": 45,
+        "x": 748,
+        "y": 494,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 115
+        },
+        "hotspot": {
+          "x": 748,
+          "y": 494
+        },
+        "accentColor": "#C47D64",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 748,
+            "y": 504,
+            "r": 42,
+            "color": "#FFD47E"
+          }
+        ],
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-coffee-shop.png",
+        "thumbRadius": 125,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 52,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 101,
+            "colors": 16,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 108,
+            "colors": 21,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "dc-clock-tower",
+        "worldId": "dream-city",
+        "assetKey": "dc-clock-tower",
+        "nameKey": "world.obj.dc-clock-tower.name",
+        "descriptionKey": "world.obj.dc-clock-tower.desc",
+        "artworkId": "world:dream-city:dc-clock-tower",
+        "zIndex": 10,
+        "x": 644,
+        "y": 252,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 130,
+          "ry": 165
+        },
+        "hotspot": {
+          "x": 644,
+          "y": 252
+        },
+        "accentColor": "#8C65B5",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 644,
+            "y": 242,
+            "r": 44,
+            "color": "#FFE48E"
+          }
+        ],
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-clock-tower.png",
+        "thumbRadius": 150,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 51,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 60,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 87,
+            "colors": 21,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "dc-flower-shop",
+        "worldId": "dream-city",
+        "assetKey": "dc-flower-shop",
+        "nameKey": "world.obj.dc-flower-shop.name",
+        "descriptionKey": "world.obj.dc-flower-shop.desc",
+        "artworkId": "world:dream-city:dc-flower-shop",
+        "zIndex": 15,
+        "x": 328,
+        "y": 282,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 110
+        },
+        "hotspot": {
+          "x": 328,
+          "y": 282
+        },
+        "accentColor": "#F29CB4",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-flower-shop.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 84,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 139,
+            "colors": 16,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 175,
+            "colors": 23,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "dc-miniature-tram",
+        "worldId": "dream-city",
+        "assetKey": "dc-miniature-tram",
+        "nameKey": "world.obj.dc-miniature-tram.name",
+        "descriptionKey": "world.obj.dc-miniature-tram.desc",
+        "artworkId": "world:dream-city:dc-miniature-tram",
+        "zIndex": 70,
+        "x": 576,
+        "y": 620,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 110,
+          "ry": 90
+        },
+        "hotspot": {
+          "x": 576,
+          "y": 620
+        },
+        "accentColor": "#E5AE54",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 576,
+            "y": 616,
+            "r": 36,
+            "color": "#FFE48E"
+          }
+        ],
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-miniature-tram.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 84,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 122,
+            "colors": 16,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 150,
+            "colors": 22,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "dc-fountain-plaza",
+        "worldId": "dream-city",
+        "assetKey": "dc-fountain-plaza",
+        "nameKey": "world.obj.dc-fountain-plaza.name",
+        "descriptionKey": "world.obj.dc-fountain-plaza.desc",
+        "artworkId": "world:dream-city:dc-fountain-plaza",
+        "zIndex": 50,
+        "x": 495,
+        "y": 545,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 105,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 495,
+          "y": 545
+        },
+        "accentColor": "#63BAC4",
+        "ambientAnimation": "ripple",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-fountain-plaza.png",
+        "thumbRadius": 110,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 30,
+            "colors": 6,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 56,
+            "colors": 13,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 88,
+            "colors": 15,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "dc-street-lamps",
+        "worldId": "dream-city",
+        "assetKey": "dc-street-lamps",
+        "nameKey": "world.obj.dc-street-lamps.name",
+        "descriptionKey": "world.obj.dc-street-lamps.desc",
+        "artworkId": "world:dream-city:dc-street-lamps",
+        "zIndex": 55,
+        "x": 635,
+        "y": 545,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 90,
+          "ry": 100
+        },
+        "hotspot": {
+          "x": 635,
+          "y": 545
+        },
+        "accentColor": "#F2C96B",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 635,
+            "y": 522,
+            "r": 50,
+            "color": "#FFE48E",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-street-lamps.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 68,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 115,
+            "colors": 16,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 157,
+            "colors": 23,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "dc-park-trees",
+        "worldId": "dream-city",
+        "assetKey": "dc-park-trees",
+        "nameKey": "world.obj.dc-park-trees.name",
+        "descriptionKey": "world.obj.dc-park-trees.desc",
+        "artworkId": "world:dream-city:dc-park-trees",
+        "zIndex": 35,
+        "x": 230,
+        "y": 388,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 115
+        },
+        "hotspot": {
+          "x": 230,
+          "y": 388
+        },
+        "accentColor": "#F29CB4",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-park-trees.png",
+        "thumbRadius": 125,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 43,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 80,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 144,
+            "colors": 22,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "dc-cafe-tables",
+        "worldId": "dream-city",
+        "assetKey": "dc-cafe-tables",
+        "nameKey": "world.obj.dc-cafe-tables.name",
+        "descriptionKey": "world.obj.dc-cafe-tables.desc",
+        "artworkId": "world:dream-city:dc-cafe-tables",
+        "zIndex": 60,
+        "x": 798,
+        "y": 588,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 95,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 798,
+          "y": 588
+        },
+        "accentColor": "#D6947A",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-cafe-tables.png",
+        "thumbRadius": 100,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 34,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 74,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 89,
+            "colors": 21,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "dc-art-gallery",
+        "worldId": "dream-city",
+        "assetKey": "dc-art-gallery",
+        "nameKey": "world.obj.dc-art-gallery.name",
+        "descriptionKey": "world.obj.dc-art-gallery.desc",
+        "artworkId": "world:dream-city:dc-art-gallery",
+        "zIndex": 25,
+        "x": 768,
+        "y": 362,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 110
+        },
+        "hotspot": {
+          "x": 768,
+          "y": 362
+        },
+        "accentColor": "#9C7DC7",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 768,
+            "y": 372,
+            "r": 34,
+            "color": "#FFE08A"
+          }
+        ],
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-art-gallery.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 75,
+            "colors": 10,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 116,
+            "colors": 15,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 155,
+            "colors": 21,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "dc-bicycle",
+        "worldId": "dream-city",
+        "assetKey": "dc-bicycle",
+        "nameKey": "world.obj.dc-bicycle.name",
+        "descriptionKey": "world.obj.dc-bicycle.desc",
+        "artworkId": "world:dream-city:dc-bicycle",
+        "zIndex": 65,
+        "x": 384,
+        "y": 604,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 80
+        },
+        "hotspot": {
+          "x": 384,
+          "y": 604
+        },
+        "accentColor": "#53A8B5",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-bicycle.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 72,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 139,
+            "colors": 16,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 183,
+            "colors": 23,
+            "estimatedMinutes": 7
+          }
+        }
+      },
+      {
+        "id": "dc-street-musician",
+        "worldId": "dream-city",
+        "assetKey": "dc-street-musician",
+        "nameKey": "world.obj.dc-street-musician.name",
+        "descriptionKey": "world.obj.dc-street-musician.desc",
+        "artworkId": "world:dream-city:dc-street-musician",
+        "zIndex": 75,
+        "x": 456,
+        "y": 670,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 90,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 456,
+          "y": 670
+        },
+        "accentColor": "#E5A274",
+        "ambientAnimation": "float",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-street-musician.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 57,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 98,
+            "colors": 16,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 144,
+            "colors": 21,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "dc-bridge",
+        "worldId": "dream-city",
+        "assetKey": "dc-bridge",
+        "nameKey": "world.obj.dc-bridge.name",
+        "descriptionKey": "world.obj.dc-bridge.desc",
+        "artworkId": "world:dream-city:dc-bridge",
+        "zIndex": 80,
+        "x": 352,
+        "y": 696,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 135,
+          "ry": 110
+        },
+        "hotspot": {
+          "x": 352,
+          "y": 696
+        },
+        "accentColor": "#53A8B5",
+        "ambientAnimation": "bob",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-bridge.png",
+        "thumbRadius": 130,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 39,
+            "colors": 10,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 71,
+            "colors": 14,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 86,
+            "colors": 15,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "dc-rooftop-garden",
+        "worldId": "dream-city",
+        "assetKey": "dc-rooftop-garden",
+        "nameKey": "world.obj.dc-rooftop-garden.name",
+        "descriptionKey": "world.obj.dc-rooftop-garden.desc",
+        "artworkId": "world:dream-city:dc-rooftop-garden",
+        "zIndex": 20,
+        "x": 468,
+        "y": 318,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 110,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 468,
+          "y": 318
+        },
+        "accentColor": "#86B57A",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/dream-city/thumbs/dc-rooftop-garden.png",
+        "thumbRadius": 110,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 130,
+            "colors": 11,
+            "estimatedMinutes": 7
+          },
+          "medium": {
+            "regions": 214,
+            "colors": 16,
+            "estimatedMinutes": 9
+          },
+          "detailed": {
+            "regions": 256,
+            "colors": 22,
+            "estimatedMinutes": 9
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ocean-paradise",
+    "nameKey": "world.ocean-paradise.name",
+    "subtitleKey": "world.ocean-paradise.subtitle",
+    "assetStatus": "ready",
+    "packageVersion": 1,
+    "unlockRule": {
+      "type": "completed-worlds",
+      "count": 2
+    },
+    "ambientSoundTheme": "ocean-paradise",
+    "completionBadgeKey": "world.badge.ocean-paradise",
+    "theme": {
+      "skyTop": "#D9EEF5",
+      "skyBottom": "#E7F4F8",
+      "islandTop": "#F2DFBD",
+      "islandTopAccent": "#E5CE9F",
+      "islandLeft": "#54B5C2",
+      "islandRight": "#3B95A6",
+      "rimColor": "#86D4DC",
+      "pathColor": "#F8EBD4",
+      "waterColor": "#63C8D4",
+      "waterDeep": "#3A94A6",
+      "accentColor": "#3C99A8",
+      "accentSoft": "#E2F4F7",
+      "isNight": false,
+      "baseStyle": "ocean-cove"
+    },
+    "ambientEffects": [
+      {
+        "id": "op-clouds",
+        "type": "clouds",
+        "color": "#FFFFFF",
+        "count": 3
+      },
+      {
+        "id": "op-sparkles",
+        "type": "sea-sparkles",
+        "color": "#FFFFFF",
+        "count": 8
+      },
+      {
+        "id": "op-bubbles",
+        "type": "bubbles",
+        "color": "#D7F7FC",
+        "count": 8
+      }
+    ],
+    "nightLights": [
+      {
+        "x": 368,
+        "y": 170,
+        "r": 64,
+        "color": "#FFE89E",
+        "flicker": true
+      },
+      {
+        "x": 556,
+        "y": 446,
+        "r": 38,
+        "color": "#FFE08A"
+      }
+    ],
+    "objects": [
+      {
+        "id": "op-coral-reef",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-coral-reef",
+        "nameKey": "world.obj.op-coral-reef.name",
+        "descriptionKey": "world.obj.op-coral-reef.desc",
+        "artworkId": "world:ocean-paradise:op-coral-reef",
+        "zIndex": 80,
+        "x": 512,
+        "y": 744,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 145,
+          "ry": 115
+        },
+        "hotspot": {
+          "x": 512,
+          "y": 744
+        },
+        "accentColor": "#EB8B86",
+        "ambientAnimation": "ripple",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-coral-reef.png",
+        "thumbRadius": 135,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 59,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 117,
+            "colors": 15,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 115,
+            "colors": 21,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "op-sea-turtle",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-sea-turtle",
+        "nameKey": "world.obj.op-sea-turtle.name",
+        "descriptionKey": "world.obj.op-sea-turtle.desc",
+        "artworkId": "world:ocean-paradise:op-sea-turtle",
+        "zIndex": 50,
+        "x": 340,
+        "y": 576,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 110,
+          "ry": 100
+        },
+        "hotspot": {
+          "x": 340,
+          "y": 576
+        },
+        "accentColor": "#4CA69E",
+        "ambientAnimation": "bob",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-sea-turtle.png",
+        "thumbRadius": 110,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 27,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 57,
+            "colors": 12,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 77,
+            "colors": 17,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "op-tropical-fish",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-tropical-fish",
+        "nameKey": "world.obj.op-tropical-fish.name",
+        "descriptionKey": "world.obj.op-tropical-fish.desc",
+        "artworkId": "world:ocean-paradise:op-tropical-fish",
+        "zIndex": 60,
+        "x": 248,
+        "y": 648,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 105,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 248,
+          "y": 648
+        },
+        "accentColor": "#F2A56B",
+        "ambientAnimation": "bob",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-tropical-fish.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 50,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 71,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 86,
+            "colors": 19,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "op-lighthouse",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-lighthouse",
+        "nameKey": "world.obj.op-lighthouse.name",
+        "descriptionKey": "world.obj.op-lighthouse.desc",
+        "artworkId": "world:ocean-paradise:op-lighthouse",
+        "zIndex": 10,
+        "x": 368,
+        "y": 266,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 135,
+          "ry": 175
+        },
+        "hotspot": {
+          "x": 368,
+          "y": 266
+        },
+        "accentColor": "#D9756C",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 364,
+            "y": 162,
+            "r": 64,
+            "color": "#FFE89E",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-lighthouse.png",
+        "thumbRadius": 155,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 39,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 60,
+            "colors": 15,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 62,
+            "colors": 20,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "op-seashell-house",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-seashell-house",
+        "nameKey": "world.obj.op-seashell-house.name",
+        "descriptionKey": "world.obj.op-seashell-house.desc",
+        "artworkId": "world:ocean-paradise:op-seashell-house",
+        "zIndex": 25,
+        "x": 556,
+        "y": 446,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 130,
+          "ry": 120
+        },
+        "hotspot": {
+          "x": 556,
+          "y": 446
+        },
+        "accentColor": "#E39B7E",
+        "ambientAnimation": "none",
+        "nightLights": [
+          {
+            "x": 556,
+            "y": 454,
+            "r": 38,
+            "color": "#FFE08A"
+          }
+        ],
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-seashell-house.png",
+        "thumbRadius": 135,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 62,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 130,
+            "colors": 16,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 120,
+            "colors": 19,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "op-submarine",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-submarine",
+        "nameKey": "world.obj.op-submarine.name",
+        "descriptionKey": "world.obj.op-submarine.desc",
+        "artworkId": "world:ocean-paradise:op-submarine",
+        "zIndex": 40,
+        "x": 702,
+        "y": 546,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 105
+        },
+        "hotspot": {
+          "x": 702,
+          "y": 546
+        },
+        "accentColor": "#E5B454",
+        "ambientAnimation": "bob",
+        "nightLights": [
+          {
+            "x": 702,
+            "y": 546,
+            "r": 34,
+            "color": "#FFE494"
+          }
+        ],
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-submarine.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 40,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 52,
+            "colors": 16,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 71,
+            "colors": 21,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "op-jellyfish",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-jellyfish",
+        "nameKey": "world.obj.op-jellyfish.name",
+        "descriptionKey": "world.obj.op-jellyfish.desc",
+        "artworkId": "world:ocean-paradise:op-jellyfish",
+        "zIndex": 65,
+        "x": 635,
+        "y": 655,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 95,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 635,
+          "y": 655
+        },
+        "accentColor": "#D898D6",
+        "ambientAnimation": "float",
+        "nightLights": [
+          {
+            "x": 635,
+            "y": 655,
+            "r": 34,
+            "color": "#E6B8FF",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-jellyfish.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 60,
+            "colors": 8,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 106,
+            "colors": 12,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 138,
+            "colors": 17,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "op-treasure-chest",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-treasure-chest",
+        "nameKey": "world.obj.op-treasure-chest.name",
+        "descriptionKey": "world.obj.op-treasure-chest.desc",
+        "artworkId": "world:ocean-paradise:op-treasure-chest",
+        "zIndex": 55,
+        "x": 448,
+        "y": 620,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 95,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 448,
+          "y": 620
+        },
+        "accentColor": "#D49B6A",
+        "ambientAnimation": "glow",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-treasure-chest.png",
+        "thumbRadius": 100,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 118,
+            "colors": 10,
+            "estimatedMinutes": 7
+          },
+          "medium": {
+            "regions": 169,
+            "colors": 16,
+            "estimatedMinutes": 7
+          },
+          "detailed": {
+            "regions": 199,
+            "colors": 23,
+            "estimatedMinutes": 7
+          }
+        }
+      },
+      {
+        "id": "op-kelp-forest",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-kelp-forest",
+        "nameKey": "world.obj.op-kelp-forest.name",
+        "descriptionKey": "world.obj.op-kelp-forest.desc",
+        "artworkId": "world:ocean-paradise:op-kelp-forest",
+        "zIndex": 15,
+        "x": 720,
+        "y": 292,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 145,
+          "ry": 145
+        },
+        "hotspot": {
+          "x": 720,
+          "y": 292
+        },
+        "accentColor": "#6DA675",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-kelp-forest.png",
+        "thumbRadius": 145,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 48,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 74,
+            "colors": 16,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 160,
+            "colors": 21,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "op-pearl-oyster",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-pearl-oyster",
+        "nameKey": "world.obj.op-pearl-oyster.name",
+        "descriptionKey": "world.obj.op-pearl-oyster.desc",
+        "artworkId": "world:ocean-paradise:op-pearl-oyster",
+        "zIndex": 45,
+        "x": 588,
+        "y": 566,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 88,
+          "ry": 82
+        },
+        "hotspot": {
+          "x": 588,
+          "y": 566
+        },
+        "accentColor": "#F2DCE6",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 588,
+            "y": 564,
+            "r": 28,
+            "color": "#FFF6E0"
+          }
+        ],
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-pearl-oyster.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 44,
+            "colors": 10,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 68,
+            "colors": 15,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 82,
+            "colors": 18,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "op-starfish",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-starfish",
+        "nameKey": "world.obj.op-starfish.name",
+        "descriptionKey": "world.obj.op-starfish.desc",
+        "artworkId": "world:ocean-paradise:op-starfish",
+        "zIndex": 70,
+        "x": 402,
+        "y": 715,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 78
+        },
+        "hotspot": {
+          "x": 402,
+          "y": 715
+        },
+        "accentColor": "#E57A6B",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-starfish.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 38,
+            "colors": 7,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 48,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 68,
+            "colors": 11,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "op-seahorse",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-seahorse",
+        "nameKey": "world.obj.op-seahorse.name",
+        "descriptionKey": "world.obj.op-seahorse.desc",
+        "artworkId": "world:ocean-paradise:op-seahorse",
+        "zIndex": 20,
+        "x": 772,
+        "y": 438,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 90
+        },
+        "hotspot": {
+          "x": 772,
+          "y": 438
+        },
+        "accentColor": "#E8A65C",
+        "ambientAnimation": "float",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-seahorse.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 20,
+            "colors": 7,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 54,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 76,
+            "colors": 13,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "op-dolphin",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-dolphin",
+        "nameKey": "world.obj.op-dolphin.name",
+        "descriptionKey": "world.obj.op-dolphin.desc",
+        "artworkId": "world:ocean-paradise:op-dolphin",
+        "zIndex": 30,
+        "x": 225,
+        "y": 508,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 105,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 225,
+          "y": 508
+        },
+        "accentColor": "#5BA5C2",
+        "ambientAnimation": "bob",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-dolphin.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 13,
+            "colors": 4,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 32,
+            "colors": 8,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 50,
+            "colors": 10,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "op-anchor",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-anchor",
+        "nameKey": "world.obj.op-anchor.name",
+        "descriptionKey": "world.obj.op-anchor.desc",
+        "artworkId": "world:ocean-paradise:op-anchor",
+        "zIndex": 35,
+        "x": 484,
+        "y": 524,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 484,
+          "y": 524
+        },
+        "accentColor": "#6C8292",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-anchor.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 60,
+            "colors": 7,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 116,
+            "colors": 12,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 137,
+            "colors": 18,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "op-glowing-corals",
+        "worldId": "ocean-paradise",
+        "assetKey": "op-glowing-corals",
+        "nameKey": "world.obj.op-glowing-corals.name",
+        "descriptionKey": "world.obj.op-glowing-corals.desc",
+        "artworkId": "world:ocean-paradise:op-glowing-corals",
+        "zIndex": 75,
+        "x": 622,
+        "y": 738,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 622,
+          "y": 738
+        },
+        "accentColor": "#8ADCE6",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 622,
+            "y": 738,
+            "r": 38,
+            "color": "#8ADCE6",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/ocean-paradise/thumbs/op-glowing-corals.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 119,
+            "colors": 11,
+            "estimatedMinutes": 7
+          },
+          "medium": {
+            "regions": 166,
+            "colors": 14,
+            "estimatedMinutes": 7
+          },
+          "detailed": {
+            "regions": 238,
+            "colors": 19,
+            "estimatedMinutes": 9
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "winter-wonderland",
+    "nameKey": "world.winter-wonderland.name",
+    "subtitleKey": "world.winter-wonderland.subtitle",
+    "assetStatus": "ready",
+    "packageVersion": 1,
+    "unlockRule": {
+      "type": "completed-worlds",
+      "count": 3
+    },
+    "ambientSoundTheme": "winter-wonderland",
+    "completionBadgeKey": "world.badge.winter-wonderland",
+    "theme": {
+      "skyTop": "#D5E2EE",
+      "skyBottom": "#EBF2F7",
+      "islandTop": "#F5F8FB",
+      "islandTopAccent": "#E3ECF4",
+      "islandLeft": "#9FB1C2",
+      "islandRight": "#7D92A8",
+      "rimColor": "#FFFFFF",
+      "pathColor": "#D5E1EC",
+      "waterColor": "#9ED4E6",
+      "waterDeep": "#6BAAC4",
+      "accentColor": "#6388B5",
+      "accentSoft": "#E7F0F9",
+      "isNight": false,
+      "baseStyle": "winter-snow"
+    },
+    "ambientEffects": [
+      {
+        "id": "ww-snow",
+        "type": "snow",
+        "color": "#FFFFFF",
+        "count": 18
+      }
+    ],
+    "nightLights": [
+      {
+        "x": 475,
+        "y": 325,
+        "r": 46,
+        "color": "#FFD87A"
+      },
+      {
+        "x": 745,
+        "y": 405,
+        "r": 36,
+        "color": "#FFE08A"
+      },
+      {
+        "x": 445,
+        "y": 545,
+        "r": 48,
+        "color": "#FFE48E",
+        "flicker": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "ww-wooden-cabin",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-wooden-cabin",
+        "nameKey": "world.obj.ww-wooden-cabin.name",
+        "descriptionKey": "world.obj.ww-wooden-cabin.desc",
+        "artworkId": "world:winter-wonderland:ww-wooden-cabin",
+        "zIndex": 15,
+        "x": 458,
+        "y": 305,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 155,
+          "ry": 145
+        },
+        "hotspot": {
+          "x": 458,
+          "y": 305
+        },
+        "accentColor": "#B87E5E",
+        "ambientAnimation": "smoke",
+        "nightLights": [
+          {
+            "x": 458,
+            "y": 325,
+            "r": 44,
+            "color": "#FFD87A"
+          }
+        ],
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-wooden-cabin.png",
+        "thumbRadius": 150,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 61,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 109,
+            "colors": 15,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 146,
+            "colors": 20,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "ww-pine-trees",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-pine-trees",
+        "nameKey": "world.obj.ww-pine-trees.name",
+        "descriptionKey": "world.obj.ww-pine-trees.desc",
+        "artworkId": "world:winter-wonderland:ww-pine-trees",
+        "zIndex": 25,
+        "x": 225,
+        "y": 335,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 145,
+          "ry": 150
+        },
+        "hotspot": {
+          "x": 225,
+          "y": 335
+        },
+        "accentColor": "#5F8B78",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-pine-trees.png",
+        "thumbRadius": 145,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 76,
+            "colors": 8,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 132,
+            "colors": 12,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 175,
+            "colors": 18,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "ww-frozen-pond",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-frozen-pond",
+        "nameKey": "world.obj.ww-frozen-pond.name",
+        "descriptionKey": "world.obj.ww-frozen-pond.desc",
+        "artworkId": "world:winter-wonderland:ww-frozen-pond",
+        "zIndex": 60,
+        "x": 735,
+        "y": 535,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 145,
+          "ry": 115
+        },
+        "hotspot": {
+          "x": 735,
+          "y": 535
+        },
+        "accentColor": "#8BC8DE",
+        "ambientAnimation": "ripple",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-frozen-pond.png",
+        "thumbRadius": 140,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 19,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 26,
+            "colors": 10,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 38,
+            "colors": 14,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "ww-snowman",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-snowman",
+        "nameKey": "world.obj.ww-snowman.name",
+        "descriptionKey": "world.obj.ww-snowman.desc",
+        "artworkId": "world:winter-wonderland:ww-snowman",
+        "zIndex": 45,
+        "x": 305,
+        "y": 425,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 92,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 305,
+          "y": 425
+        },
+        "accentColor": "#D9756C",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-snowman.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 41,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 65,
+            "colors": 13,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 100,
+            "colors": 17,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ww-sleigh",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-sleigh",
+        "nameKey": "world.obj.ww-sleigh.name",
+        "descriptionKey": "world.obj.ww-sleigh.desc",
+        "artworkId": "world:winter-wonderland:ww-sleigh",
+        "zIndex": 50,
+        "x": 418,
+        "y": 478,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 110,
+          "ry": 90
+        },
+        "hotspot": {
+          "x": 418,
+          "y": 478
+        },
+        "accentColor": "#C4635C",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-sleigh.png",
+        "thumbRadius": 110,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 48,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 74,
+            "colors": 14,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 118,
+            "colors": 18,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ww-reindeer",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-reindeer",
+        "nameKey": "world.obj.ww-reindeer.name",
+        "descriptionKey": "world.obj.ww-reindeer.desc",
+        "artworkId": "world:winter-wonderland:ww-reindeer",
+        "zIndex": 55,
+        "x": 538,
+        "y": 488,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 100,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 538,
+          "y": 488
+        },
+        "accentColor": "#A87B58",
+        "ambientAnimation": "breathe",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-reindeer.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 43,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 64,
+            "colors": 14,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 106,
+            "colors": 19,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ww-lantern-posts",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-lantern-posts",
+        "nameKey": "world.obj.ww-lantern-posts.name",
+        "descriptionKey": "world.obj.ww-lantern-posts.desc",
+        "artworkId": "world:winter-wonderland:ww-lantern-posts",
+        "zIndex": 65,
+        "x": 445,
+        "y": 565,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 110
+        },
+        "hotspot": {
+          "x": 445,
+          "y": 565
+        },
+        "accentColor": "#E5B454",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 445,
+            "y": 540,
+            "r": 52,
+            "color": "#FFE48E",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-lantern-posts.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 61,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 86,
+            "colors": 14,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 104,
+            "colors": 20,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ww-snow-bridge",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-snow-bridge",
+        "nameKey": "world.obj.ww-snow-bridge.name",
+        "descriptionKey": "world.obj.ww-snow-bridge.desc",
+        "artworkId": "world:winter-wonderland:ww-snow-bridge",
+        "zIndex": 70,
+        "x": 342,
+        "y": 602,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 110,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 342,
+          "y": 602
+        },
+        "accentColor": "#9C8472",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-snow-bridge.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 59,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 86,
+            "colors": 13,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 111,
+            "colors": 16,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ww-cocoa-stand",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-cocoa-stand",
+        "nameKey": "world.obj.ww-cocoa-stand.name",
+        "descriptionKey": "world.obj.ww-cocoa-stand.desc",
+        "artworkId": "world:winter-wonderland:ww-cocoa-stand",
+        "zIndex": 40,
+        "x": 780,
+        "y": 390,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 110
+        },
+        "hotspot": {
+          "x": 780,
+          "y": 390
+        },
+        "accentColor": "#C77D63",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 780,
+            "y": 400,
+            "r": 40,
+            "color": "#FFE08A"
+          }
+        ],
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-cocoa-stand.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 86,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 135,
+            "colors": 16,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 144,
+            "colors": 23,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "ww-campfire",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-campfire",
+        "nameKey": "world.obj.ww-campfire.name",
+        "descriptionKey": "world.obj.ww-campfire.desc",
+        "artworkId": "world:winter-wonderland:ww-campfire",
+        "zIndex": 75,
+        "x": 572,
+        "y": 635,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 92,
+          "ry": 86
+        },
+        "hotspot": {
+          "x": 572,
+          "y": 635
+        },
+        "accentColor": "#E8884A",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 572,
+            "y": 632,
+            "r": 48,
+            "color": "#FFAB58",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-campfire.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 54,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 77,
+            "colors": 15,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 111,
+            "colors": 23,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ww-winter-fox",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-winter-fox",
+        "nameKey": "world.obj.ww-winter-fox.name",
+        "descriptionKey": "world.obj.ww-winter-fox.desc",
+        "artworkId": "world:winter-wonderland:ww-winter-fox",
+        "zIndex": 80,
+        "x": 645,
+        "y": 682,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 82
+        },
+        "hotspot": {
+          "x": 645,
+          "y": 682
+        },
+        "accentColor": "#D98A54",
+        "ambientAnimation": "breathe",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-winter-fox.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 51,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 66,
+            "colors": 13,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 89,
+            "colors": 18,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "ww-snow-owl",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-snow-owl",
+        "nameKey": "world.obj.ww-snow-owl.name",
+        "descriptionKey": "world.obj.ww-snow-owl.desc",
+        "artworkId": "world:winter-wonderland:ww-snow-owl",
+        "zIndex": 10,
+        "x": 275,
+        "y": 245,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 82,
+          "ry": 82
+        },
+        "hotspot": {
+          "x": 275,
+          "y": 245
+        },
+        "accentColor": "#D5DFE8",
+        "ambientAnimation": "breathe",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-snow-owl.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 43,
+            "colors": 10,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 80,
+            "colors": 15,
+            "estimatedMinutes": 3
+          },
+          "detailed": {
+            "regions": 116,
+            "colors": 22,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "ww-wooden-fence",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-wooden-fence",
+        "nameKey": "world.obj.ww-wooden-fence.name",
+        "descriptionKey": "world.obj.ww-wooden-fence.desc",
+        "artworkId": "world:winter-wonderland:ww-wooden-fence",
+        "zIndex": 35,
+        "x": 385,
+        "y": 385,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 105,
+          "ry": 78
+        },
+        "hotspot": {
+          "x": 385,
+          "y": 385
+        },
+        "accentColor": "#9C8472",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-wooden-fence.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 62,
+            "colors": 9,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 120,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 136,
+            "colors": 16,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "ww-firewood-stack",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-firewood-stack",
+        "nameKey": "world.obj.ww-firewood-stack.name",
+        "descriptionKey": "world.obj.ww-firewood-stack.desc",
+        "artworkId": "world:winter-wonderland:ww-firewood-stack",
+        "zIndex": 30,
+        "x": 562,
+        "y": 382,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 78
+        },
+        "hotspot": {
+          "x": 562,
+          "y": 382
+        },
+        "accentColor": "#A87454",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-firewood-stack.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 96,
+            "colors": 10,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 140,
+            "colors": 14,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 178,
+            "colors": 18,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "ww-decorated-tree",
+        "worldId": "winter-wonderland",
+        "assetKey": "ww-decorated-tree",
+        "nameKey": "world.obj.ww-decorated-tree.name",
+        "descriptionKey": "world.obj.ww-decorated-tree.desc",
+        "artworkId": "world:winter-wonderland:ww-decorated-tree",
+        "zIndex": 20,
+        "x": 635,
+        "y": 305,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 115
+        },
+        "hotspot": {
+          "x": 635,
+          "y": 305
+        },
+        "accentColor": "#5E9674",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 635,
+            "y": 300,
+            "r": 46,
+            "color": "#FFE694",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-decorated-tree.png",
+        "thumbRadius": 135,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 55,
+            "colors": 10,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 98,
+            "colors": 13,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 123,
+            "colors": 19,
+            "estimatedMinutes": 4
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "zen-garden",
+    "nameKey": "world.zen-garden.name",
+    "subtitleKey": "world.zen-garden.subtitle",
+    "assetStatus": "ready",
+    "packageVersion": 1,
+    "unlockRule": {
+      "type": "completed-worlds",
+      "count": 4
+    },
+    "ambientSoundTheme": "zen-garden",
+    "completionBadgeKey": "world.badge.zen-garden",
+    "theme": {
+      "skyTop": "#F4EDE2",
+      "skyBottom": "#F8F3EB",
+      "islandTop": "#D4D8C5",
+      "islandTopAccent": "#C2C8B2",
+      "islandLeft": "#9E9588",
+      "islandRight": "#827A6F",
+      "rimColor": "#99B38A",
+      "pathColor": "#EFE8DC",
+      "waterColor": "#75BFC4",
+      "waterDeep": "#4E959E",
+      "accentColor": "#6A9473",
+      "accentSoft": "#EAF2EC",
+      "isNight": false,
+      "baseStyle": "zen-stone"
+    },
+    "ambientEffects": [
+      {
+        "id": "zg-petals",
+        "type": "sakura-petals",
+        "color": "#F5A8BC",
+        "count": 9
+      },
+      {
+        "id": "zg-koi",
+        "type": "koi",
+        "color": "#E57A54",
+        "count": 3
+      }
+    ],
+    "nightLights": [
+      {
+        "x": 495,
+        "y": 310,
+        "r": 42,
+        "color": "#FFE08A"
+      },
+      {
+        "x": 628,
+        "y": 540,
+        "r": 40,
+        "color": "#FFE38C",
+        "flicker": true
+      }
+    ],
+    "objects": [
+      {
+        "id": "zg-tea-house",
+        "worldId": "zen-garden",
+        "assetKey": "zg-tea-house",
+        "nameKey": "world.obj.zg-tea-house.name",
+        "descriptionKey": "world.obj.zg-tea-house.desc",
+        "artworkId": "world:zen-garden:zg-tea-house",
+        "zIndex": 15,
+        "x": 352,
+        "y": 335,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 155,
+          "ry": 145
+        },
+        "hotspot": {
+          "x": 352,
+          "y": 335
+        },
+        "accentColor": "#9A745C",
+        "ambientAnimation": "glow",
+        "extraZones": [
+          {
+            "x": 805,
+            "y": 438,
+            "rx": 105,
+            "ry": 95
+          }
+        ],
+        "nightLights": [
+          {
+            "x": 352,
+            "y": 345,
+            "r": 44,
+            "color": "#FFE08A"
+          },
+          {
+            "x": 805,
+            "y": 445,
+            "r": 38,
+            "color": "#FFE08A"
+          }
+        ],
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-tea-house.png",
+        "thumbRadius": 150,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 90,
+            "colors": 11,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 165,
+            "colors": 16,
+            "estimatedMinutes": 7
+          },
+          "detailed": {
+            "regions": 204,
+            "colors": 22,
+            "estimatedMinutes": 7
+          }
+        }
+      },
+      {
+        "id": "zg-koi-pond",
+        "worldId": "zen-garden",
+        "assetKey": "zg-koi-pond",
+        "nameKey": "world.obj.zg-koi-pond.name",
+        "descriptionKey": "world.obj.zg-koi-pond.desc",
+        "artworkId": "world:zen-garden:zg-koi-pond",
+        "zIndex": 70,
+        "x": 545,
+        "y": 650,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 155,
+          "ry": 120
+        },
+        "hotspot": {
+          "x": 545,
+          "y": 650
+        },
+        "accentColor": "#5DA8B8",
+        "ambientAnimation": "ripple",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-koi-pond.png",
+        "thumbRadius": 145,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 35,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 46,
+            "colors": 13,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 52,
+            "colors": 19,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "zg-stone-lantern",
+        "worldId": "zen-garden",
+        "assetKey": "zg-stone-lantern",
+        "nameKey": "world.obj.zg-stone-lantern.name",
+        "descriptionKey": "world.obj.zg-stone-lantern.desc",
+        "artworkId": "world:zen-garden:zg-stone-lantern",
+        "zIndex": 60,
+        "x": 345,
+        "y": 615,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 90,
+          "ry": 105
+        },
+        "hotspot": {
+          "x": 345,
+          "y": 615
+        },
+        "accentColor": "#E5B454",
+        "ambientAnimation": "glow",
+        "nightLights": [
+          {
+            "x": 345,
+            "y": 598,
+            "r": 44,
+            "color": "#FFE38C",
+            "flicker": true
+          }
+        ],
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-stone-lantern.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 30,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 52,
+            "colors": 15,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 69,
+            "colors": 21,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "zg-bamboo-grove",
+        "worldId": "zen-garden",
+        "assetKey": "zg-bamboo-grove",
+        "nameKey": "world.obj.zg-bamboo-grove.name",
+        "descriptionKey": "world.obj.zg-bamboo-grove.desc",
+        "artworkId": "world:zen-garden:zg-bamboo-grove",
+        "zIndex": 10,
+        "x": 665,
+        "y": 242,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 140,
+          "ry": 150
+        },
+        "hotspot": {
+          "x": 665,
+          "y": 242
+        },
+        "accentColor": "#6A9E6E",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-bamboo-grove.png",
+        "thumbRadius": 145,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 83,
+            "colors": 8,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 130,
+            "colors": 12,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 173,
+            "colors": 17,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "zg-wooden-bridge",
+        "worldId": "zen-garden",
+        "assetKey": "zg-wooden-bridge",
+        "nameKey": "world.obj.zg-wooden-bridge.name",
+        "descriptionKey": "world.obj.zg-wooden-bridge.desc",
+        "artworkId": "world:zen-garden:zg-wooden-bridge",
+        "zIndex": 50,
+        "x": 505,
+        "y": 498,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 90
+        },
+        "hotspot": {
+          "x": 505,
+          "y": 498
+        },
+        "accentColor": "#C46358",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-wooden-bridge.png",
+        "thumbRadius": 120,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 82,
+            "colors": 10,
+            "estimatedMinutes": 5
+          },
+          "medium": {
+            "regions": 149,
+            "colors": 14,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 172,
+            "colors": 20,
+            "estimatedMinutes": 6
+          }
+        }
+      },
+      {
+        "id": "zg-bonsai-tree",
+        "worldId": "zen-garden",
+        "assetKey": "zg-bonsai-tree",
+        "nameKey": "world.obj.zg-bonsai-tree.name",
+        "descriptionKey": "world.obj.zg-bonsai-tree.desc",
+        "artworkId": "world:zen-garden:zg-bonsai-tree",
+        "zIndex": 65,
+        "x": 775,
+        "y": 622,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 105,
+          "ry": 100
+        },
+        "hotspot": {
+          "x": 775,
+          "y": 622
+        },
+        "accentColor": "#6E986C",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-bonsai-tree.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 50,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 85,
+            "colors": 15,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 109,
+            "colors": 19,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "zg-sand-garden",
+        "worldId": "zen-garden",
+        "assetKey": "zg-sand-garden",
+        "nameKey": "world.obj.zg-sand-garden.name",
+        "descriptionKey": "world.obj.zg-sand-garden.desc",
+        "artworkId": "world:zen-garden:zg-sand-garden",
+        "zIndex": 55,
+        "x": 258,
+        "y": 588,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 135,
+          "ry": 105
+        },
+        "hotspot": {
+          "x": 258,
+          "y": 588
+        },
+        "accentColor": "#D5CCB8",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-sand-garden.png",
+        "thumbRadius": 135,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 28,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 51,
+            "colors": 11,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 81,
+            "colors": 17,
+            "estimatedMinutes": 3
+          }
+        }
+      },
+      {
+        "id": "zg-waterfall",
+        "worldId": "zen-garden",
+        "assetKey": "zg-waterfall",
+        "nameKey": "world.obj.zg-waterfall.name",
+        "descriptionKey": "world.obj.zg-waterfall.desc",
+        "artworkId": "world:zen-garden:zg-waterfall",
+        "zIndex": 30,
+        "x": 585,
+        "y": 355,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 130
+        },
+        "hotspot": {
+          "x": 585,
+          "y": 355
+        },
+        "accentColor": "#75BFC4",
+        "ambientAnimation": "ripple",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-waterfall.png",
+        "thumbRadius": 125,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 48,
+            "colors": 9,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 87,
+            "colors": 15,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 128,
+            "colors": 20,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "zg-lotus-flowers",
+        "worldId": "zen-garden",
+        "assetKey": "zg-lotus-flowers",
+        "nameKey": "world.obj.zg-lotus-flowers.name",
+        "descriptionKey": "world.obj.zg-lotus-flowers.desc",
+        "artworkId": "world:zen-garden:zg-lotus-flowers",
+        "zIndex": 75,
+        "x": 465,
+        "y": 695,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 105,
+          "ry": 88
+        },
+        "hotspot": {
+          "x": 465,
+          "y": 695
+        },
+        "accentColor": "#E598AC",
+        "ambientAnimation": "float",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-lotus-flowers.png",
+        "thumbRadius": 105,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 64,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 112,
+            "colors": 15,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 131,
+            "colors": 19,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "zg-stepping-stones",
+        "worldId": "zen-garden",
+        "assetKey": "zg-stepping-stones",
+        "nameKey": "world.obj.zg-stepping-stones.name",
+        "descriptionKey": "world.obj.zg-stepping-stones.desc",
+        "artworkId": "world:zen-garden:zg-stepping-stones",
+        "zIndex": 45,
+        "x": 418,
+        "y": 488,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 418,
+          "y": 488
+        },
+        "accentColor": "#A5A29A",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-stepping-stones.png",
+        "thumbRadius": 110,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 39,
+            "colors": 8,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 87,
+            "colors": 14,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 104,
+            "colors": 20,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "zg-cherry-blossom",
+        "worldId": "zen-garden",
+        "assetKey": "zg-cherry-blossom",
+        "nameKey": "world.obj.zg-cherry-blossom.name",
+        "descriptionKey": "world.obj.zg-cherry-blossom.desc",
+        "artworkId": "world:zen-garden:zg-cherry-blossom",
+        "zIndex": 20,
+        "x": 205,
+        "y": 342,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 145,
+          "ry": 150
+        },
+        "hotspot": {
+          "x": 205,
+          "y": 342
+        },
+        "accentColor": "#F2A2B8",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-cherry-blossom.png",
+        "thumbRadius": 145,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 40,
+            "colors": 8,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 106,
+            "colors": 14,
+            "estimatedMinutes": 5
+          },
+          "detailed": {
+            "regions": 144,
+            "colors": 20,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "zg-bamboo-fountain",
+        "worldId": "zen-garden",
+        "assetKey": "zg-bamboo-fountain",
+        "nameKey": "world.obj.zg-bamboo-fountain.name",
+        "descriptionKey": "world.obj.zg-bamboo-fountain.desc",
+        "artworkId": "world:zen-garden:zg-bamboo-fountain",
+        "zIndex": 35,
+        "x": 680,
+        "y": 435,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 90,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 680,
+          "y": 435
+        },
+        "accentColor": "#7BA878",
+        "ambientAnimation": "ripple",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-bamboo-fountain.png",
+        "thumbRadius": 100,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 49,
+            "colors": 11,
+            "estimatedMinutes": 3
+          },
+          "medium": {
+            "regions": 95,
+            "colors": 16,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 106,
+            "colors": 22,
+            "estimatedMinutes": 4
+          }
+        }
+      },
+      {
+        "id": "zg-wind-chimes",
+        "worldId": "zen-garden",
+        "assetKey": "zg-wind-chimes",
+        "nameKey": "world.obj.zg-wind-chimes.name",
+        "descriptionKey": "world.obj.zg-wind-chimes.desc",
+        "artworkId": "world:zen-garden:zg-wind-chimes",
+        "zIndex": 25,
+        "x": 468,
+        "y": 345,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 85,
+          "ry": 85
+        },
+        "hotspot": {
+          "x": 468,
+          "y": 345
+        },
+        "accentColor": "#9CC8D6",
+        "ambientAnimation": "sway",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-wind-chimes.png",
+        "thumbRadius": 96,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 23,
+            "colors": 9,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 28,
+            "colors": 15,
+            "estimatedMinutes": 2
+          },
+          "detailed": {
+            "regions": 51,
+            "colors": 19,
+            "estimatedMinutes": 2
+          }
+        }
+      },
+      {
+        "id": "zg-stone-gate",
+        "worldId": "zen-garden",
+        "assetKey": "zg-stone-gate",
+        "nameKey": "world.obj.zg-stone-gate.name",
+        "descriptionKey": "world.obj.zg-stone-gate.desc",
+        "artworkId": "world:zen-garden:zg-stone-gate",
+        "zIndex": 80,
+        "x": 518,
+        "y": 758,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 120,
+          "ry": 105
+        },
+        "hotspot": {
+          "x": 518,
+          "y": 758
+        },
+        "accentColor": "#9C968C",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-stone-gate.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 79,
+            "colors": 11,
+            "estimatedMinutes": 4
+          },
+          "medium": {
+            "regions": 130,
+            "colors": 15,
+            "estimatedMinutes": 6
+          },
+          "detailed": {
+            "regions": 139,
+            "colors": 21,
+            "estimatedMinutes": 5
+          }
+        }
+      },
+      {
+        "id": "zg-moss-garden",
+        "worldId": "zen-garden",
+        "assetKey": "zg-moss-garden",
+        "nameKey": "world.obj.zg-moss-garden.name",
+        "descriptionKey": "world.obj.zg-moss-garden.desc",
+        "artworkId": "world:zen-garden:zg-moss-garden",
+        "zIndex": 40,
+        "x": 795,
+        "y": 455,
+        "scale": 1,
+        "revealRadius": {
+          "rx": 115,
+          "ry": 95
+        },
+        "hotspot": {
+          "x": 795,
+          "y": 455
+        },
+        "accentColor": "#79A372",
+        "ambientAnimation": "none",
+        "thumbUrl": "/world-packs/zen-garden/thumbs/zg-moss-garden.png",
+        "thumbRadius": 115,
+        "difficultyMeta": {
+          "calm": {
+            "regions": 43,
+            "colors": 10,
+            "estimatedMinutes": 2
+          },
+          "medium": {
+            "regions": 101,
+            "colors": 15,
+            "estimatedMinutes": 4
+          },
+          "detailed": {
+            "regions": 130,
+            "colors": 21,
+            "estimatedMinutes": 5
+          }
+        }
+      }
+    ]
+  }
+]

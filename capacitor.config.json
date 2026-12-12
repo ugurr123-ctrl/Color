@@ -1,0 +1,41 @@
+{
+  "appId": "com.colorlune.app",
+  "appName": "Colorlune",
+  "webDir": "dist",
+  "backgroundColor": "#FAF6EF",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  },
+  "ios": {
+    "contentInset": "never",
+    "preferredContentMode": "mobile",
+    "backgroundColor": "#FAF6EF",
+    "allowsLinkPreview": false,
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "android": {
+    "backgroundColor": "#FAF6EF",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "launchShowDuration": 1800,
+      "backgroundColor": "#FAF6EF",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP",
+      "splashFullScreen": true,
+      "splashImmersive": false
+    },
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#FAF6EF",
+      "overlaysWebView": false
+    },
+    "LocalNotifications": {
+      "iconColor": "#8C65B5"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="65%" stop-color="#FAF6EF" />
+      <stop offset="100%" stop-color="#EFE7F4" />
+    </radialGradient>
+    <linearGradient id="colorlune-moon" x1="115" y1="88" x2="380" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7D57E" />
+      <stop offset="48%" stop-color="#F2C1AF" />
+      <stop offset="100%" stop-color="#8C65B5" />
+    </linearGradient>
+    <linearGradient id="colorlune-brush" x1="215" y1="365" x2="395" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B5C9B2" />
+      <stop offset="55%" stop-color="#C7BCD9" />
+      <stop offset="100%" stop-color="#8C65B5" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg-glow)" />
+  <circle cx="256" cy="256" r="196" fill="#FFFFFF" fill-opacity="0.58" />
+  <g transform="translate(56, 56) scale(8.3333)">
+    <path
+      d="M28.5 7.5C18.5 7.5 10.5 15.5 10.5 25.5C10.5 35.5 18.5 43.5 28.5 43.5C33.4 43.5 37.8 41.5 41 38.4C38.4 39.2 35.5 39.4 32.5 38.7C24.5 36.8 19.6 28.8 21.5 20.8C22.7 15.7 26.2 11.7 30.8 9.8C30.1 7.9 29.3 7.5 28.5 7.5Z"
+      fill="url(#colorlune-moon)"
+      stroke="#4F3D66"
+      stroke-width="2"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M23.5 34.5L36.5 21.5"
+      stroke="#4F3D66"
+      stroke-width="2.8"
+      stroke-linecap="round"
+    />
+    <path
+      d="M22.2 35.8C19.6 36.4 18.8 39.2 18.5 40.5C20.2 40.3 23.1 39.5 24 37.2C24.4 36.3 23.1 35.6 22.2 35.8Z"
+      fill="url(#colorlune-brush)"
+      stroke="#4F3D66"
+      stroke-width="1.6"
+    />
+    <circle cx="34.5" cy="13.5" r="2.2" fill="#F7D57E" />
+    <circle cx="39.5" cy="20" r="1.4" fill="#C7BCD9" />
+  </g>
+</svg>

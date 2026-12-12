@@ -1,0 +1,362 @@
+{
+  "ww-wooden-cabin": {
+    "objectId": "ww-wooden-cabin",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-wooden-cabin.png",
+    "difficulties": {
+      "calm": {
+        "regions": 61,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 109,
+        "colors": 15,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 146,
+        "colors": 20,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "ww-pine-trees": {
+    "objectId": "ww-pine-trees",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-pine-trees.png",
+    "difficulties": {
+      "calm": {
+        "regions": 76,
+        "colors": 8,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "medium": {
+        "regions": 132,
+        "colors": 12,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 175,
+        "colors": 18,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "ww-frozen-pond": {
+    "objectId": "ww-frozen-pond",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-frozen-pond.png",
+    "difficulties": {
+      "calm": {
+        "regions": 19,
+        "colors": 11,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 26,
+        "colors": 10,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 38,
+        "colors": 14,
+        "estimatedMinutes": 2,
+        "score": 100
+      }
+    }
+  },
+  "ww-snowman": {
+    "objectId": "ww-snowman",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-snowman.png",
+    "difficulties": {
+      "calm": {
+        "regions": 41,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 65,
+        "colors": 13,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 100,
+        "colors": 17,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ww-sleigh": {
+    "objectId": "ww-sleigh",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-sleigh.png",
+    "difficulties": {
+      "calm": {
+        "regions": 48,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 74,
+        "colors": 14,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 118,
+        "colors": 18,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ww-reindeer": {
+    "objectId": "ww-reindeer",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-reindeer.png",
+    "difficulties": {
+      "calm": {
+        "regions": 43,
+        "colors": 9,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 64,
+        "colors": 14,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 106,
+        "colors": 19,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ww-lantern-posts": {
+    "objectId": "ww-lantern-posts",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-lantern-posts.png",
+    "difficulties": {
+      "calm": {
+        "regions": 61,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 86,
+        "colors": 14,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 104,
+        "colors": 20,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ww-snow-bridge": {
+    "objectId": "ww-snow-bridge",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-snow-bridge.png",
+    "difficulties": {
+      "calm": {
+        "regions": 59,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 86,
+        "colors": 13,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 111,
+        "colors": 16,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ww-cocoa-stand": {
+    "objectId": "ww-cocoa-stand",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-cocoa-stand.png",
+    "difficulties": {
+      "calm": {
+        "regions": 86,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 135,
+        "colors": 16,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 144,
+        "colors": 23,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "ww-campfire": {
+    "objectId": "ww-campfire",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-campfire.png",
+    "difficulties": {
+      "calm": {
+        "regions": 54,
+        "colors": 11,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 77,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 111,
+        "colors": 23,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ww-winter-fox": {
+    "objectId": "ww-winter-fox",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-winter-fox.png",
+    "difficulties": {
+      "calm": {
+        "regions": 51,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 66,
+        "colors": 13,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 89,
+        "colors": 18,
+        "estimatedMinutes": 3,
+        "score": 100
+      }
+    }
+  },
+  "ww-snow-owl": {
+    "objectId": "ww-snow-owl",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-snow-owl.png",
+    "difficulties": {
+      "calm": {
+        "regions": 43,
+        "colors": 10,
+        "estimatedMinutes": 2,
+        "score": 100
+      },
+      "medium": {
+        "regions": 80,
+        "colors": 15,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 116,
+        "colors": 22,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  },
+  "ww-wooden-fence": {
+    "objectId": "ww-wooden-fence",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-wooden-fence.png",
+    "difficulties": {
+      "calm": {
+        "regions": 62,
+        "colors": 9,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 120,
+        "colors": 11,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 136,
+        "colors": 16,
+        "estimatedMinutes": 5,
+        "score": 100
+      }
+    }
+  },
+  "ww-firewood-stack": {
+    "objectId": "ww-firewood-stack",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-firewood-stack.png",
+    "difficulties": {
+      "calm": {
+        "regions": 96,
+        "colors": 10,
+        "estimatedMinutes": 5,
+        "score": 100
+      },
+      "medium": {
+        "regions": 140,
+        "colors": 14,
+        "estimatedMinutes": 6,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 178,
+        "colors": 18,
+        "estimatedMinutes": 6,
+        "score": 100
+      }
+    }
+  },
+  "ww-decorated-tree": {
+    "objectId": "ww-decorated-tree",
+    "thumbUrl": "/world-packs/winter-wonderland/thumbs/ww-decorated-tree.png",
+    "difficulties": {
+      "calm": {
+        "regions": 55,
+        "colors": 10,
+        "estimatedMinutes": 3,
+        "score": 100
+      },
+      "medium": {
+        "regions": 98,
+        "colors": 13,
+        "estimatedMinutes": 4,
+        "score": 100
+      },
+      "detailed": {
+        "regions": 123,
+        "colors": 19,
+        "estimatedMinutes": 4,
+        "score": 100
+      }
+    }
+  }
+}

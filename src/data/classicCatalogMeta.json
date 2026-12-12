@@ -1,0 +1,602 @@
+{
+  "classic-cozy-sunlit-bakery": {
+    "categoryId": "cozy-life",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 236,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 325,
+        "colors": 22,
+        "estimatedMinutes": 41
+      }
+    }
+  },
+  "classic-cozy-teatime-veranda": {
+    "categoryId": "cozy-life",
+    "difficulties": {
+      "calm": {
+        "regions": 130,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 229,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 387,
+        "colors": 22,
+        "estimatedMinutes": 48
+      }
+    }
+  },
+  "classic-cozy-attic-studio": {
+    "categoryId": "cozy-life",
+    "difficulties": {
+      "calm": {
+        "regions": 124,
+        "colors": 12,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 236,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 362,
+        "colors": 22,
+        "estimatedMinutes": 45
+      }
+    }
+  },
+  "classic-cozy-knitting-armchair": {
+    "categoryId": "cozy-life",
+    "difficulties": {
+      "calm": {
+        "regions": 122,
+        "colors": 12,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 227,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 390,
+        "colors": 22,
+        "estimatedMinutes": 49
+      }
+    }
+  },
+  "classic-cozy-herb-kitchen": {
+    "categoryId": "cozy-life",
+    "difficulties": {
+      "calm": {
+        "regions": 129,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 235,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 303,
+        "colors": 22,
+        "estimatedMinutes": 38
+      }
+    }
+  },
+  "classic-animal-sleepy-fox": {
+    "categoryId": "cute-animals",
+    "difficulties": {
+      "calm": {
+        "regions": 129,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 225,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 374,
+        "colors": 21,
+        "estimatedMinutes": 47
+      }
+    }
+  },
+  "classic-animal-hedgehog-berries": {
+    "categoryId": "cute-animals",
+    "difficulties": {
+      "calm": {
+        "regions": 132,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 239,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 337,
+        "colors": 22,
+        "estimatedMinutes": 42
+      }
+    }
+  },
+  "classic-animal-otter-lilypad": {
+    "categoryId": "cute-animals",
+    "difficulties": {
+      "calm": {
+        "regions": 82,
+        "colors": 12,
+        "estimatedMinutes": 7
+      },
+      "medium": {
+        "regions": 113,
+        "colors": 16,
+        "estimatedMinutes": 12
+      },
+      "detailed": {
+        "regions": 177,
+        "colors": 22,
+        "estimatedMinutes": 22
+      }
+    }
+  },
+  "classic-animal-owl-branch": {
+    "categoryId": "cute-animals",
+    "difficulties": {
+      "calm": {
+        "regions": 132,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 240,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 198,
+        "colors": 22,
+        "estimatedMinutes": 25
+      }
+    }
+  },
+  "classic-animal-shiba-scarf": {
+    "categoryId": "cute-animals",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 238,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 197,
+        "colors": 23,
+        "estimatedMinutes": 25
+      }
+    }
+  },
+  "classic-land-windmill-valley": {
+    "categoryId": "landscapes",
+    "difficulties": {
+      "calm": {
+        "regions": 130,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 220,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 233,
+        "colors": 22,
+        "estimatedMinutes": 29
+      }
+    }
+  },
+  "classic-land-alpine-chalet": {
+    "categoryId": "landscapes",
+    "difficulties": {
+      "calm": {
+        "regions": 95,
+        "colors": 12,
+        "estimatedMinutes": 9
+      },
+      "medium": {
+        "regions": 139,
+        "colors": 16,
+        "estimatedMinutes": 15
+      },
+      "detailed": {
+        "regions": 195,
+        "colors": 22,
+        "estimatedMinutes": 24
+      }
+    }
+  },
+  "classic-land-desert-oasis": {
+    "categoryId": "landscapes",
+    "difficulties": {
+      "calm": {
+        "regions": 129,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 219,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 205,
+        "colors": 24,
+        "estimatedMinutes": 26
+      }
+    }
+  },
+  "classic-land-coastal-cliffs": {
+    "categoryId": "landscapes",
+    "difficulties": {
+      "calm": {
+        "regions": 132,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 239,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 259,
+        "colors": 22,
+        "estimatedMinutes": 32
+      }
+    }
+  },
+  "classic-flower-peony-vase": {
+    "categoryId": "flowers",
+    "difficulties": {
+      "calm": {
+        "regions": 130,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 236,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 282,
+        "colors": 22,
+        "estimatedMinutes": 35
+      }
+    }
+  },
+  "classic-flower-wisteria-arch": {
+    "categoryId": "flowers",
+    "difficulties": {
+      "calm": {
+        "regions": 124,
+        "colors": 12,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 230,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 374,
+        "colors": 22,
+        "estimatedMinutes": 47
+      }
+    }
+  },
+  "classic-flower-lotus-pond": {
+    "categoryId": "flowers",
+    "difficulties": {
+      "calm": {
+        "regions": 106,
+        "colors": 12,
+        "estimatedMinutes": 10
+      },
+      "medium": {
+        "regions": 133,
+        "colors": 15,
+        "estimatedMinutes": 15
+      },
+      "detailed": {
+        "regions": 174,
+        "colors": 21,
+        "estimatedMinutes": 22
+      }
+    }
+  },
+  "classic-flower-rose-trellis": {
+    "categoryId": "flowers",
+    "difficulties": {
+      "calm": {
+        "regions": 115,
+        "colors": 12,
+        "estimatedMinutes": 10
+      },
+      "medium": {
+        "regions": 223,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 372,
+        "colors": 22,
+        "estimatedMinutes": 47
+      }
+    }
+  },
+  "classic-fantasy-cloud-castle": {
+    "categoryId": "fantasy",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 239,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 218,
+        "colors": 22,
+        "estimatedMinutes": 27
+      }
+    }
+  },
+  "classic-fantasy-lantern-whale": {
+    "categoryId": "fantasy",
+    "difficulties": {
+      "calm": {
+        "regions": 79,
+        "colors": 12,
+        "estimatedMinutes": 7
+      },
+      "medium": {
+        "regions": 108,
+        "colors": 16,
+        "estimatedMinutes": 12
+      },
+      "detailed": {
+        "regions": 103,
+        "colors": 17,
+        "estimatedMinutes": 13
+      }
+    }
+  },
+  "classic-fantasy-treehouse-library": {
+    "categoryId": "fantasy",
+    "difficulties": {
+      "calm": {
+        "regions": 128,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 232,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 364,
+        "colors": 22,
+        "estimatedMinutes": 46
+      }
+    }
+  },
+  "classic-mandala-sun-lotus": {
+    "categoryId": "mandala",
+    "difficulties": {
+      "calm": {
+        "regions": 117,
+        "colors": 12,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 236,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 278,
+        "colors": 20,
+        "estimatedMinutes": 35
+      }
+    }
+  },
+  "classic-mandala-moon-garden": {
+    "categoryId": "mandala",
+    "difficulties": {
+      "calm": {
+        "regions": 119,
+        "colors": 10,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 229,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 322,
+        "colors": 19,
+        "estimatedMinutes": 40
+      }
+    }
+  },
+  "classic-mandala-stained-bloom": {
+    "categoryId": "mandala",
+    "difficulties": {
+      "calm": {
+        "regions": 121,
+        "colors": 9,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 229,
+        "colors": 15,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 292,
+        "colors": 20,
+        "estimatedMinutes": 37
+      }
+    }
+  },
+  "classic-romance-venice-gondola": {
+    "categoryId": "romance",
+    "difficulties": {
+      "calm": {
+        "regions": 127,
+        "colors": 12,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 239,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 227,
+        "colors": 22,
+        "estimatedMinutes": 28
+      }
+    }
+  },
+  "classic-romance-lantern-picnic": {
+    "categoryId": "romance",
+    "difficulties": {
+      "calm": {
+        "regions": 122,
+        "colors": 12,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 215,
+        "colors": 16,
+        "estimatedMinutes": 24
+      },
+      "detailed": {
+        "regions": 369,
+        "colors": 20,
+        "estimatedMinutes": 46
+      }
+    }
+  },
+  "classic-romance-garden-gazebo": {
+    "categoryId": "romance",
+    "difficulties": {
+      "calm": {
+        "regions": 130,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 235,
+        "colors": 16,
+        "estimatedMinutes": 26
+      },
+      "detailed": {
+        "regions": 366,
+        "colors": 22,
+        "estimatedMinutes": 46
+      }
+    }
+  },
+  "classic-season-spring-greenhouse": {
+    "categoryId": "seasonal",
+    "difficulties": {
+      "calm": {
+        "regions": 124,
+        "colors": 12,
+        "estimatedMinutes": 11
+      },
+      "medium": {
+        "regions": 230,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 372,
+        "colors": 22,
+        "estimatedMinutes": 47
+      }
+    }
+  },
+  "classic-season-autumn-pumpkin-cart": {
+    "categoryId": "seasonal",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 190,
+        "colors": 16,
+        "estimatedMinutes": 21
+      },
+      "detailed": {
+        "regions": 217,
+        "colors": 22,
+        "estimatedMinutes": 27
+      }
+    }
+  },
+  "classic-season-winter-skating-pond": {
+    "categoryId": "seasonal",
+    "difficulties": {
+      "calm": {
+        "regions": 131,
+        "colors": 12,
+        "estimatedMinutes": 12
+      },
+      "medium": {
+        "regions": 229,
+        "colors": 16,
+        "estimatedMinutes": 25
+      },
+      "detailed": {
+        "regions": 241,
+        "colors": 21,
+        "estimatedMinutes": 30
+      }
+    }
+  }
+}

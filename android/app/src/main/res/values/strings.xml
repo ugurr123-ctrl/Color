@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Colorlune</string>
+    <string name="title_activity_main">Colorlune</string>
+    <string name="package_name">com.colorlune.app</string>
+    <string name="custom_url_scheme">com.colorlune.app</string>
+</resources>

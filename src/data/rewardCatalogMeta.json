@@ -1,0 +1,59 @@
+{
+  "reward-starlit-conservatory": {
+    "difficulties": {
+      "calm": {
+        "regions": 126,
+        "colors": 11,
+        "estimatedMinutes": 15
+      },
+      "medium": {
+        "regions": 232,
+        "colors": 16,
+        "estimatedMinutes": 27
+      },
+      "detailed": {
+        "regions": 382,
+        "colors": 22,
+        "estimatedMinutes": 45
+      }
+    }
+  },
+  "reward-aurora-teahouse": {
+    "difficulties": {
+      "calm": {
+        "regions": 65,
+        "colors": 11,
+        "estimatedMinutes": 8
+      },
+      "medium": {
+        "regions": 111,
+        "colors": 16,
+        "estimatedMinutes": 13
+      },
+      "detailed": {
+        "regions": 173,
+        "colors": 22,
+        "estimatedMinutes": 20
+      }
+    }
+  },
+  "reward-moonflower-courtyard": {
+    "difficulties": {
+      "calm": {
+        "regions": 129,
+        "colors": 11,
+        "estimatedMinutes": 15
+      },
+      "medium": {
+        "regions": 229,
+        "colors": 16,
+        "estimatedMinutes": 27
+      },
+      "detailed": {
+        "regions": 379,
+        "colors": 22,
+        "estimatedMinutes": 45
+      }
+    }
+  }
+}
