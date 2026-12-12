@@ -35,7 +35,7 @@ workflows:
           assert count == 2
           project.write_text(result)
           PY
-          xcode-project use-profiles --project ios/App/App.xcodeproj --custom-export-options='{"testFlightInternalTestingOnly":true}'
+          xcode-project use-profiles --project ios/App/App.xcodeproj
       - name: Archive and verify the signed internal build
         script: |
           set -euo pipefail
