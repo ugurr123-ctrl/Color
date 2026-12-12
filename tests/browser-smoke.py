@@ -12,6 +12,7 @@ with sync_playwright() as p:
  q=b.new_page(viewport={'width':390,'height':844},locale='tr-TR',has_touch=True,is_mobile=True)
  e=[];q.on('pageerror',lambda err:e.append(str(err)))
  q.goto(URL)
+ q.get_by_role('button',name='Atla',exact=True).click()
  q.get_by_text('Bugün 0/4',exact=True).wait_for()
  q.get_by_role('button',name='Günlük Ritmi Aç',exact=True).click()
  expect(q.get_by_role('dialog')).to_contain_text('25 alan veya piksel boya')

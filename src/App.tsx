@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AchievementCelebrationBanner } from './components/AchievementCelebrationBanner';
+import { ColorluneWelcome, markColorluneWelcomeSeen, needsColorluneWelcome } from './components/ColorluneWelcome';
 import { DifficultySelectorModal } from './components/DifficultySelectorModal';
 import { LegalDocumentModal, LegalDocumentType } from './components/LegalDocumentModal';
 import { NavigationShell } from './components/NavigationShell';
@@ -55,6 +56,12 @@ function ColorluneAppShell() {
   const store = useColorluneStore();
 
   const [devFactoryOpen, setDevFactoryOpen] = useState<boolean>(() => isDevFactoryUrlActive());
+  const [welcomeOpen, setWelcomeOpen] = useState(() => !isDevFactoryUrlActive() && needsColorluneWelcome());
+  const closeWelcome = useCallback((openWorld?: boolean) => {
+    markColorluneWelcomeSeen();
+    setWelcomeOpen(false);
+    if (openWorld) setActiveTab('world');
+  }, []);
   const [activeTab, setActiveTab] = useState<TabId>('discover');
   const [collectionInitialFilter, setCollectionInitialFilter] = useState<
     CollectionFilter | undefined
@@ -138,6 +145,7 @@ function ColorluneAppShell() {
   // Native Capacitor lifecycle: audio interruption pause, progress flush on background,
   // foreground entitlement sync, and deterministic Android hardware back button handling
   const backStateRef = useRef({
+    welcomeOpen,
     legalDocument,
     relaxationPanelOpen,
     settingsOpen,
@@ -149,6 +157,7 @@ function ColorluneAppShell() {
     worldSubViewHint,
   });
   backStateRef.current = {
+    welcomeOpen,
     legalDocument,
     relaxationPanelOpen,
     settingsOpen,
@@ -178,6 +187,7 @@ function ColorluneAppShell() {
       },
       onAndroidBackButton: () => {
         const snap = backStateRef.current;
+        if (snap.welcomeOpen) { closeWelcome(); return true; }
         if (snap.legalDocument) {
           setLegalDocument(null);
           return true;
@@ -712,6 +722,7 @@ function ColorluneAppShell() {
       />
 
       <Toast message={toastMessage} />
+      {welcomeOpen && <ColorluneWelcome onClose={closeWelcome} />}
     </>
   );
 }

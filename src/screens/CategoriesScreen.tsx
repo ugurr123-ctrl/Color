@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowLeft, Search, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Search, X } from 'lucide-react';
 import { ArtworkCard } from '../components/ArtworkCard';
 import { CategoryIllustration } from '../components/CategoryIllustration';
 import {
@@ -17,6 +17,16 @@ import {
   ColoringMode,
   LivingCollectionId,
 } from '../types';
+
+const editorialCovers: Partial<Record<CategoryId, string>> = {
+  nature: '/living-packs/thumbs/living-nature-butterfly-garden.png',
+  'food-drinks': '/living-packs/thumbs/living-cozy-coffee-shop.png',
+  mandala: '/classic-packs/thumbs/classic-mandala-stained-bloom.png',
+  romance: '/classic-packs/thumbs/classic-romance-garden-gazebo.png',
+  seasonal: '/living-packs/thumbs/living-season-autumn-park.png',
+  flowers: '/art-packs/thumbs/art-wc-wildflower-bouquet.png',
+  architecture: '/art-packs/thumbs/art-ol-paris-street.png',
+};
 
 interface CategoriesScreenProps {
   initialModeFilter: ColoringMode | 'all';
@@ -411,32 +421,36 @@ export const CategoriesScreen: React.FC<CategoriesScreenProps> = ({
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 md:gap-5">
             {CATEGORIES.filter((category) =>
               activeModeCatalog.some((a) => a.categoryId === category.id)
-            ).map((category) => {
-              const count = activeModeCatalog.filter(
-                (a) => a.categoryId === category.id
-              ).length;
+            ).map((category, index) => {
+              const matches = activeModeCatalog.filter((a) => a.categoryId === category.id);
+              const count = matches.length;
+              const cover = category.image ?? editorialCovers[category.id]
+                ?? matches.find((art) => art.coverImage)?.coverImage;
 
               return (
                 <button
                   key={category.id}
                   type="button"
                   onClick={() => setSelectedCategoryId(category.id)}
-                  className="group bg-[#FFFDF9] rounded-[24px] p-2 shadow-cozy-sm hover:shadow-cozy border border-[#EAE2D6]/75 flex flex-col text-center transition-all duration-200 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8C65B5]"
+                  className="group relative isolate flex aspect-[1/1.08] min-h-[157px] flex-col justify-end overflow-hidden rounded-[22px] border border-white/65 bg-[#66536a] text-start shadow-cozy-sm outline-none transition-shadow hover:shadow-cozy focus-visible:ring-2 focus-visible:ring-[#8c65b5] focus-visible:ring-offset-2 sm:aspect-[1/1.02]"
                 >
-                  <div className="w-full aspect-[4/3] rounded-[18px] overflow-hidden bg-[#F3ECE1]">
-                    <CategoryIllustration
-                      category={category}
-                      alt={t(category.nameKey)}
-                      className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                    />
+                  <div aria-hidden="true" className="absolute inset-0 -z-10 overflow-hidden bg-[#ded0de]">
+                    {cover ? <img src={cover} alt="" loading={index < 4 ? 'eager' : 'lazy'} decoding="async"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.035] motion-reduce:transition-none" />
+                      : <CategoryIllustration category={category} alt="" className="h-full w-full object-cover" />}
                   </div>
-                  <div className="py-2.5 px-1.5">
-                    <h2 className="font-display font-semibold text-[15px] text-[#363B38] truncate">
-                      {t(category.nameKey)}
-                    </h2>
-                    <p className="mt-0.5 text-[11px] text-[#7D8580] tabular-nums">
-                      {t('discover.piecesCount', { count })}
-                    </p>
+                  <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#241a2e]/95 via-[#241a2e]/35 to-transparent" />
+                  <span aria-hidden="true" className="absolute top-2.5 start-2.5 rounded-full border border-white/75 bg-[#fffaf0]/95 px-2 py-1 text-[10px] font-bold tabular-nums tracking-[0.12em] text-[#61496c]">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <div className="flex w-full items-end justify-between gap-1.5 p-2.5 sm:p-4">
+                    <div className="min-w-0">
+                      <h2 className="break-words font-display text-[clamp(0.83rem,3.6vw,1.04rem)] font-bold leading-tight text-white">{t(category.nameKey)}</h2>
+                      <p className="mt-0.5 text-[11px] text-[#fff0e5] tabular-nums">{t('discover.piecesCount', { count })}</p>
+                    </div>
+                    <span aria-hidden="true" className="grid size-7 shrink-0 place-items-center rounded-full border border-white/60 bg-black/20 text-white">
+                      <ArrowRight size={13} className="rtl-flip" />
+                    </span>
                   </div>
                 </button>
               );

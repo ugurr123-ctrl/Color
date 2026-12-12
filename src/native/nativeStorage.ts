@@ -16,6 +16,7 @@ import { isCapacitorPluginAvailable, isNativeApp } from './capacitorRuntime';
 export const NATIVE_MIRRORED_KEYS = [
   'colorlune.state.v4',
   'colorlune.language.v2',
+  'colorlune.welcome.v1',
   'colorlune.offline.schema.v1',
 ] as const;
 
