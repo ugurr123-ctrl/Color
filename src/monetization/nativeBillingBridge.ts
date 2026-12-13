@@ -3,7 +3,7 @@ import {
   getNativePlatform,
   isCapacitorPluginAvailable,
 } from '../native/capacitorRuntime';
-import { CapacitorColorluneBilling } from '../native/nativeMonetizationContracts';
+import { getCapacitorColorluneBilling } from '../native/nativeMonetizationContracts';
 import {
   ColorluneEntitlement,
   SubscriptionBillingPeriod,
@@ -121,7 +121,7 @@ function getNativeBillingPlugin(): NativeBillingPluginContract | null {
   const w = window as BillingWindow;
   if (w.ColorluneNativeBilling) return w.ColorluneNativeBilling;
   if (isCapacitorPluginAvailable('ColorluneBilling')) {
-    return CapacitorColorluneBilling;
+    return getCapacitorColorluneBilling();
   }
   return w.Capacitor?.Plugins?.ColorluneBilling ?? null;
 }
