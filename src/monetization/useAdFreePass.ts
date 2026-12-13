@@ -58,10 +58,15 @@ export function useAdFreePass(isPremium: boolean, online: boolean) {
 
   const recordColoringCompletion = useCallback(() => {
     const previous = latest.current;
+    // Warm the ad only at the first natural transition, not during drawing.
+    // On eligible returns, the native layer shows only inventory already loaded.
+    if (!isPremium && online && provider && !isAdFreePassActive(previous, Date.now())) {
+      void provider.prepareGalleryInterstitial().catch(() => {});
+    }
     if (previous.hasCompletedArtwork) return true;
     commit({ ...previous, hasCompletedArtwork: true });
     return false;
-  }, [commit]);
+  }, [commit, isPremium, online, provider]);
 
   const afterGalleryReturn = useCallback(async (actualCompletion: boolean) => {
     if (presentation.current || !provider || document.visibilityState !== 'visible' ||

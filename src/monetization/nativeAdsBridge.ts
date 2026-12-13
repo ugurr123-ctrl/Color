@@ -6,6 +6,7 @@ export interface ColorluneAdsContract {
   // with an impression-specific ID; a close or failed load is not a reward.
   showRewarded(): Promise<{ status: 'earned'; receiptId: string } | { status: 'dismissed' | 'unavailable' }>;
   // Resolve after dismissal, recording shown only if the SDK displayed an ad.
+  prepareGalleryInterstitial(): Promise<void>;
   showGalleryInterstitial(): Promise<{ shown: boolean }>;
 }
 

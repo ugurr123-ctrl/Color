@@ -22,6 +22,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 final class ColorluneBridgeViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(ColorluneBillingPlugin())
+        bridge?.registerPluginInstance(ColorluneAdsPlugin())
     }
 }
 
