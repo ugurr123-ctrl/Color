@@ -47,7 +47,7 @@ import { SvgColorCanvas } from '../engine/SvgColorCanvas';
 import { useCanvasViewport } from '../engine/useCanvasViewport';
 import { useTranslation } from '../i18n/I18nContext';
 import { SUPPORTED_LANGUAGES } from '../i18n/types';
-import { isArtisticTexturePremium } from '../monetization/subscriptionConfig';
+import { COLORLUNE_PLUS_ENABLED, isArtisticTexturePremium } from '../monetization/subscriptionConfig';
 import {
   AmbientSoundId,
   AnimationSpeed,
@@ -715,7 +715,7 @@ export const ColoringStudioScreen: React.FC<ColoringStudioScreenProps> = ({
   const handleHint = useCallback(() => {
     if (isCompleted) return;
 
-    if (!isPremium && hintsRemaining <= 0) {
+    if (COLORLUNE_PLUS_ENABLED && !isPremium && hintsRemaining <= 0) {
       setHintModalOpen(true);
       return;
     }
@@ -763,7 +763,7 @@ export const ColoringStudioScreen: React.FC<ColoringStudioScreenProps> = ({
       const row = Math.floor(foundIdx / pixelTemplate.size);
       const col = foundIdx % pixelTemplate.size;
       setHintPixelIndex(foundIdx);
-      if (!isPremium && hintsRemaining > 0) onConsumeHint();
+      if (COLORLUNE_PLUS_ENABLED && !isPremium && hintsRemaining > 0) onConsumeHint();
       pixelCanvasRef.current?.focusPixel(row, col);
       onNotify(t('studio.hintUsed', { num: targetNum }));
       return;
@@ -823,7 +823,7 @@ export const ColoringStudioScreen: React.FC<ColoringStudioScreenProps> = ({
       }
 
       setHintRegionId(targetRegion.id);
-      if (!isPremium && hintsRemaining > 0) onConsumeHint();
+      if (COLORLUNE_PLUS_ENABLED && !isPremium && hintsRemaining > 0) onConsumeHint();
       const adaptiveZoom = Math.min(
         4.2,
         Math.max(
@@ -1041,7 +1041,7 @@ export const ColoringStudioScreen: React.FC<ColoringStudioScreenProps> = ({
           >
             <Lightbulb className="w-5 h-5 fill-[#FCE39D]" />
             <span className="absolute -bottom-0.5 -end-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#4CA69E] text-white text-[10px] font-bold tabular-nums flex items-center justify-center shadow-xs">
-              {isPremium ? '∞' : hintsRemaining}
+              {(!COLORLUNE_PLUS_ENABLED || isPremium) ? '∞' : hintsRemaining}
             </span>
           </button>
 

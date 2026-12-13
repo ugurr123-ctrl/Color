@@ -70,6 +70,7 @@ import {
 import { encodeGridToRleRows } from '../factory/pixelPipeline';
 import { CustomArtworkPackage, PublishFactoryPayload } from '../factory/types';
 import {
+  COLORLUNE_PLUS_ENABLED,
   DAILY_FREE_HINTS_COUNT,
   isArtisticTexturePremium,
   REWARDED_AD_HINTS_BONUS,
@@ -2313,7 +2314,7 @@ export function useColorluneStore() {
   }, [state.worldState.unlockedObjectIds]);
 
   const isPremium = useMemo(
-    () => isEntitlementActive(state.monetizationState.entitlement),
+    () => COLORLUNE_PLUS_ENABLED && isEntitlementActive(state.monetizationState.entitlement),
     [state.monetizationState.entitlement]
   );
 

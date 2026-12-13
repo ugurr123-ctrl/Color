@@ -17,6 +17,9 @@ export interface SubscriptionPlanDefinition {
   isRecommended?: boolean;
 }
 
+// First App Store release: keep the subscription configuration for a later version.
+export const COLORLUNE_PLUS_ENABLED = false;
+
 export const COLORLUNE_PLUS_BRAND_NAME = 'Colorlune Plus';
 
 export const COLORLUNE_PLUS_PRODUCTS: SubscriptionPlanDefinition[] = [
@@ -54,7 +57,7 @@ export interface MonetizationCatalogConfig {
 }
 
 export const MONETIZATION_CATALOG_CONFIG: MonetizationCatalogConfig = {
-  targetPremiumRatio: 0.15,
+  targetPremiumRatio: COLORLUNE_PLUS_ENABLED ? 0.15 : 0,
   freeRelaxationSounds: ['rain', 'fireplace', 'forest', 'ocean', 'wind'],
   premiumRelaxationSounds: ['birds', 'cafe', 'piano'],
   freeArtisticTextures: ['smooth'],
@@ -224,12 +227,12 @@ export function isRelaxationSoundPremium(
   soundId: AmbientSoundId,
   config: MonetizationCatalogConfig = MONETIZATION_CATALOG_CONFIG
 ): boolean {
-  return config.premiumRelaxationSounds.includes(soundId);
+  return COLORLUNE_PLUS_ENABLED && config.premiumRelaxationSounds.includes(soundId);
 }
 
 export function isArtisticTexturePremium(
   texture: ArtisticPaperTexture,
   config: MonetizationCatalogConfig = MONETIZATION_CATALOG_CONFIG
 ): boolean {
-  return config.premiumArtisticTextures.includes(texture);
+  return COLORLUNE_PLUS_ENABLED && config.premiumArtisticTextures.includes(texture);
 }

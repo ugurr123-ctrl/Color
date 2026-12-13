@@ -21,7 +21,7 @@ interface NavigationShellProps {
   activeTab: TabId;
   isPremium?: boolean;
   onSelectTab: (tab: TabId) => void;
-  onOpenPremium: () => void;
+  onOpenPremium?: () => void;
   onOpenSettings: () => void;
   children: React.ReactNode;
 }
@@ -185,18 +185,20 @@ export const NavigationShell: React.FC<NavigationShellProps> = ({
               <Settings className="w-4 h-4 text-[#8C65B5]" />
             </button>
 
-            <button
-              type="button"
-              onClick={onOpenPremium}
-              className={`min-h-[40px] px-4 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 shadow-cozy-sm transition-colors whitespace-nowrap shrink-0 ${
-                isPremium
-                  ? 'bg-[#FBE8C2] hover:bg-[#F5DCAA] text-[#8F5F10] border border-[#EED39C]'
-                  : 'bg-[#8C65B5] hover:bg-[#744E9D] text-white'
-              }`}
-            >
-              <Crown className={`w-3.5 h-3.5 ${isPremium ? 'text-[#B87E1E] fill-[#F4C44E]' : 'text-[#FCE08B]'}`} />
-              <span>{COLORLUNE_PLUS_BRAND_NAME}</span>
-            </button>
+            {onOpenPremium && (
+              <button
+                type="button"
+                onClick={onOpenPremium}
+                className={`min-h-[40px] px-4 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 shadow-cozy-sm transition-colors whitespace-nowrap shrink-0 ${
+                  isPremium
+                    ? 'bg-[#FBE8C2] hover:bg-[#F5DCAA] text-[#8F5F10] border border-[#EED39C]'
+                    : 'bg-[#8C65B5] hover:bg-[#744E9D] text-white'
+                }`}
+              >
+                <Crown className={`w-3.5 h-3.5 ${isPremium ? 'text-[#B87E1E] fill-[#F4C44E]' : 'text-[#FCE08B]'}`} />
+                <span>{COLORLUNE_PLUS_BRAND_NAME}</span>
+              </button>
+            )}
 
             {langMenuOpen && renderLanguageMenu('end-0')}
           </div>
@@ -240,16 +242,18 @@ export const NavigationShell: React.FC<NavigationShellProps> = ({
               <Settings className="w-[18px] h-[18px]" />
             </button>
 
-            <button
-              type="button"
-              onClick={onOpenPremium}
-              aria-label={COLORLUNE_PLUS_BRAND_NAME}
-              className="min-h-[44px] min-w-[44px] flex items-center justify-center"
-            >
-              <span className="w-9 h-9 rounded-full bg-[#F8D97C] text-[#9E6A14] flex items-center justify-center shadow-cozy-sm active:scale-95 transition-transform">
-                <Crown className="w-4 h-4 fill-[#F4C44E]" />
-              </span>
-            </button>
+            {onOpenPremium && (
+              <button
+                type="button"
+                onClick={onOpenPremium}
+                aria-label={COLORLUNE_PLUS_BRAND_NAME}
+                className="min-h-[44px] min-w-[44px] flex items-center justify-center"
+              >
+                <span className="w-9 h-9 rounded-full bg-[#F8D97C] text-[#9E6A14] flex items-center justify-center shadow-cozy-sm active:scale-95 transition-transform">
+                  <Crown className="w-4 h-4 fill-[#F4C44E]" />
+                </span>
+              </button>
+            )}
           </div>
         </div>
       </header>

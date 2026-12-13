@@ -6,6 +6,7 @@ import {
 } from '../src/monetization/adFreePass.ts';
 import {
   computePremiumBaseArtworkIds, getCatalogFreePremiumStats, isArtworkPremium,
+  isRelaxationSoundPremium, isArtisticTexturePremium, COLORLUNE_PLUS_ENABLED,
 } from '../src/monetization/subscriptionConfig.ts';
 
 const t = Date.UTC(2026, 11, 13, 22, 59);
@@ -53,21 +54,27 @@ test('more free art in each mode without relocking previously free pieces or sta
   const modes = ['classic', 'pixel', 'art', 'living'];
   const collection = modes.flatMap((mode) => Array.from({length:20}, (_, i) => ({id: mode+i,mode})));
   const before = computePremiumBaseArtworkIds(collection, {targetPremiumRatio: 0.3});
-  const after = computePremiumBaseArtworkIds(collection);
+  const after = computePremiumBaseArtworkIds(collection, {targetPremiumRatio: 0.15});
   assert.equal(after.size, 12);
   assert.ok([...after].every(id => before.has(id)));
-  assert.equal(getCatalogFreePremiumStats(collection).freePercent, 85);
+  assert.equal(getCatalogFreePremiumStats(collection, {targetPremiumRatio: 0.15}).freePercent, 85);
   assert.equal(isArtworkPremium({id:'pixel-sleepy-cat',mode:'pixel'}, collection), false);
   assert.equal(isArtworkPremium({id:'art1',mode:'art',isDailyFeatured:true}, collection), false);
 });
 
-test('real catalog keeps at least 80% free in every coloring mode', async () => {
+test('initial release does not lock the catalog, sounds or textures behind Plus', async () => {
   const { getPrimaryCatalog } = await import('../src/data/artworks.ts');
   const visible = getPrimaryCatalog().filter(a => !a.hiddenFromCatalog && !a.isExclusiveReward && !a.isWorldObject);
   for (const mode of ['classic', 'pixel', 'art', 'living']) {
     const group = visible.filter(a => a.mode === mode);
     assert.ok(group.length > 0);
-    assert.ok(group.filter(a => !isArtworkPremium(a)).length / group.length >= 0.8);
-    assert.ok(group.some(a => isArtworkPremium(a)));
+    assert.ok(group.every(a => !isArtworkPremium(a)));
+    assert.ok(group.some(a => isArtworkPremium(a, visible, {targetPremiumRatio: 0.15})));
   }
+});
+
+test('initial release has no subscription-only sounds or textures', () => {
+  assert.equal(COLORLUNE_PLUS_ENABLED, false);
+  assert.equal(isRelaxationSoundPremium('piano'), false);
+  assert.equal(isArtisticTexturePremium('linen'), false);
 });

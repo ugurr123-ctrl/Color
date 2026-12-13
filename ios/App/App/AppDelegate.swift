@@ -20,9 +20,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 }
 
 final class ColorluneBridgeViewController: CAPBridgeViewController {
-    override func capacitorDidLoad() {
-        bridge?.registerPluginInstance(ColorluneBillingPlugin())
-    }
+    // No billing bridge is registered in the initial, subscription-free release.
 }
 
 // UIKit loads the existing Capacitor bridge from Main.storyboard for this scene.

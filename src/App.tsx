@@ -29,7 +29,7 @@ import { registerNativeLifecycleHandlers } from './native/nativeLifecycle';
 import { syncNativeDailyReminderNotification } from './native/nativeNotifications';
 import { flushCriticalStorageToNative } from './native/nativeStorage';
 import { listenForNativeEntitlement, refreshNativeEntitlement } from './monetization/nativeBillingBridge';
-import { isArtworkPremium } from './monetization/subscriptionConfig';
+import { COLORLUNE_PLUS_ENABLED, isArtworkPremium } from './monetization/subscriptionConfig';
 import { CategoriesScreen } from './screens/CategoriesScreen';
 import { CelebrationScreen, CelebrationWorldReward } from './screens/CelebrationScreen';
 import { CollectionFilter, CollectionScreen } from './screens/CollectionScreen';
@@ -105,6 +105,7 @@ function ColorluneAppShell() {
 
   // Sync verified native StoreKit / Google Play entitlement on startup
   useEffect(() => {
+    if (!COLORLUNE_PLUS_ENABLED) return;
     let cancelled = false;
     void refreshNativeEntitlement().then((entitlement) => {
       if (!cancelled && entitlement) {
@@ -193,6 +194,7 @@ function ColorluneAppShell() {
       },
       onForegroundResume: () => {
         relaxationAudioEngine.handleExternalAudioResume();
+        if (!COLORLUNE_PLUS_ENABLED) return;
         void refreshNativeEntitlement().then((entitlement) => {
           if (entitlement) {
             store.applyVerifiedEntitlement(entitlement);
@@ -308,7 +310,7 @@ function ColorluneAppShell() {
   const openPaywallSafely = useCallback(
     (lockedArtwork: Artwork | null = null) => {
       // Never interrupt an active coloring session with a subscription paywall
-      if (activeStudioArtwork) return;
+      if (!COLORLUNE_PLUS_ENABLED || activeStudioArtwork) return;
       setLockedPaywallArtwork(lockedArtwork);
       setPremiumOpen(true);
     },
@@ -494,7 +496,7 @@ function ColorluneAppShell() {
         activeTab={activeTab}
         isPremium={store.isPremium}
         onSelectTab={handleSelectTab}
-        onOpenPremium={() => openPaywallSafely(null)}
+        onOpenPremium={COLORLUNE_PLUS_ENABLED ? () => openPaywallSafely(null) : undefined}
         onOpenSettings={() => setSettingsOpen(true)}
       >
         <OfflineStatusBanner
@@ -552,7 +554,7 @@ function ColorluneAppShell() {
             worldState={store.worldState}
             worldCompletionByWorld={store.worldCompletionByWorld}
             isPremium={store.isPremium}
-            onOpenPremium={() => openPaywallSafely(null)}
+            onOpenPremium={COLORLUNE_PLUS_ENABLED ? () => openPaywallSafely(null) : undefined}
             subView={worldSubViewHint}
             onSubViewChange={setWorldSubViewHint}
             onSelectWorld={store.setActiveWorldId}
@@ -697,7 +699,7 @@ function ColorluneAppShell() {
         onUpdateDailyReminder={store.updateDailyReminder}
         isPremium={store.isPremium}
         onEntitlementVerified={store.applyVerifiedEntitlement}
-        onOpenPremium={() => openPaywallSafely(null)}
+        onOpenPremium={COLORLUNE_PLUS_ENABLED ? () => openPaywallSafely(null) : undefined}
         onOpenOfflineManager={() => {
           setCollectionInitialFilter('offline');
           setActiveTab('collection');
@@ -712,7 +714,7 @@ function ColorluneAppShell() {
         preferences={store.relaxationAudio}
         isPremium={store.isPremium}
         inActiveColoringSession={Boolean(activeStudioArtwork)}
-        onOpenPremium={() => openPaywallSafely(null)}
+        onOpenPremium={COLORLUNE_PLUS_ENABLED ? () => openPaywallSafely(null) : undefined}
         onUpdatePreferences={store.updateRelaxationAudio}
         onToggleSound={store.toggleRelaxationSound}
         onSetSoundVolume={store.setRelaxationSoundVolume}
@@ -720,7 +722,7 @@ function ColorluneAppShell() {
       />
 
       <PremiumPreviewModal
-        open={premiumOpen && !activeStudioArtwork}
+        open={COLORLUNE_PLUS_ENABLED && premiumOpen && !activeStudioArtwork}
         onClose={closePremium}
         isPremium={store.isPremium}
         entitlement={store.monetizationState.entitlement}
