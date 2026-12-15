@@ -1,6 +1,13 @@
 workflows:
   colorlune-ios-internal:
     name: Colorlune iOS Internal TestFlight
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: qa/colorlune-1.0.1-external
+          include: true
+          source: true
     instance_type: mac_mini_m2
     max_build_duration: 30
     integrations:
@@ -53,6 +60,7 @@ workflows:
           test -f "$app/PrivacyInfo.xcprivacy"
           test -f "$app/public/index.html"
           test -f "$app/public/world-packs/cozy-village/cv-cottage.json"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app/Info.plist")" = 1.0.1
           codesign --verify --deep --strict "$app"
     artifacts:
       - build/ios/ipa/*.ipa
