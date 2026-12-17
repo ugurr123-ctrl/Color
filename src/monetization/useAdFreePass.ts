@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   AD_PASS_STORAGE_KEY, AdPassState, creditReward, initialAdPassState,
-  isAdFreePassActive, mayShowGalleryAd, parseAdPassState,
+  isAdFreePassActive, mayShowGalleryAd, parseAdPassState, recordGalleryCompletion, recordGalleryImpression,
 } from './adFreePass';
 import { getColorluneAdsProvider } from './nativeAdsBridge';
 
@@ -58,10 +58,15 @@ export function useAdFreePass(isPremium: boolean, online: boolean) {
 
   const recordColoringCompletion = useCallback(() => {
     const previous = latest.current;
-    if (previous.hasCompletedArtwork) return true;
-    commit({ ...previous, hasCompletedArtwork: true });
-    return false;
-  }, [commit]);
+    // Warm the ad only at the first natural transition, not during drawing.
+    // On eligible returns, the native layer shows only inventory already loaded.
+    if (!isPremium && online && provider && !isAdFreePassActive(previous, Date.now())) {
+      void provider.prepareGalleryInterstitial().catch(() => {});
+    }
+    const next = recordGalleryCompletion(previous);
+    commit(next);
+    return next.completedSinceGalleryAd >= 2;
+  }, [commit, isPremium, online, provider]);
 
   const afterGalleryReturn = useCallback(async (actualCompletion: boolean) => {
     if (presentation.current || !provider || document.visibilityState !== 'visible' ||
@@ -69,7 +74,7 @@ export function useAdFreePass(isPremium: boolean, online: boolean) {
     presentation.current = true;
     try {
       const result = await provider.showGalleryInterstitial();
-      if (result.shown === true) commit({ ...latest.current, lastGalleryAdAt: Date.now() });
+      if (result.shown === true) commit(recordGalleryImpression(latest.current, Date.now()));
     } catch { /* Ads must never block navigation. */ }
     finally { presentation.current = false; }
   }, [commit, isPremium, online, provider]);

@@ -7,13 +7,13 @@ export interface AdPassState {
   rewardIds: string[];
   pendingRewards: 0 | 1;
   adFreeUntil: number;
-  hasCompletedArtwork: boolean;
+  completedSinceGalleryAd: number;
   lastGalleryAdAt: number | null;
 }
 
 export const initialAdPassState = (): AdPassState => ({
   rewardIds: [], pendingRewards: 0, adFreeUntil: 0,
-  hasCompletedArtwork: false, lastGalleryAdAt: null,
+  completedSinceGalleryAd: 0, lastGalleryAdAt: null,
 });
 
 const isTime = (value: unknown): value is number =>
@@ -21,7 +21,7 @@ const isTime = (value: unknown): value is number =>
 
 export function parseAdPassState(raw: string | null): AdPassState {
   try {
-    const value = JSON.parse(raw ?? 'null') as Partial<AdPassState> | null;
+    const value = JSON.parse(raw ?? 'null') as (Partial<AdPassState> & { hasCompletedArtwork?: boolean }) | null;
     if (!value || typeof value !== 'object') return initialAdPassState();
     const rewardIds = Array.isArray(value.rewardIds)
       ? [...new Set(value.rewardIds.filter((id) => typeof id === 'string' && id.length > 0 && id.length <= 128))].slice(-64)
@@ -30,7 +30,8 @@ export function parseAdPassState(raw: string | null): AdPassState {
       rewardIds,
       pendingRewards: value.pendingRewards === 1 && rewardIds.length > 0 ? 1 : 0,
       adFreeUntil: isTime(value.adFreeUntil) ? value.adFreeUntil : 0,
-      hasCompletedArtwork: value.hasCompletedArtwork === true,
+      completedSinceGalleryAd: typeof value.completedSinceGalleryAd === "number" && Number.isInteger(value.completedSinceGalleryAd)
+        ? Math.max(0, Math.min(2, value.completedSinceGalleryAd)) : value.hasCompletedArtwork === true ? 1 : 0,
       lastGalleryAdAt: isTime(value.lastGalleryAdAt) ? value.lastGalleryAdAt : null,
     };
   } catch {
@@ -52,10 +53,18 @@ export function creditReward(state: AdPassState, receiptId: string, now: number)
     : { ...state, rewardIds, pendingRewards: 1 };
 }
 
+export function recordGalleryCompletion(state: AdPassState): AdPassState {
+  return { ...state, completedSinceGalleryAd: Math.min(2, state.completedSinceGalleryAd + 1) };
+}
+
+export function recordGalleryImpression(state: AdPassState, now: number): AdPassState {
+  return { ...state, completedSinceGalleryAd: 0, lastGalleryAdAt: now };
+}
+
 export function mayShowGalleryAd(state: AdPassState, flags: {
   actualCompletion: boolean; isPremium: boolean; online: boolean; providerAvailable: boolean;
 }, now: number): boolean {
   return flags.actualCompletion && flags.online && flags.providerAvailable && !flags.isPremium &&
-    state.hasCompletedArtwork && !isAdFreePassActive(state, now) &&
+    state.completedSinceGalleryAd >= 2 && !isAdFreePassActive(state, now) &&
     (state.lastGalleryAdAt === null || now - state.lastGalleryAdAt >= GALLERY_AD_COOLDOWN_MS);
 }

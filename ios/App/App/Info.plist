@@ -2,6 +2,16 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>GADApplicationIdentifier</key>
+	<string>$(COLORLUNE_ADMOB_APP_ID)</string>
+	<key>GADDelayAppMeasurementInit</key>
+	<true/>
+	<key>ColorluneAdsMode</key>
+	<string>$(COLORLUNE_ADS_MODE)</string>
+	<key>ColorluneAdsRewardedID</key>
+	<string>$(COLORLUNE_ADMOB_REWARDED_ID)</string>
+	<key>ColorluneAdsGalleryID</key>
+	<string>$(COLORLUNE_ADMOB_GALLERY_ID)</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>

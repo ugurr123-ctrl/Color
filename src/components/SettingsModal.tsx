@@ -35,6 +35,7 @@ import {
   StudioSettings,
 } from '../types';
 import { LegalDocumentType } from './LegalDocumentModal';
+import { getColorluneAdsProvider } from '../monetization/nativeAdsBridge';
 import { PWAInstallButton } from './PWAInstallButton';
 
 interface SettingsModalProps {
@@ -84,6 +85,16 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     window.addEventListener('keydown', handleKey);
     return () => window.removeEventListener('keydown', handleKey);
   }, [open, onClose]);
+
+  const [adPrivacyRequired, setAdPrivacyRequired] = useState(false);
+  useEffect(() => {
+    if (!open) return;
+    let current = true;
+    const provider = getColorluneAdsProvider();
+    setAdPrivacyRequired(false);
+    void provider?.privacyStatus?.().then(({required}) => { if (current) setAdPrivacyRequired(required); }).catch(() => {});
+    return () => { current = false; };
+  }, [open]);
 
   if (!open) return null;
 
@@ -611,6 +622,11 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 
               <div className="rounded-2xl bg-[#FFFDF9] border border-[#EAE2D6] p-3.5">
                 <div className="flex flex-wrap items-center gap-2">
+                  {adPrivacyRequired && <button
+                    type="button"
+                    onClick={() => { void getColorluneAdsProvider()?.openPrivacyOptions?.().catch(() => {}); }}
+                    className="min-h-[36px] px-3 rounded-xl bg-[#FAF6EF] border border-[#EAE2D6] text-[11px] font-semibold"
+                  >{t('ads.manageConsentBtn')}</button>}
                   <button
                     type="button"
                     onClick={() => onOpenLegal('privacy')}

@@ -17,8 +17,8 @@ export interface SubscriptionPlanDefinition {
   isRecommended?: boolean;
 }
 
-// First App Store release: keep the subscription configuration for a later version.
-export const COLORLUNE_PLUS_ENABLED = false;
+// Enabled on the dedicated iOS Plus and ads QA branch.
+export const COLORLUNE_PLUS_ENABLED = true;
 
 export const COLORLUNE_PLUS_BRAND_NAME = 'Colorlune Plus';
 

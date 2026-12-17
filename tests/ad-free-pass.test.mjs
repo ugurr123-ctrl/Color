@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   AD_FREE_DURATION_MS, GALLERY_AD_COOLDOWN_MS, creditReward, initialAdPassState,
-  isAdFreePassActive, mayShowGalleryAd, parseAdPassState,
+  isAdFreePassActive, mayShowGalleryAd, parseAdPassState, recordGalleryCompletion, recordGalleryImpression,
 } from '../src/monetization/adFreePass.ts';
 import {
   computePremiumBaseArtworkIds, getCatalogFreePremiumStats, isArtworkPremium,
@@ -40,7 +40,11 @@ test('missing, malformed and duplicated reward receipts do not create a pass', (
 test('ads only follow a completion after the first; Plus, passes, offline and cooldown suppress ads', () => {
   const s = initialAdPassState();
   assert.equal(mayShowGalleryAd(s, gallery, t), false);
-  const completed = { ...s, hasCompletedArtwork: true };
+  const first = recordGalleryCompletion(s);
+  assert.equal(mayShowGalleryAd(first, gallery, t), false);
+  const completed = recordGalleryCompletion(first);
+  assert.equal(mayShowGalleryAd(recordGalleryImpression(completed, t), gallery, t + GALLERY_AD_COOLDOWN_MS), false);
+  assert.equal(parseAdPassState('{"hasCompletedArtwork":true}').completedSinceGalleryAd, 1);
   assert.equal(mayShowGalleryAd(completed, gallery, t), true);
   for (const flag of [
     {actualCompletion: false}, {isPremium: true}, {online: false}, {providerAvailable: false},
@@ -62,19 +66,19 @@ test('more free art in each mode without relocking previously free pieces or sta
   assert.equal(isArtworkPremium({id:'art1',mode:'art',isDailyFeatured:true}, collection), false);
 });
 
-test('initial release does not lock the catalog, sounds or textures behind Plus', async () => {
+test('Plus QA keeps a free and a Plus catalog in every mode', async () => {
   const { getPrimaryCatalog } = await import('../src/data/artworks.ts');
   const visible = getPrimaryCatalog().filter(a => !a.hiddenFromCatalog && !a.isExclusiveReward && !a.isWorldObject);
   for (const mode of ['classic', 'pixel', 'art', 'living']) {
     const group = visible.filter(a => a.mode === mode);
     assert.ok(group.length > 0);
-    assert.ok(group.every(a => !isArtworkPremium(a)));
+    assert.ok(group.some(a => !isArtworkPremium(a, visible)));
     assert.ok(group.some(a => isArtworkPremium(a, visible, {targetPremiumRatio: 0.15})));
   }
 });
 
-test('initial release has no subscription-only sounds or textures', () => {
-  assert.equal(COLORLUNE_PLUS_ENABLED, false);
-  assert.equal(isRelaxationSoundPremium('piano'), false);
-  assert.equal(isArtisticTexturePremium('linen'), false);
+test('Plus QA configures selected sounds and textures', () => {
+  assert.equal(COLORLUNE_PLUS_ENABLED, true);
+  assert.equal(isRelaxationSoundPremium('piano'), true);
+  assert.equal(isArtisticTexturePremium('linen'), true);
 });
