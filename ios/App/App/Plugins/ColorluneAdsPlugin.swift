@@ -108,6 +108,9 @@ public final class ColorluneAdsPlugin: CAPPlugin, CAPBridgedPlugin, FullScreenCo
     @MainActor private func startIfNeeded() {
         guard !started else { return }
         started = true
+        let privacy = MobileAds.shared.requestConfiguration
+        privacy.setPublisherFirstPartyIDEnabled(false)
+        privacy.publisherPrivacyPersonalizationState = .disabled
         MobileAds.shared.start(completionHandler: nil)
     }
 
