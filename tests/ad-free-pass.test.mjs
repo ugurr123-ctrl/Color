@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  AD_FREE_DURATION_MS, GALLERY_AD_COOLDOWN_MS, creditReward, initialAdPassState,
-  isAdFreePassActive, mayShowGalleryAd, parseAdPassState, recordGalleryCompletion, recordGalleryImpression,
+  AD_FREE_DURATION_MS, GALLERY_AD_MIN_COLORING_MS, GALLERY_AD_COOLDOWN_MS, creditReward, initialAdPassState,
+  isAdFreePassActive, mayShowGalleryAd, parseAdPassState, recordGalleryImpression,
 } from '../src/monetization/adFreePass.ts';
 import {
   computePremiumBaseArtworkIds, getCatalogFreePremiumStats, isArtworkPremium,
@@ -10,7 +10,7 @@ import {
 } from '../src/monetization/subscriptionConfig.ts';
 
 const t = Date.UTC(2026, 11, 13, 22, 59);
-const gallery = { actualCompletion: true, isPremium: false, online: true, providerAvailable: true };
+const gallery = { coloringMs: GALLERY_AD_MIN_COLORING_MS, isPremium: false, online: true, providerAvailable: true };
 
 test('two distinct completed ads, even across restart, start exactly 24 hours after the second', () => {
   const a = creditReward(initialAdPassState(), 'first', t);
@@ -37,21 +37,19 @@ test('missing, malformed and duplicated reward receipts do not create a pass', (
   assert.equal(parseAdPassState('{"adFreeUntil":1e18}').adFreeUntil, 0);
 });
 
-test('ads only follow a completion after the first; Plus, passes, offline and cooldown suppress ads', () => {
+test('first gallery return qualifies after 5 minutes, without a completion requirement', () => {
   const s = initialAdPassState();
-  assert.equal(mayShowGalleryAd(s, gallery, t), false);
-  const first = recordGalleryCompletion(s);
-  assert.equal(mayShowGalleryAd(first, gallery, t), false);
-  const completed = recordGalleryCompletion(first);
-  assert.equal(mayShowGalleryAd(recordGalleryImpression(completed, t), gallery, t + GALLERY_AD_COOLDOWN_MS), false);
-  assert.equal(parseAdPassState('{"hasCompletedArtwork":true}').completedSinceGalleryAd, 1);
-  assert.equal(mayShowGalleryAd(completed, gallery, t), true);
-  for (const flag of [
-    {actualCompletion: false}, {isPremium: true}, {online: false}, {providerAvailable: false},
-  ]) assert.equal(mayShowGalleryAd(completed, {...gallery, ...flag}, t), false);
-  assert.equal(mayShowGalleryAd({...completed, adFreeUntil: t + 1}, gallery, t), false);
-  assert.equal(mayShowGalleryAd({...completed, lastGalleryAdAt: t - GALLERY_AD_COOLDOWN_MS + 1}, gallery, t), false);
-  assert.equal(mayShowGalleryAd({...completed, lastGalleryAdAt: t - GALLERY_AD_COOLDOWN_MS}, gallery, t), true);
+  for (const coloringMs of [0, GALLERY_AD_MIN_COLORING_MS - 1, Infinity, NaN]) {
+    assert.equal(mayShowGalleryAd(s, { ...gallery, coloringMs }, t), false);
+  }
+  assert.equal(mayShowGalleryAd(s, gallery, t), true);
+  for (const flag of [{ isPremium: true }, { online: false }, { providerAvailable: false }]) {
+    assert.equal(mayShowGalleryAd(s, { ...gallery, ...flag }, t), false);
+  }
+  assert.equal(mayShowGalleryAd({ ...s, adFreeUntil: t + 1 }, gallery, t), false);
+  const shown = recordGalleryImpression(s, t);
+  assert.equal(mayShowGalleryAd(shown, gallery, t + GALLERY_AD_COOLDOWN_MS - 1), false);
+  assert.equal(mayShowGalleryAd(shown, gallery, t + GALLERY_AD_COOLDOWN_MS), true);
 });
 
 test('more free art in each mode without relocking previously free pieces or starters', () => {

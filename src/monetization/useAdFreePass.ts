@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   AD_PASS_STORAGE_KEY, AdPassState, creditReward, initialAdPassState,
-  isAdFreePassActive, mayShowGalleryAd, parseAdPassState, recordGalleryCompletion, recordGalleryImpression,
+  isAdFreePassActive, mayShowGalleryAd, parseAdPassState, recordGalleryImpression,
 } from './adFreePass';
 import { getColorluneAdsProvider } from './nativeAdsBridge';
 
@@ -56,23 +56,13 @@ export function useAdFreePass(isPremium: boolean, online: boolean) {
     }
   };
 
-  const recordColoringCompletion = useCallback(() => {
-    const previous = latest.current;
-    // Warm the ad only at the first natural transition, not during drawing.
-    // On eligible returns, the native layer shows only inventory already loaded.
-    if (!isPremium && online && provider && !isAdFreePassActive(previous, Date.now())) {
-      void provider.prepareGalleryInterstitial().catch(() => {});
-    }
-    const next = recordGalleryCompletion(previous);
-    commit(next);
-    return next.completedSinceGalleryAd >= 2;
-  }, [commit, isPremium, online, provider]);
-
-  const afterGalleryReturn = useCallback(async (actualCompletion: boolean) => {
-    if (presentation.current || !provider || document.visibilityState !== 'visible' ||
-        !mayShowGalleryAd(latest.current, { actualCompletion, isPremium, online, providerAvailable: true }, Date.now())) return;
+  const afterGalleryReturn = useCallback(async (coloringMs: number, stillAtGallery: () => boolean) => {
+    if (!stillAtGallery() || presentation.current || !provider || document.visibilityState !== 'visible' ||
+        !mayShowGalleryAd(latest.current, { coloringMs, isPremium, online, providerAvailable: true }, Date.now())) return;
     presentation.current = true;
     try {
+      await provider.prepareGalleryInterstitial();
+      if (!stillAtGallery() || document.visibilityState !== 'visible' || !navigator.onLine) return;
       const result = await provider.showGalleryInterstitial();
       if (result.shown === true) commit(recordGalleryImpression(latest.current, Date.now()));
     } catch { /* Ads must never block navigation. */ }
@@ -82,6 +72,6 @@ export function useAdFreePass(isPremium: boolean, online: boolean) {
   return {
     providerAvailable: provider !== null, active: isAdFreePassActive(pass, now),
     expiresAt: pass.adFreeUntil, pendingRewards: pass.pendingRewards, busy, rewardUnavailable,
-    watch, recordColoringCompletion, afterGalleryReturn,
+    watch, afterGalleryReturn,
   };
 }

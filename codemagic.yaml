@@ -1,11 +1,13 @@
 workflows:
-  colorlune-ios-ads-plus-qa:
-    name: Colorlune iOS Ads + Plus TestFlight
+  colorlune-ios-ads-plus-live:
+    name: Colorlune iOS Live Ads + Plus (manual review)
     instance_type: mac_mini_m2
     max_build_duration: 30
     integrations:
       app_store_connect: party-box
     environment:
+      groups:
+        - colorlune_live_ads
       node: 24
       xcode: latest
       cocoapods: default
@@ -20,7 +22,7 @@ workflows:
           npm run lint
           node --import tsx --test tests/*.test.mjs
           npm run build
-          COLORLUNE_ADS_MODE=test python3 scripts/configure-ios-ads.py ios/App/App/Info.plist
+          COLORLUNE_ADS_MODE=live COLORLUNE_LIVE_ADS_APPROVED=1 python3 scripts/configure-ios-ads.py ios/App/App/Info.plist
           ./node_modules/.bin/cap sync ios
           test -f ios/App/App.xcworkspace/contents.xcworkspacedata
       - name: Configure build number and internal signing
@@ -32,6 +34,7 @@ workflows:
           project = Path('ios/App/App.xcodeproj/project.pbxproj')
           number = os.environ['PROJECT_BUILD_NUMBER']
           assert number.isdecimal() and int(number) > 0
+          number = str(max(13, int(number)))
           result, count = re.subn(r'CURRENT_PROJECT_VERSION = [^;]+;', f'CURRENT_PROJECT_VERSION = {number};', project.read_text())
           assert count == 2
           project.write_text(result)
@@ -52,7 +55,7 @@ workflows:
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$app/Info.plist")" = Colorlune
           test "$(/usr/libexec/PlistBuddy -c 'Print :UIApplicationSceneManifest:UISceneConfigurations:UIWindowSceneSessionRoleApplication:0:UISceneStoryboardFile' "$app/Info.plist")" = Main
           test -f "$app/PrivacyInfo.xcprivacy"
-          test "$(/usr/libexec/PlistBuddy -c 'Print :ColorluneAdsMode' "$app/Info.plist")" = test
+          test "$(/usr/libexec/PlistBuddy -c 'Print :ColorluneAdsMode' "$app/Info.plist")" = live
           test "$(/usr/libexec/PlistBuddy -c 'Print :GADDelayAppMeasurementInit' "$app/Info.plist")" = true
           test -f "$app/public/index.html"
           test -f "$app/public/world-packs/cozy-village/cv-cottage.json"

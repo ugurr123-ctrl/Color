@@ -89,8 +89,46 @@ function ColorluneAppShell() {
 
   const isOnline = useOnlineStatus();
   const adPass = useAdFreePass(store.isPremium, isOnline);
-  const {recordColoringCompletion, afterGalleryReturn} = adPass;
-  const galleryAdCandidate = useRef<string | null>(null);
+  const { afterGalleryReturn } = adPass;
+  const galleryAdCandidate = useRef(0);
+  const galleryTransition = useRef(0);
+  const studioTime = useRef({ started: null as number | null, elapsed: 0, painted: false });
+  const galleryAdCallback = useRef(afterGalleryReturn);
+  galleryAdCallback.current = afterGalleryReturn;
+  const studioId = activeStudioArtwork?.id;
+  useEffect(() => {
+    if (!studioId) return;
+    galleryTransition.current += 1;
+    studioTime.current = { started: document.visibilityState === 'visible' ? performance.now() : null, elapsed: 0, painted: false };
+    const syncVisibility = () => {
+      const clock = studioTime.current;
+      const time = performance.now();
+      if (document.visibilityState !== 'visible') {
+        if (clock.started !== null) clock.elapsed += Math.max(0, time - clock.started);
+        clock.started = null;
+      } else if (clock.started === null) clock.started = time;
+    };
+    document.addEventListener('visibilitychange', syncVisibility);
+    return () => document.removeEventListener('visibilitychange', syncVisibility);
+  }, [studioId]);
+  const coloringTime = () => {
+    const clock = studioTime.current;
+    return clock.painted ? clock.elapsed + (clock.started === null ? 0 : Math.max(0, performance.now() - clock.started)) : 0;
+  };
+  const requestGalleryAd = useCallback((elapsed: number) => {
+    // Wait until React has removed the studio/celebration, never show on a stale return.
+    window.setTimeout(() => {
+      const token = ++galleryTransition.current;
+      const stillAtGallery = () => {
+        const snap = backStateRef.current;
+        return token === galleryTransition.current && snap.activeTab !== 'world' &&
+          !snap.activeStudioArtwork && !snap.celebratingArtwork && !snap.welcomeOpen &&
+          !snap.settingsOpen && !snap.legalDocument && !snap.relaxationPanelOpen &&
+          !snap.difficultyTarget && !snap.premiumOpen;
+      };
+      if (stillAtGallery()) void galleryAdCallback.current(elapsed, stillAtGallery);
+    }, 0);
+  }, []);
   const pwa = usePwaLifecycle(Boolean(activeStudioArtwork));
 
   const toastTimerRef = useRef<number | null>(null);
@@ -226,12 +264,16 @@ function ColorluneAppShell() {
           return true;
         }
         if (snap.celebratingArtwork) {
-          galleryAdCandidate.current = null;
+          const elapsed = galleryAdCandidate.current;
+          galleryAdCandidate.current = 0;
           setCelebratingArtwork(null);
+          requestGalleryAd(elapsed);
           return true;
         }
         if (snap.activeStudioArtwork) {
+          const elapsed = snap.activeStudioArtwork.isWorldObject ? 0 : coloringTime();
           setActiveStudioArtwork(null);
+          requestGalleryAd(elapsed);
           return true;
         }
         if (snap.activeTab === 'world' && snap.worldSubViewHint === 'stage') {
@@ -364,7 +406,7 @@ function ColorluneAppShell() {
           return;
         }
       }
-      galleryAdCandidate.current = null;
+      galleryAdCandidate.current = 0;
       setCelebratingArtwork(artwork);
     },
     [notify, t]
@@ -421,16 +463,15 @@ function ColorluneAppShell() {
   );
 
   const handleStudioComplete = useCallback(
-    (artwork: Artwork, unlockedWorldItem: boolean, justCompleted?: boolean) => {
-      galleryAdCandidate.current = justCompleted && !artwork.isWorldObject && recordColoringCompletion()
-        ? artwork.id : null;
+    (artwork: Artwork, unlockedWorldItem: boolean) => {
+      galleryAdCandidate.current = artwork.isWorldObject ? 0 : coloringTime();
       setActiveStudioArtwork(null);
       setCelebratingArtwork(artwork);
       if (unlockedWorldItem) {
         notify(t('celebration.worldUnlockToast'));
       }
     },
-    [notify, recordColoringCompletion, t]
+    [notify, t]
   );
 
   const handleJumpToMode = useCallback((mode: ColoringMode) => {
@@ -446,7 +487,7 @@ function ColorluneAppShell() {
 
   const handleOpenWorldFromCelebration = useCallback(
     (worldId: WorldId) => {
-      galleryAdCandidate.current = null;
+      galleryAdCandidate.current = 0;
       setCelebratingArtwork(null);
       store.setActiveWorldId(worldId);
       setWorldSubViewHint('stage');
@@ -457,11 +498,11 @@ function ColorluneAppShell() {
   );
 
   const handleCloseCelebration = useCallback(() => {
-    const eligible = Boolean(celebratingArtwork && galleryAdCandidate.current === celebratingArtwork.id);
-    galleryAdCandidate.current = null;
+    const elapsed = celebratingArtwork ? galleryAdCandidate.current : 0;
+    galleryAdCandidate.current = 0;
     setCelebratingArtwork(null);
-    if (eligible) void afterGalleryReturn(true);
-  }, [afterGalleryReturn, celebratingArtwork]);
+    requestGalleryAd(elapsed);
+  }, [requestGalleryAd, celebratingArtwork]);
 
   const celebrationWorldReward: CelebrationWorldReward | null = useMemo(() => {
     if (!celebratingArtwork) return null;
@@ -666,11 +707,21 @@ function ColorluneAppShell() {
           onToggleRelaxationSound={store.toggleRelaxationSound}
           onSetRelaxationSoundVolume={store.setRelaxationSoundVolume}
           onUpdateResumeState={store.updateResumeState}
-          onUpdateFill={store.updateArtworkFill}
-          onUpdatePixelProgress={store.updatePixelProgress}
+          onUpdateFill={(...args) => {
+            studioTime.current.painted = true;
+            return store.updateArtworkFill(...args);
+          }}
+          onUpdatePixelProgress={(...args) => {
+            studioTime.current.painted = true;
+            return store.updatePixelProgress(...args);
+          }}
           onConsumeHint={store.consumeHint}
           onRecordActiveSeconds={store.recordActiveColoringSeconds}
-          onBack={() => setActiveStudioArtwork(null)}
+          onBack={() => {
+            const elapsed = activeStudioArtwork.isWorldObject ? 0 : coloringTime();
+            setActiveStudioArtwork(null);
+            requestGalleryAd(elapsed);
+          }}
           onComplete={handleStudioComplete}
           onNotify={notify}
         />

@@ -113,7 +113,7 @@ public final class ColorluneAdsPlugin: CAPPlugin, CAPBridgedPlugin, FullScreenCo
 
     @objc func prepareGalleryInterstitial(_ call: CAPPluginCall) {
         Task { @MainActor in
-            call.resolve()
+            defer { call.resolve() }
             guard let root = presenter(), !loadingGallery,
                   cachedAt.map({ Date().timeIntervalSince($0) >= 45 * 60 }) ?? true else { return }
             loadingGallery = true
