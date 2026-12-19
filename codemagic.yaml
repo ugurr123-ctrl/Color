@@ -34,7 +34,7 @@ workflows:
           project = Path('ios/App/App.xcodeproj/project.pbxproj')
           number = os.environ['PROJECT_BUILD_NUMBER']
           assert number.isdecimal() and int(number) > 0
-          number = str(max(13, int(number)))
+          number = str(max(14, int(number)))
           result, count = re.subn(r'CURRENT_PROJECT_VERSION = [^;]+;', f'CURRENT_PROJECT_VERSION = {number};', project.read_text())
           assert count == 2
           project.write_text(result)
